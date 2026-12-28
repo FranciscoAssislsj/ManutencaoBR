@@ -1,9 +1,21 @@
-"""Ingestão de arquivos JSON do Cloud Storage para o BigQuery (Cloud Run function, HTTP).
+"""
+Ingestão no Cloud Run: lê arquivos JSON (um objeto por linha) do GCS, faz append no
+BigQuery, move os arquivos processados e registra o resultado em uma tabela de logs.
 
-A cada chamada, processa todos os arquivos (um objeto JSON por linha) em
-gs://$BUCKET_NAME/raw/gestao_manutencao_industrial/<tabela>/: carrega (append) na
-tabela de mesmo nome da pasta, move o arquivo para processed/ (ou error/, se for
-rejeitado) e registra o resultado em ingestion_logs.
+Variáveis de ambiente obrigatórias:
+  GCP_PROJECT          - ID do projeto no Google Cloud
+  GCS_BUCKET           - Nome do bucket, sem gs:// (ex.: "manutencaobr-landing-dev")
+
+Variáveis de ambiente opcionais:
+  DOMAIN               - Domínio: subpasta dos arquivos, também gravado nos logs
+                         (padrão: "gestao_manutencao_industrial")
+  BQ_DATASET           - Dataset de destino no BigQuery (padrão: o valor de DOMAIN)
+  BQ_LOCATION          - Região do dataset, compatível com a do bucket (padrão: "US")
+  GCS_INPUT_PREFIX     - Pasta com os arquivos a ingerir (padrão: "raw/")
+  GCS_PROCESSED_PREFIX - Pasta de destino após a ingestão (padrão: "processed/")
+  GCS_ERROR_PREFIX     - Pasta de destino dos arquivos rejeitados (padrão: "error/")
+
+Os arquivos são lidos de <GCS_INPUT_PREFIX>/<DOMAIN>/<tabela>/<arquivo>.json
 """
 
 import hashlib
@@ -19,13 +31,24 @@ from google.cloud import bigquery, storage
 
 from schemas import GestaoManutencaoIndustrial
 
-RAW = f"raw/{GestaoManutencaoIndustrial.DATASET}/"
-PROCESSED = f"processed/{GestaoManutencaoIndustrial.DATASET}/"
-ERROR = f"error/{GestaoManutencaoIndustrial.DATASET}/"
+GCP_PROJECT = os.environ["GCP_PROJECT"]
+GCS_BUCKET = os.environ["GCS_BUCKET"]
+DOMAIN = os.environ.get("DOMAIN", GestaoManutencaoIndustrial.DATASET)
+BQ_DATASET = os.environ.get("BQ_DATASET", DOMAIN)
+BQ_LOCATION = os.environ.get("BQ_LOCATION", "US")
+GCS_INPUT_PREFIX = os.environ.get("GCS_INPUT_PREFIX", "raw/")
+GCS_PROCESSED_PREFIX = os.environ.get("GCS_PROCESSED_PREFIX", "processed/")
+GCS_ERROR_PREFIX = os.environ.get("GCS_ERROR_PREFIX", "error/")
+
+# Pastas do domínio dentro do bucket, ex.: raw/gestao_manutencao_industrial/
+RAW = f"{GCS_INPUT_PREFIX.strip('/')}/{DOMAIN}/"
+PROCESSED = f"{GCS_PROCESSED_PREFIX.strip('/')}/{DOMAIN}/"
+ERROR = f"{GCS_ERROR_PREFIX.strip('/')}/{DOMAIN}/"
 LOG_TABLE = "ingestion_logs"
 
 LOG_SCHEMA = [
     bigquery.SchemaField("run_id", "STRING", "REQUIRED"),
+    bigquery.SchemaField("domain", "STRING", "REQUIRED"),
     bigquery.SchemaField("status", "STRING", "REQUIRED", description="SUCCESS ou ERROR"),
     bigquery.SchemaField("source_file", "STRING", "REQUIRED"),
     bigquery.SchemaField("destination_file", "STRING", description="Nulo se o arquivo não foi movido"),
@@ -112,6 +135,7 @@ def process_file(bq, bucket, blob, dataset_id, tables, location, run_id):
     started = datetime.now(timezone.utc)
     log = {
         "run_id": run_id,
+        "domain": DOMAIN,
         "status": "ERROR",
         "source_file": blob.name,
         "destination_file": None,
@@ -134,7 +158,7 @@ def process_file(bq, bucket, blob, dataset_id, tables, location, run_id):
         else:
             log["destination_file"] = move_file(bucket, blob, PROCESSED, started)
             log["status"] = "SUCCESS"
-    except Exception as exc:  # falha de infraestrutura: o arquivo fica em raw/
+    except Exception as exc:  # falha de infraestrutura: o arquivo fica na pasta de entrada
         parts = [log["error_message"], f"{type(exc).__name__}: {exc}"]
         log["error_message"] = " | ".join(p for p in parts if p)
     log["finished_at"] = datetime.now(timezone.utc).isoformat()
@@ -156,23 +180,21 @@ def write_log(bq, dataset_id, location, log):
 
 @functions_framework.http
 def ingest(request):
-    bucket_name = os.environ["BUCKET_NAME"]
-    location = os.environ.get("BQ_LOCATION", "US")
     tables = GestaoManutencaoIndustrial.TABLES
     run_id = str(uuid.uuid4())
 
-    bq = bigquery.Client()
-    bucket = storage.Client().bucket(bucket_name)
-    dataset_id = f"{bq.project}.{os.environ.get('BQ_DATASET', GestaoManutencaoIndustrial.DATASET)}"
+    bq = bigquery.Client(project=GCP_PROJECT)
+    bucket = storage.Client(project=GCP_PROJECT).bucket(GCS_BUCKET)
+    dataset_id = f"{GCP_PROJECT}.{BQ_DATASET}"
 
-    ensure_dataset_and_tables(bq, dataset_id, location, tables)
+    ensure_dataset_and_tables(bq, dataset_id, BQ_LOCATION, tables)
 
     # list(): materializa antes de mover arquivos dentro do mesmo bucket.
     blobs = [b for b in list(bucket.list_blobs(prefix=RAW)) if not b.name.endswith("/")]
     logs = []
     for blob in blobs:
-        log = process_file(bq, bucket, blob, dataset_id, tables, location, run_id)
-        write_log(bq, dataset_id, location, log)
+        log = process_file(bq, bucket, blob, dataset_id, tables, BQ_LOCATION, run_id)
+        write_log(bq, dataset_id, BQ_LOCATION, log)
         logs.append(log)
 
     errors = sum(log["status"] == "ERROR" for log in logs)

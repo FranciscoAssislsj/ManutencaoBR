@@ -16,11 +16,18 @@ Para reprocessar um arquivo rejeitado, corrija-o e envie de novo para a pasta da
 
 | Variável | Obrigatória | Padrão |
 |---|---|---|
-| `BUCKET_NAME` | sim | |
-| `BQ_DATASET` | não | `gestao_manutencao_industrial` |
+| `GCP_PROJECT` | sim | |
+| `GCS_BUCKET` | sim | |
+| `DOMAIN` | não | `gestao_manutencao_industrial` |
+| `BQ_DATASET` | não | valor de `DOMAIN` |
 | `BQ_LOCATION` | não | `US` (deve ser compatível com a região do bucket) |
+| `GCS_INPUT_PREFIX` | não | `raw/` |
+| `GCS_PROCESSED_PREFIX` | não | `processed/` |
+| `GCS_ERROR_PREFIX` | não | `error/` |
 
 ### Deploy (bash)
+
+A imagem é construída a partir de [ingestion/Dockerfile](ingestion/Dockerfile).
 
 ```bash
 PROJECT=seu-projeto
@@ -33,10 +40,10 @@ gcloud projects add-iam-policy-binding $PROJECT --member "serviceAccount:$SA" --
 gcloud storage buckets add-iam-policy-binding gs://$BUCKET --member "serviceAccount:$SA" --role roles/storage.objectUser
 
 gcloud run deploy ingestao-manutencao --project $PROJECT --region $REGION \
-  --source ingestion --function ingest --base-image python313 \
+  --source ingestion \
   --service-account $SA --no-allow-unauthenticated \
   --concurrency 1 --max-instances 1 --timeout 900 \
-  --set-env-vars BUCKET_NAME=$BUCKET,BQ_LOCATION=US
+  --set-env-vars GCP_PROJECT=$PROJECT,GCS_BUCKET=$BUCKET,BQ_LOCATION=US
 ```
 
 Se o dataset já existir, dê também à service account o papel `roles/bigquery.dataEditor` nele.
