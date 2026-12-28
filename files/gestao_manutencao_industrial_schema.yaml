@@ -1,0 +1,122 @@
+domain: gestao_manutencao_industrial
+tables:
+  equipamentos:
+    rows: 50
+    columns:
+      id:
+        dtype: int_seq
+        primary_key: true
+      nome:
+        dtype: str
+        choices:
+          - Ar Condicionado Central
+          - Gerador de Energia
+          - Elevador de Carga
+          - Bomba de Recalque
+          - Transformador
+          - Compressor de Ar
+          - Painel de Controle
+          - Chillers
+      tag:
+        dtype: str
+        faker_provider: bothify
+      setor:
+        dtype: str
+        choices:
+          - Produção
+          - Almoxarifado
+          - Escritório Central
+          - Oficina
+          - Logística
+          - TI
+      criticidade:
+        dtype: str
+        choices:
+          - Baixa
+          - Média
+          - Alta
+          - Crítica
+      data_aquisicao:
+        dtype: date
+        min: -10y
+        max: -2y
+  tecnicos:
+    rows: 20
+    columns:
+      id:
+        dtype: int_seq
+        primary_key: true
+      nome:
+        dtype: name
+      especialidade:
+        dtype: str
+        choices:
+          - Eletricista
+          - Mecânico Industrial
+          - Encanador
+          - Técnico em Refrigeração
+          - Eletrônico
+          - Hidráulico
+      email:
+        dtype: email
+      telefone:
+        dtype: phone
+      nivel_experiencia:
+        dtype: str
+        choices:
+          - Júnior
+          - Pleno
+          - Sênior
+          - Especialista
+  ordens_servico:
+    rows: 5000
+    columns:
+      id:
+        dtype: int_seq
+        primary_key: true
+      equipamento_id:
+        dtype: int
+        foreign_key:
+          table: equipamentos
+          column: id
+      tecnico_id:
+        dtype: int
+        foreign_key:
+          table: tecnicos
+          column: id
+      tipo_manutencao:
+        dtype: str
+        choices:
+          - Preventiva
+          - Corretiva
+          - Preditiva
+          - Emergencial
+      status:
+        dtype: str
+        choices:
+          - Concluída
+          - Em Aberto
+          - Em Execução
+          - Cancelada
+          - Aguardando Peças
+      data_abertura:
+        dtype: date
+        min: -2y
+        max: -1y
+      data_conclusao:
+        dtype: date
+        nullable: 0.1
+        min: -1y
+        max: today
+      custo_material:
+        dtype: float
+        nullable: 0.2
+        min: 0
+        max: 15000
+      horas_trabalhadas:
+        dtype: float
+        min: 0.5
+        max: 48
+      descricao_servico:
+        dtype: text
+        nullable: 0.3

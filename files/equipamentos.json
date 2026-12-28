@@ -1,0 +1,50 @@
+{"id":1,"nome":"Compressor de Ar","tag":"50 qq","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2020-05-06"}
+{"id":2,"nome":"Elevador de Carga","tag":"52 yt","setor":"Logística","criticidade":"Baixa","data_aquisicao":"2017-10-17"}
+{"id":3,"nome":"Compressor de Ar","tag":"95 Ha","setor":"Produção","criticidade":"Crítica","data_aquisicao":"2022-02-07"}
+{"id":4,"nome":"Elevador de Carga","tag":"30 Yy","setor":"Oficina","criticidade":"Média","data_aquisicao":"2021-04-05"}
+{"id":5,"nome":"Compressor de Ar","tag":"27 ZT","setor":"Oficina","criticidade":"Média","data_aquisicao":"2024-05-24"}
+{"id":6,"nome":"Bomba de Recalque","tag":"34 Fp","setor":"Almoxarifado","criticidade":"Baixa","data_aquisicao":"2023-07-14"}
+{"id":7,"nome":"Elevador de Carga","tag":"27 Qr","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2024-08-11"}
+{"id":8,"nome":"Ar Condicionado Central","tag":"74 Zg","setor":"Escritório Central","criticidade":"Média","data_aquisicao":"2020-09-01"}
+{"id":9,"nome":"Bomba de Recalque","tag":"44 pk","setor":"Oficina","criticidade":"Baixa","data_aquisicao":"2020-03-15"}
+{"id":10,"nome":"Bomba de Recalque","tag":"97 YU","setor":"Almoxarifado","criticidade":"Alta","data_aquisicao":"2018-09-02"}
+{"id":11,"nome":"Transformador","tag":"33 zm","setor":"Almoxarifado","criticidade":"Baixa","data_aquisicao":"2022-05-09"}
+{"id":12,"nome":"Transformador","tag":"70 kI","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2023-02-21"}
+{"id":13,"nome":"Compressor de Ar","tag":"40 bJ","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2020-02-05"}
+{"id":14,"nome":"Transformador","tag":"74 ia","setor":"Logística","criticidade":"Alta","data_aquisicao":"2017-03-03"}
+{"id":15,"nome":"Compressor de Ar","tag":"50 Su","setor":"Escritório Central","criticidade":"Média","data_aquisicao":"2024-11-13"}
+{"id":16,"nome":"Transformador","tag":"83 EO","setor":"Logística","criticidade":"Crítica","data_aquisicao":"2019-10-21"}
+{"id":17,"nome":"Painel de Controle","tag":"29 bp","setor":"Produção","criticidade":"Alta","data_aquisicao":"2021-05-21"}
+{"id":18,"nome":"Painel de Controle","tag":"60 Gq","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2017-08-18"}
+{"id":19,"nome":"Compressor de Ar","tag":"84 YU","setor":"Oficina","criticidade":"Média","data_aquisicao":"2023-11-29"}
+{"id":20,"nome":"Bomba de Recalque","tag":"75 so","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2017-03-15"}
+{"id":21,"nome":"Chillers","tag":"39 ni","setor":"Produção","criticidade":"Alta","data_aquisicao":"2022-02-14"}
+{"id":22,"nome":"Painel de Controle","tag":"06 st","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2019-03-29"}
+{"id":23,"nome":"Elevador de Carga","tag":"51 cF","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2023-10-11"}
+{"id":24,"nome":"Chillers","tag":"37 br","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2020-09-08"}
+{"id":25,"nome":"Chillers","tag":"67 GW","setor":"Escritório Central","criticidade":"Alta","data_aquisicao":"2023-09-04"}
+{"id":26,"nome":"Painel de Controle","tag":"71 ao","setor":"TI","criticidade":"Crítica","data_aquisicao":"2021-12-24"}
+{"id":27,"nome":"Chillers","tag":"90 OT","setor":"Logística","criticidade":"Crítica","data_aquisicao":"2019-09-04"}
+{"id":28,"nome":"Transformador","tag":"16 zL","setor":"Logística","criticidade":"Média","data_aquisicao":"2022-08-03"}
+{"id":29,"nome":"Chillers","tag":"46 Oh","setor":"Logística","criticidade":"Baixa","data_aquisicao":"2022-01-12"}
+{"id":30,"nome":"Gerador de Energia","tag":"75 HI","setor":"TI","criticidade":"Baixa","data_aquisicao":"2019-03-06"}
+{"id":31,"nome":"Gerador de Energia","tag":"56 rH","setor":"Produção","criticidade":"Baixa","data_aquisicao":"2020-11-15"}
+{"id":32,"nome":"Ar Condicionado Central","tag":"86 JY","setor":"Escritório Central","criticidade":"Baixa","data_aquisicao":"2023-06-11"}
+{"id":33,"nome":"Bomba de Recalque","tag":"12 ew","setor":"Escritório Central","criticidade":"Baixa","data_aquisicao":"2022-05-12"}
+{"id":34,"nome":"Bomba de Recalque","tag":"56 rV","setor":"Logística","criticidade":"Alta","data_aquisicao":"2024-01-25"}
+{"id":35,"nome":"Transformador","tag":"00 YG","setor":"TI","criticidade":"Baixa","data_aquisicao":"2023-09-29"}
+{"id":36,"nome":"Gerador de Energia","tag":"52 Hs","setor":"Almoxarifado","criticidade":"Média","data_aquisicao":"2020-12-09"}
+{"id":37,"nome":"Bomba de Recalque","tag":"62 bu","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2018-01-07"}
+{"id":38,"nome":"Elevador de Carga","tag":"39 iA","setor":"Oficina","criticidade":"Média","data_aquisicao":"2017-12-31"}
+{"id":39,"nome":"Chillers","tag":"82 Ky","setor":"Logística","criticidade":"Alta","data_aquisicao":"2021-08-08"}
+{"id":40,"nome":"Bomba de Recalque","tag":"28 ea","setor":"Logística","criticidade":"Média","data_aquisicao":"2020-11-19"}
+{"id":41,"nome":"Ar Condicionado Central","tag":"95 jZ","setor":"Logística","criticidade":"Alta","data_aquisicao":"2020-12-01"}
+{"id":42,"nome":"Gerador de Energia","tag":"77 sk","setor":"Produção","criticidade":"Alta","data_aquisicao":"2017-05-16"}
+{"id":43,"nome":"Elevador de Carga","tag":"91 QF","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2021-08-23"}
+{"id":44,"nome":"Ar Condicionado Central","tag":"30 wi","setor":"Oficina","criticidade":"Baixa","data_aquisicao":"2018-03-20"}
+{"id":45,"nome":"Compressor de Ar","tag":"78 jD","setor":"Oficina","criticidade":"Média","data_aquisicao":"2024-08-09"}
+{"id":46,"nome":"Compressor de Ar","tag":"44 RT","setor":"Produção","criticidade":"Média","data_aquisicao":"2024-07-09"}
+{"id":47,"nome":"Chillers","tag":"40 AT","setor":"Produção","criticidade":"Crítica","data_aquisicao":"2023-02-21"}
+{"id":48,"nome":"Compressor de Ar","tag":"17 ht","setor":"TI","criticidade":"Alta","data_aquisicao":"2020-05-21"}
+{"id":49,"nome":"Elevador de Carga","tag":"36 Tb","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2019-02-01"}
+{"id":50,"nome":"Chillers","tag":"01 YE","setor":"Logística","criticidade":"Baixa","data_aquisicao":"2024-08-04"}
