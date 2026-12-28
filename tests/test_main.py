@@ -1,3 +1,4 @@
+import os
 import re
 import sys
 from pathlib import Path
@@ -10,6 +11,8 @@ from google.api_core.exceptions import BadRequest, Conflict, ServiceUnavailable
 
 ROOT = Path(__file__).parents[1]
 sys.path.insert(0, str(ROOT / "ingestion"))
+# Lidas ao importar main
+os.environ.update(GCP_PROJECT="p", GCS_BUCKET="bkt")
 import main  # noqa: E402
 
 DOMAIN = main.GestaoManutencaoIndustrial.DATASET
@@ -122,16 +125,17 @@ def test_retry_after_failed_move_does_not_duplicate():
 
 
 def test_ingest_end_to_end(monkeypatch):
-    bq, gcs = MagicMock(project="p"), MagicMock()
-    monkeypatch.setenv("BUCKET_NAME", "bkt")
-    monkeypatch.setattr(main.bigquery, "Client", lambda: bq)
-    monkeypatch.setattr(main, "storage", SimpleNamespace(Client=lambda: gcs))
+    bq, gcs = MagicMock(), MagicMock()
+    monkeypatch.setattr(main.bigquery, "Client", lambda project: bq)
+    monkeypatch.setattr(main, "storage", SimpleNamespace(Client=lambda project: gcs))
     bq.load_table_from_uri.return_value = make_job()
-    gcs.bucket().list_blobs.return_value = [
+    gcs.bucket.return_value.list_blobs.return_value = [
         make_blob(RAW), make_blob(), make_blob(RAW + "clientes/a.json")
     ]
     body, status = main.ingest(None)
+    gcs.bucket.assert_called_with("bkt")
     assert (status, body["success"], body["errors"]) == (500, 1, 1)
+    assert bq.create_dataset.call_args.args[0].dataset_id == DOMAIN
     created = [c.args[0].table_id for c in bq.create_table.call_args_list]
     assert created == [*TABLES, "ingestion_logs"]
     assert all(c.kwargs["exists_ok"] for c in bq.create_table.call_args_list)
