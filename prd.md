@@ -120,7 +120,7 @@ As horas do período consideram operação 24 horas por dia, 7 dias por semana, 
 ## 7. Arquitetura
 
 ```text
-GCS (raw/) → Cloud Run → BigQuery (bruto) → dbt: staging → intermediate → marts
+GCS (raw/) → Cloud Run → BigQuery: staging → intermediate → marts (dbt)
                  │
                  └→ ingestion_logs; arquivos vão para processed/ ou error/
 ```
@@ -157,7 +157,7 @@ As canceladas permanecem nas tabelas fato, sinalizadas, para que a exclusão pos
 | ID | Requisito |
 |---|---|
 | I1 | `schemas.py` corresponde ao YAML, incluindo `paradas_equipamento`. |
-| I2 | As tabelas brutas são particionadas por hora de ingestão. |
+| I2 | As tabelas carregadas são particionadas por hora de ingestão. |
 | I3 | Arquivos inválidos vão para `error/`, e o motivo fica em `ingestion_logs`. |
 | I4 | Os testes existentes continuam passando. |
 
@@ -169,7 +169,7 @@ O código atual não altera tabelas existentes. Se as tabelas antigas já estive
 |---|---|
 | T1 | O staging mantém, para cada `id`, a linha da partição de ingestão mais recente. |
 | T2 | Os sinais de cancelada, falha e prazo são definidos só em `int_ordens_servico`; os demais modelos os reutilizam. |
-| T3 | Bruto, staging com intermediate, e marts ficam em três datasets separados. |
+| T3 | `staging`, `intermediate` e `marts` ficam em três datasets. O Cloud Run carrega direto em `staging`, sem um dataset bruto separado. |
 | T4 | Os modelos de exemplo do dbt são removidos. |
 | T5 | E-mail e telefone dos técnicos não chegam aos marts. |
 
@@ -234,6 +234,5 @@ Na primeira versão, o `dbt build` é executado manualmente.
 
 ## 12. Decisões em aberto para quem implementar
 
-- Nomes dos datasets de staging e de marts.
 - Materialização de cada modelo (view ou tabela).
 - Uso de pacotes do dbt, como `dbt_utils`.

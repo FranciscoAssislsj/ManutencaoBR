@@ -1,0 +1,102 @@
+version: 2
+
+models:
+  - name: mart_disponibilidade_mensal
+    description: "Disponibilidade, MTTR, MTBF e custo da parada por equipamento e mês, inclusive meses sem parada. Para agregar, some numeradores e denominadores; não tire média das taxas. Dados sintéticos."
+    columns:
+      - name: equipamento_mes_id
+        description: "Chave primária: equipamento e mês."
+        data_type: string
+        data_tests: [unique, not_null]
+      - name: equipamento_id
+        description: "Equipamento."
+        data_type: int64
+      - name: nome
+        description: "Nome do equipamento."
+        data_type: string
+      - name: tag
+        description: "Código do equipamento em campo."
+        data_type: string
+      - name: setor
+        description: "Setor do equipamento."
+        data_type: string
+      - name: criticidade
+        description: "Importância do equipamento para a operação."
+        data_type: string
+      - name: mes
+        description: "Primeiro dia do mês."
+        data_type: date
+      - name: horas_periodo
+        description: "Horas de operação consideradas (24 por dia, dentro do período de KPI)."
+        data_type: int64
+      - name: qtd_paradas
+        description: "Quantidade de paradas válidas."
+        data_type: int64
+      - name: horas_paradas
+        description: "Soma da duração das paradas válidas."
+        data_type: numeric
+      - name: qtd_falhas
+        description: "Quantidade de paradas por falha."
+        data_type: int64
+      - name: horas_paradas_falha
+        description: "Horas paradas por falha."
+        data_type: numeric
+      - name: custo_parada
+        description: "Horas paradas × custo por hora parada, em reais."
+        data_type: numeric
+      - name: disponibilidade
+        description: "(horas do período − horas paradas) ÷ horas do período, de 0 a 1."
+        data_type: numeric
+      - name: mttr_horas
+        description: "Horas paradas por falha ÷ falhas. Nulo se não houve falha."
+        data_type: numeric
+      - name: mtbf_horas
+        description: "(horas do período − horas paradas por falha) ÷ falhas. Nulo se não houve falha."
+        data_type: numeric
+
+  - name: mart_custos_mensal
+    description: "Custos e proporção de preventivas por setor e mês. Conclusões e custo de manutenção contam no mês de conclusão; ordens, preventivas e custo da parada, no mês de abertura. Dados sintéticos."
+    columns:
+      - name: setor_mes_id
+        description: "Chave primária: setor e mês."
+        data_type: string
+        data_tests: [unique, not_null]
+      - name: setor
+        description: "Setor do equipamento."
+        data_type: string
+      - name: mes
+        description: "Primeiro dia do mês."
+        data_type: date
+      - name: qtd_concluidas
+        description: "Ordens concluídas no mês."
+        data_type: int64
+      - name: qtd_no_prazo
+        description: "Ordens concluídas no mês dentro do prazo."
+        data_type: int64
+      - name: qtd_sem_custo_material
+        description: "Ordens concluídas sem custo de material informado."
+        data_type: int64
+      - name: custo_material
+        description: "Custo de material das ordens concluídas no mês."
+        data_type: numeric
+      - name: custo_mao_obra
+        description: "Horas trabalhadas × custo por hora do técnico, só de ordens concluídas."
+        data_type: numeric
+      - name: custo_parada
+        description: "Horas paradas × custo por hora parada, em reais."
+        data_type: numeric
+      - name: qtd_ordens
+        description: "Ordens não canceladas abertas no mês."
+        data_type: int64
+      - name: qtd_preventivas
+        description: "Ordens preventivas não canceladas abertas no mês."
+        data_type: int64
+      - name: custo_manutencao
+        description: "Material mais mão de obra."
+        data_type: numeric
+      - name: taxa_no_prazo
+        description: "Ordens no prazo ÷ concluídas. Nula se não houve conclusão."
+        data_type: float64
+      - name: proporcao_preventivas
+        description: "Preventivas ÷ ordens não canceladas. Nula se não houve ordem."
+        data_type: float64

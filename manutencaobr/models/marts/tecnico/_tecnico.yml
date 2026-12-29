@@ -1,0 +1,90 @@
+version: 2
+
+models:
+  - name: mart_backlog
+    description: "Uma linha por ordem pendente na data de referência. Dados sintéticos. O volume é artificialmente alto, porque o gerador concluiu só 20% das ordens (R1)."
+    columns:
+      - name: ordem_servico_id
+        description: "Chave primária. Ordem de serviço."
+        data_type: int64
+        data_tests: [unique, not_null]
+      - name: status
+        description: "Situação da ordem."
+        data_type: string
+      - name: prioridade
+        description: "Prioridade da ordem."
+        data_type: string
+      - name: tipo_manutencao
+        description: "Preventiva, Corretiva, Preditiva ou Emergencial."
+        data_type: string
+      - name: data_abertura
+        description: "Data de abertura."
+        data_type: date
+      - name: data_limite
+        description: "Abertura mais o prazo combinado."
+        data_type: date
+      - name: idade_dias
+        description: "Dias da abertura até a data de referência."
+        data_type: int64
+      - name: dias_atraso
+        description: "Dias após o prazo, na data de referência. Zero se ainda no prazo."
+        data_type: int64
+      - name: equipamento_id
+        description: "Equipamento."
+        data_type: int64
+      - name: equipamento
+        description: "Nome do equipamento."
+        data_type: string
+      - name: tag
+        description: "Código do equipamento em campo."
+        data_type: string
+      - name: setor
+        description: "Setor do equipamento."
+        data_type: string
+      - name: criticidade
+        description: "Importância do equipamento para a operação."
+        data_type: string
+      - name: tecnico_id
+        description: "Técnico responsável."
+        data_type: int64
+      - name: tecnico
+        description: "Nome do técnico."
+        data_type: string
+      - name: especialidade
+        description: "Especialidade do técnico."
+        data_type: string
+
+  - name: mart_desempenho_tecnicos
+    description: "Ordens concluídas por técnico e mês de conclusão. Meses sem conclusão não aparecem. Dados sintéticos."
+    columns:
+      - name: tecnico_mes_id
+        description: "Chave primária: técnico e mês de conclusão."
+        data_type: string
+        data_tests: [unique, not_null]
+      - name: tecnico_id
+        description: "Técnico responsável."
+        data_type: int64
+      - name: tecnico
+        description: "Nome do técnico."
+        data_type: string
+      - name: especialidade
+        description: "Especialidade do técnico."
+        data_type: string
+      - name: nivel_experiencia
+        description: "Nível de experiência do técnico."
+        data_type: string
+      - name: mes
+        description: "Primeiro dia do mês."
+        data_type: date
+      - name: qtd_concluidas
+        description: "Ordens concluídas no mês."
+        data_type: int64
+      - name: qtd_no_prazo
+        description: "Ordens concluídas no mês dentro do prazo."
+        data_type: int64
+      - name: horas_trabalhadas
+        description: "Horas de trabalho registradas na ordem."
+        data_type: numeric
+      - name: taxa_no_prazo
+        description: "Ordens no prazo ÷ concluídas. Nula se não houve conclusão."
+        data_type: float64

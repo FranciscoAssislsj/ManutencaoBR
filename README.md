@@ -43,7 +43,7 @@ gcloud run deploy ingestao-manutencao --project $PROJECT --region $REGION \
   --source ingestion \
   --service-account $SA --no-allow-unauthenticated \
   --concurrency 1 --max-instances 1 --timeout 900 \
-  --set-env-vars GCP_PROJECT=$PROJECT,GCS_BUCKET=$BUCKET,BQ_LOCATION=US
+  --set-env-vars GCP_PROJECT=$PROJECT,GCS_BUCKET=$BUCKET,BQ_DATASET=staging,BQ_LOCATION=US
 ```
 
 Se o dataset já existir, dê também à service account o papel `roles/bigquery.dataEditor` nele.
@@ -59,7 +59,7 @@ Retorna 200 se tudo deu certo e 500 se algum arquivo falhou. Consulta aos logs:
 
 ```sql
 SELECT started_at, status, source_file, table_name, rows_loaded, error_message
-FROM gestao_manutencao_industrial.ingestion_logs
+FROM staging.ingestion_logs
 ORDER BY started_at DESC;
 ```
 
