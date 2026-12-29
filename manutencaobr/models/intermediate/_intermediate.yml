@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: int_ordens_servico
+    description: >
+      Uma linha por ordem, com os sinais de cancelada (R2) e falha (R4), a data de
+      conclusão (R5), o prazo e os custos. É o único lugar onde essas regras são definidas.
+    columns:
+      - name: ordem_servico_id
+        description: Chave primária.
+        data_tests: [unique, not_null]
+      - name: custo_mao_obra
+        description: Horas trabalhadas × custo por hora do técnico. Zero se não concluída.
+        data_tests: [not_null]
+
+  - name: int_paradas
+    description: Uma linha por parada, com os sinais herdados da ordem e o custo da parada.
+    columns:
+      - name: parada_id
+        description: Chave primária.
+        data_tests: [unique, not_null]
+      - name: custo_parada
+        description: Duração × custo por hora parada do equipamento.
+        data_tests: [not_null]
+      - name: eh_valida_kpi
+        description: Falso quando a ordem foi cancelada.
+        data_tests: [not_null]

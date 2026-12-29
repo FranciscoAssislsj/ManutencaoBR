@@ -1,0 +1,91 @@
+version: 2
+
+models:
+  - name: stg_equipamentos
+    description: Uma linha por equipamento, na versão da carga mais recente.
+    columns:
+      - name: equipamento_id
+        description: Chave primária.
+        data_tests: [unique, not_null]
+      - name: setor
+        description: Setor onde o equipamento está instalado.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Produção', 'Almoxarifado', 'Escritório Central', 'Oficina', 'Logística', 'TI']
+      - name: criticidade
+        description: Importância do equipamento para a operação.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Baixa', 'Média', 'Alta', 'Crítica']
+
+  - name: stg_tecnicos
+    description: Uma linha por técnico, na versão da carga mais recente. Não inclui e-mail nem telefone.
+    columns:
+      - name: tecnico_id
+        description: Chave primária.
+        data_tests: [unique, not_null]
+
+  - name: stg_ordens_servico
+    description: Uma linha por ordem de serviço, na versão da carga mais recente.
+    columns:
+      - name: ordem_servico_id
+        description: Chave primária.
+        data_tests: [unique, not_null]
+      - name: equipamento_id
+        description: Equipamento atendido.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_equipamentos')
+                field: equipamento_id
+      - name: tecnico_id
+        description: Técnico responsável.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_tecnicos')
+                field: tecnico_id
+      - name: tipo_manutencao
+        description: Tipo da manutenção.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Preventiva', 'Corretiva', 'Preditiva', 'Emergencial']
+      - name: prioridade
+        description: Prioridade da ordem.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Baixa', 'Média', 'Alta', 'Urgente']
+      - name: status
+        description: Situação da ordem.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Concluída', 'Em Execução', 'Em Aberto', 'Aguardando Peças', 'Cancelada']
+      - name: dias_ate_conclusao
+        description: Vem preenchido em todas as ordens, mas só vale para as concluídas (R5).
+
+  - name: stg_paradas_equipamento
+    description: Uma linha por parada, na versão da carga mais recente.
+    columns:
+      - name: parada_id
+        description: Chave primária.
+        data_tests: [unique, not_null]
+      - name: ordem_servico_id
+        description: Ordem ligada à parada. Uma ordem pode ter várias paradas.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_ordens_servico')
+                field: ordem_servico_id

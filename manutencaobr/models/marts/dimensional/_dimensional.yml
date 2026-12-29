@@ -1,0 +1,164 @@
+version: 2
+
+models:
+  - name: dim_equipamento
+    description: "Uma linha por equipamento."
+    columns:
+      - name: equipamento_id
+        description: "Chave primária. Equipamento."
+        data_tests: [unique, not_null]
+      - name: nome
+        description: "Nome do equipamento."
+      - name: tag
+        description: "Código do equipamento em campo."
+      - name: setor
+        description: "Setor do equipamento."
+      - name: criticidade
+        description: "Importância do equipamento para a operação."
+      - name: data_aquisicao
+        description: "Data de compra."
+      - name: custo_hora_parada
+        description: "Custo, em reais, de cada hora parada."
+
+  - name: dim_tecnico
+    description: "Uma linha por técnico, sem e-mail nem telefone."
+    columns:
+      - name: tecnico_id
+        description: "Chave primária. Técnico responsável."
+        data_tests: [unique, not_null]
+      - name: nome
+        description: "Nome do equipamento."
+      - name: especialidade
+        description: "Especialidade do técnico."
+      - name: nivel_experiencia
+        description: "Nível de experiência do técnico."
+      - name: custo_hora
+        description: "Custo, em reais, da hora de trabalho."
+
+  - name: dim_data
+    description: "Um dia por linha, do início do período de KPI até a data de referência."
+    columns:
+      - name: data
+        description: "Chave primária. Um dia do calendário."
+        data_tests: [unique, not_null]
+      - name: ano
+        description: "Ano."
+      - name: numero_mes
+        description: "Mês, de 1 a 12."
+      - name: mes
+        description: "Primeiro dia do mês."
+      - name: dentro_periodo_kpi
+        description: "Se o dia entra no cálculo de disponibilidade."
+      - name: horas_periodo
+        description: "Horas de operação consideradas (24 por dia, dentro do período de KPI)."
+
+  - name: fct_ordens_servico
+    description: "Uma linha por ordem, inclusive as canceladas, que vêm sinalizadas."
+    columns:
+      - name: ordem_servico_id
+        description: "Chave primária. Ordem de serviço."
+        data_tests: [unique, not_null]
+      - name: equipamento_id
+        description: "Equipamento."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_equipamento')
+                field: equipamento_id
+      - name: tecnico_id
+        description: "Técnico responsável."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_tecnico')
+                field: tecnico_id
+      - name: tipo_manutencao
+        description: "Preventiva, Corretiva, Preditiva ou Emergencial."
+      - name: prioridade
+        description: "Prioridade da ordem."
+      - name: status
+        description: "Situação da ordem."
+      - name: data_abertura
+        description: "Data de abertura."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_data')
+                field: data
+      - name: data_limite
+        description: "Abertura mais o prazo combinado."
+      - name: data_conclusao
+        description: "Data de conclusão. Nula se a ordem não foi concluída."
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('dim_data')
+                field: data
+      - name: prazo_dias
+        description: "Prazo combinado, em dias."
+      - name: dias_ate_conclusao
+        description: "Dias entre abertura e conclusão. Nulo se não concluída."
+      - name: concluida_no_prazo
+        description: "Se foi concluída dentro do prazo. Nulo se não concluída."
+      - name: horas_trabalhadas
+        description: "Horas de trabalho registradas na ordem."
+      - name: custo_material_realizado
+        description: "Custo de material. Zero se não concluída ou não informado."
+      - name: custo_mao_obra
+        description: "Horas trabalhadas × custo por hora do técnico, só de ordens concluídas."
+      - name: sem_custo_material
+        description: "Ordem concluída sem custo de material informado."
+      - name: eh_cancelada
+        description: "Ordem cancelada, excluída dos KPIs (R2)."
+      - name: eh_concluida
+        description: "Ordem concluída."
+      - name: eh_pendente
+        description: "Ordem Em Aberto, Em Execução ou Aguardando Peças."
+      - name: eh_falha
+        description: "Ligada a uma ordem Corretiva ou Emergencial (R4)."
+      - name: eh_preventiva
+        description: "Ordem Preventiva."
+
+  - name: fct_paradas
+    description: "Uma linha por parada, inclusive as de ordens canceladas, que vêm sinalizadas."
+    columns:
+      - name: parada_id
+        description: "Chave primária."
+        data_tests: [unique, not_null]
+      - name: ordem_servico_id
+        description: "Ordem de serviço."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('fct_ordens_servico')
+                field: ordem_servico_id
+      - name: equipamento_id
+        description: "Equipamento."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_equipamento')
+                field: equipamento_id
+      - name: data_parada
+        description: "Data de abertura da ordem, porque a origem não informa a data da parada."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_data')
+                field: data
+      - name: causa_parada
+        description: "Causa informada. Não define se é falha."
+      - name: duracao_horas
+        description: "Duração da parada, em horas."
+      - name: custo_parada
+        description: "Horas paradas × custo por hora parada, em reais."
+      - name: eh_valida_kpi
+        description: "Falso quando a ordem foi cancelada (R2)."
+      - name: eh_falha
+        description: "Ligada a uma ordem Corretiva ou Emergencial (R4)."

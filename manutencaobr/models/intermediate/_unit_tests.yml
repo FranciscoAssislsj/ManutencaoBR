@@ -1,0 +1,26 @@
+version: 2
+
+unit_tests:
+  - name: test_regras_da_ordem
+    description: Prazo, conclusão, custo e sinais para cada situação da ordem.
+    model: int_ordens_servico
+    given:
+      - input: ref('stg_tecnicos')
+        rows:
+          - {tecnico_id: 1, custo_hora: 100}
+      - input: ref('stg_ordens_servico')
+        rows:
+          # concluída no prazo, sem custo de material
+          - {ordem_servico_id: 1, tecnico_id: 1, tipo_manutencao: Corretiva, status: Concluída, data_abertura: '2025-01-30', prazo_dias: 5, dias_ate_conclusao: 5, horas_trabalhadas: 2, custo_material: null}
+          # concluída com atraso
+          - {ordem_servico_id: 2, tecnico_id: 1, tipo_manutencao: Preventiva, status: Concluída, data_abertura: '2025-01-10', prazo_dias: 5, dias_ate_conclusao: 6, horas_trabalhadas: 1.5, custo_material: 300}
+          # pendente: dias_ate_conclusao e custos são ignorados
+          - {ordem_servico_id: 3, tecnico_id: 1, tipo_manutencao: Preditiva, status: Em Aberto, data_abertura: '2025-01-10', prazo_dias: 5, dias_ate_conclusao: 3, horas_trabalhadas: 4, custo_material: 50}
+          # cancelada
+          - {ordem_servico_id: 4, tecnico_id: 1, tipo_manutencao: Emergencial, status: Cancelada, data_abertura: '2025-01-10', prazo_dias: 5, dias_ate_conclusao: 3, horas_trabalhadas: 4, custo_material: null}
+    expect:
+      rows:
+        - {ordem_servico_id: 1, data_limite: '2025-02-04', data_conclusao: '2025-02-04', concluida_no_prazo: true, custo_material_realizado: 0, custo_mao_obra: 200, sem_custo_material: true, eh_cancelada: false, eh_pendente: false, eh_falha: true, eh_preventiva: false}
+        - {ordem_servico_id: 2, data_limite: '2025-01-15', data_conclusao: '2025-01-16', concluida_no_prazo: false, custo_material_realizado: 300, custo_mao_obra: 150, sem_custo_material: false, eh_cancelada: false, eh_pendente: false, eh_falha: false, eh_preventiva: true}
+        - {ordem_servico_id: 3, data_limite: '2025-01-15', data_conclusao: null, concluida_no_prazo: null, custo_material_realizado: 0, custo_mao_obra: 0, sem_custo_material: false, eh_cancelada: false, eh_pendente: true, eh_falha: false, eh_preventiva: false}
+        - {ordem_servico_id: 4, data_limite: '2025-01-15', data_conclusao: null, concluida_no_prazo: null, custo_material_realizado: 0, custo_mao_obra: 0, sem_custo_material: false, eh_cancelada: true, eh_pendente: false, eh_falha: true, eh_preventiva: false}

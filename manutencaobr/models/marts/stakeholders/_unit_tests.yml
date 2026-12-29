@@ -1,0 +1,27 @@
+version: 2
+
+unit_tests:
+  - name: test_disponibilidade_mttr_mtbf
+    description: >
+      Ignora parada inválida e dia fora do período, separa falha de parada
+      programada e mantém o mês sem parada com MTTR e MTBF nulos.
+    model: mart_disponibilidade_mensal
+    given:
+      - input: ref('dim_equipamento')
+        rows:
+          - {equipamento_id: 1, setor: TI}
+      - input: ref('dim_data')
+        rows:
+          - {data: '2025-01-01', mes: '2025-01-01', dentro_periodo_kpi: true, horas_periodo: 24}
+          - {data: '2025-01-02', mes: '2025-01-01', dentro_periodo_kpi: true, horas_periodo: 24}
+          - {data: '2025-02-01', mes: '2025-02-01', dentro_periodo_kpi: true, horas_periodo: 24}
+          - {data: '2025-03-01', mes: '2025-03-01', dentro_periodo_kpi: false, horas_periodo: 0}
+      - input: ref('fct_paradas')
+        rows:
+          - {parada_id: 1, equipamento_id: 1, data_parada: '2025-01-01', duracao_horas: 12, custo_parada: 120, eh_valida_kpi: true, eh_falha: true}
+          - {parada_id: 2, equipamento_id: 1, data_parada: '2025-01-02', duracao_horas: 6, custo_parada: 60, eh_valida_kpi: true, eh_falha: false}
+          - {parada_id: 3, equipamento_id: 1, data_parada: '2025-01-02', duracao_horas: 10, custo_parada: 100, eh_valida_kpi: false, eh_falha: true}
+    expect:
+      rows:
+        - {equipamento_mes_id: '1-202501', horas_periodo: 48, qtd_paradas: 2, horas_paradas: 18, qtd_falhas: 1, custo_parada: 180, disponibilidade: 0.625, mttr_horas: 12, mtbf_horas: 36}
+        - {equipamento_mes_id: '1-202502', horas_periodo: 24, qtd_paradas: 0, horas_paradas: 0, qtd_falhas: 0, custo_parada: 0, disponibilidade: 1, mttr_horas: null, mtbf_horas: null}

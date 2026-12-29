@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: ingestao
+    description: Dados sintéticos carregados do GCS pelo Cloud Run, em modo append.
+    schema: staging
+    loader: Cloud Run (ingestao-manutencaobr)
+    config:
+      loaded_at_field: _PARTITIONTIME
+      freshness:
+        # Carga manual e dados estáticos: apenas avisa
+        warn_after: {count: 35, period: day}
+    tables:
+      - name: equipamentos
+        description: Cadastro de equipamentos. Pode repetir o id após um reenvio.
+      - name: tecnicos
+        description: Cadastro de técnicos, com e-mail e telefone fictícios.
+      - name: ordens_servico
+        description: Ordens de serviço.
+      - name: paradas_equipamento
+        description: Paradas de equipamentos, ligadas a uma ordem.

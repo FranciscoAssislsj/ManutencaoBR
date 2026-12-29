@@ -1,0 +1,23 @@
+select
+    ordem_servico_id,
+    equipamento_id,
+    tecnico_id,
+    tipo_manutencao,
+    prioridade,
+    status,
+    data_abertura,
+    data_limite,
+    data_conclusao,
+    prazo_dias,
+    dias_ate_conclusao,
+    concluida_no_prazo,
+    horas_trabalhadas,
+    custo_material_realizado,
+    custo_mao_obra,
+    sem_custo_material,
+    eh_cancelada,
+    eh_concluida,
+    eh_pendente,
+    eh_falha,
+    eh_preventiva
+from {{ ref('int_ordens_servico') }}
