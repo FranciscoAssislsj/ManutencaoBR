@@ -71,7 +71,10 @@ def ensure_dataset_and_tables(bq, dataset_id, location, tables):
     bq.create_dataset(dataset, exists_ok=True)
 
     for name, schema in tables.items():
-        bq.create_table(bigquery.Table(f"{dataset_id}.{name}", schema=schema), exists_ok=True)
+        table = bigquery.Table(f"{dataset_id}.{name}", schema=schema)
+        # Sem field: partição pela hora da carga (_PARTITIONTIME), usada para deduplicar no dbt.
+        table.time_partitioning = bigquery.TimePartitioning(type_=bigquery.TimePartitioningType.HOUR)
+        bq.create_table(table, exists_ok=True)
 
     logs = bigquery.Table(f"{dataset_id}.{LOG_TABLE}", schema=LOG_SCHEMA)
     logs.time_partitioning = bigquery.TimePartitioning(field="started_at")

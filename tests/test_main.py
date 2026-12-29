@@ -143,3 +143,12 @@ def test_ingest_end_to_end(monkeypatch):
     assert bq.load_table_from_json.call_count == 2
     for call in bq.load_table_from_json.call_args_list:
         assert set(call.args[0][0]) == log_fields
+
+
+def test_raw_tables_are_partitioned_by_ingestion_hour():
+    bq = MagicMock()
+    main.ensure_dataset_and_tables(bq, f"p.{DOMAIN}", "US", TABLES)
+    created = {c.args[0].table_id: c.args[0] for c in bq.create_table.call_args_list}
+    for name in TABLES:
+        assert created[name].time_partitioning.type_ == "HOUR"
+        assert created[name].time_partitioning.field is None

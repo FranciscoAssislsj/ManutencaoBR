@@ -1,0 +1,1500 @@
+{"id":1,"ordem_servico_id":4447,"causa_parada":"Falha Mecânica","duracao_horas":35.45}
+{"id":2,"ordem_servico_id":1058,"causa_parada":"Erro de Operação","duracao_horas":34.73}
+{"id":3,"ordem_servico_id":2991,"causa_parada":"Superaquecimento","duracao_horas":20.44}
+{"id":4,"ordem_servico_id":3728,"causa_parada":"Falha Elétrica","duracao_horas":2.92}
+{"id":5,"ordem_servico_id":4750,"causa_parada":"Vazamento","duracao_horas":28.98}
+{"id":6,"ordem_servico_id":1410,"causa_parada":"Falha Elétrica","duracao_horas":22.97}
+{"id":7,"ordem_servico_id":2169,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":8,"ordem_servico_id":4459,"causa_parada":"Falha Elétrica","duracao_horas":2.84}
+{"id":9,"ordem_servico_id":3404,"causa_parada":"Falha Mecânica","duracao_horas":26.69}
+{"id":10,"ordem_servico_id":1131,"causa_parada":"Falha Mecânica","duracao_horas":21.85}
+{"id":11,"ordem_servico_id":821,"causa_parada":"Falha Elétrica","duracao_horas":1.65}
+{"id":12,"ordem_servico_id":770,"causa_parada":"Desgaste","duracao_horas":5.4}
+{"id":13,"ordem_servico_id":4551,"causa_parada":"Parada Programada","duracao_horas":8.1}
+{"id":14,"ordem_servico_id":1362,"causa_parada":"Desgaste","duracao_horas":13.07}
+{"id":15,"ordem_servico_id":2251,"causa_parada":"Superaquecimento","duracao_horas":4.26}
+{"id":16,"ordem_servico_id":4154,"causa_parada":"Desgaste","duracao_horas":35.98}
+{"id":17,"ordem_servico_id":1072,"causa_parada":"Superaquecimento","duracao_horas":8.07}
+{"id":18,"ordem_servico_id":3555,"causa_parada":"Parada Programada","duracao_horas":22.51}
+{"id":19,"ordem_servico_id":3760,"causa_parada":"Superaquecimento","duracao_horas":4.27}
+{"id":20,"ordem_servico_id":3034,"causa_parada":"Desgaste","duracao_horas":41.87}
+{"id":21,"ordem_servico_id":3934,"causa_parada":"Vazamento","duracao_horas":5.51}
+{"id":22,"ordem_servico_id":3406,"causa_parada":"Parada Programada","duracao_horas":27.68}
+{"id":23,"ordem_servico_id":2089,"causa_parada":"Parada Programada","duracao_horas":2.69}
+{"id":24,"ordem_servico_id":3110,"causa_parada":"Vazamento","duracao_horas":29.39}
+{"id":25,"ordem_servico_id":294,"causa_parada":"Erro de Operação","duracao_horas":10.75}
+{"id":26,"ordem_servico_id":2528,"causa_parada":"Vazamento","duracao_horas":5.64}
+{"id":27,"ordem_servico_id":2363,"causa_parada":"Erro de Operação","duracao_horas":3.67}
+{"id":28,"ordem_servico_id":1319,"causa_parada":"Falha Elétrica","duracao_horas":9.81}
+{"id":29,"ordem_servico_id":2246,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":30,"ordem_servico_id":1353,"causa_parada":"Vazamento","duracao_horas":5.09}
+{"id":31,"ordem_servico_id":2401,"causa_parada":"Superaquecimento","duracao_horas":4.87}
+{"id":32,"ordem_servico_id":1154,"causa_parada":"Superaquecimento","duracao_horas":3.06}
+{"id":33,"ordem_servico_id":60,"causa_parada":"Desgaste","duracao_horas":15.08}
+{"id":34,"ordem_servico_id":2011,"causa_parada":"Parada Programada","duracao_horas":28.72}
+{"id":35,"ordem_servico_id":1218,"causa_parada":"Superaquecimento","duracao_horas":40.64}
+{"id":36,"ordem_servico_id":4355,"causa_parada":"Vazamento","duracao_horas":10.02}
+{"id":37,"ordem_servico_id":926,"causa_parada":"Desgaste","duracao_horas":3.92}
+{"id":38,"ordem_servico_id":3310,"causa_parada":"Falha Mecânica","duracao_horas":18.21}
+{"id":39,"ordem_servico_id":836,"causa_parada":"Desgaste","duracao_horas":18.27}
+{"id":40,"ordem_servico_id":4283,"causa_parada":"Parada Programada","duracao_horas":9.34}
+{"id":41,"ordem_servico_id":1143,"causa_parada":"Falha Mecânica","duracao_horas":3.41}
+{"id":42,"ordem_servico_id":4341,"causa_parada":"Desgaste","duracao_horas":12.45}
+{"id":43,"ordem_servico_id":3380,"causa_parada":"Erro de Operação","duracao_horas":4.81}
+{"id":44,"ordem_servico_id":961,"causa_parada":"Falha Mecânica","duracao_horas":7.89}
+{"id":45,"ordem_servico_id":1333,"causa_parada":"Desgaste","duracao_horas":20.65}
+{"id":46,"ordem_servico_id":240,"causa_parada":"Parada Programada","duracao_horas":10.9}
+{"id":47,"ordem_servico_id":1506,"causa_parada":"Falha Elétrica","duracao_horas":5.74}
+{"id":48,"ordem_servico_id":4456,"causa_parada":"Falha Mecânica","duracao_horas":14.63}
+{"id":49,"ordem_servico_id":3770,"causa_parada":"Erro de Operação","duracao_horas":4.53}
+{"id":50,"ordem_servico_id":1849,"causa_parada":"Erro de Operação","duracao_horas":15.0}
+{"id":51,"ordem_servico_id":318,"causa_parada":"Falha Elétrica","duracao_horas":8.5}
+{"id":52,"ordem_servico_id":3011,"causa_parada":"Vazamento","duracao_horas":4.22}
+{"id":53,"ordem_servico_id":4971,"causa_parada":"Parada Programada","duracao_horas":1.7}
+{"id":54,"ordem_servico_id":2191,"causa_parada":"Erro de Operação","duracao_horas":48.0}
+{"id":55,"ordem_servico_id":636,"causa_parada":"Desgaste","duracao_horas":38.45}
+{"id":56,"ordem_servico_id":1353,"causa_parada":"Falha Elétrica","duracao_horas":22.26}
+{"id":57,"ordem_servico_id":3956,"causa_parada":"Desgaste","duracao_horas":17.76}
+{"id":58,"ordem_servico_id":3042,"causa_parada":"Falha Elétrica","duracao_horas":4.27}
+{"id":59,"ordem_servico_id":1822,"causa_parada":"Falha Mecânica","duracao_horas":3.08}
+{"id":60,"ordem_servico_id":1643,"causa_parada":"Erro de Operação","duracao_horas":1.4}
+{"id":61,"ordem_servico_id":2741,"causa_parada":"Desgaste","duracao_horas":7.57}
+{"id":62,"ordem_servico_id":4068,"causa_parada":"Parada Programada","duracao_horas":8.31}
+{"id":63,"ordem_servico_id":124,"causa_parada":"Erro de Operação","duracao_horas":22.67}
+{"id":64,"ordem_servico_id":4138,"causa_parada":"Falha Mecânica","duracao_horas":38.1}
+{"id":65,"ordem_servico_id":3192,"causa_parada":"Parada Programada","duracao_horas":37.67}
+{"id":66,"ordem_servico_id":2342,"causa_parada":"Superaquecimento","duracao_horas":16.86}
+{"id":67,"ordem_servico_id":4868,"causa_parada":"Desgaste","duracao_horas":1.55}
+{"id":68,"ordem_servico_id":1294,"causa_parada":"Falha Elétrica","duracao_horas":10.4}
+{"id":69,"ordem_servico_id":2634,"causa_parada":"Desgaste","duracao_horas":6.03}
+{"id":70,"ordem_servico_id":4575,"causa_parada":"Falha Elétrica","duracao_horas":25.73}
+{"id":71,"ordem_servico_id":1364,"causa_parada":"Parada Programada","duracao_horas":27.57}
+{"id":72,"ordem_servico_id":654,"causa_parada":"Desgaste","duracao_horas":1.43}
+{"id":73,"ordem_servico_id":4997,"causa_parada":"Vazamento","duracao_horas":48.0}
+{"id":74,"ordem_servico_id":883,"causa_parada":"Erro de Operação","duracao_horas":28.99}
+{"id":75,"ordem_servico_id":3611,"causa_parada":"Desgaste","duracao_horas":4.81}
+{"id":76,"ordem_servico_id":3654,"causa_parada":"Falha Mecânica","duracao_horas":9.01}
+{"id":77,"ordem_servico_id":806,"causa_parada":"Vazamento","duracao_horas":10.66}
+{"id":78,"ordem_servico_id":600,"causa_parada":"Desgaste","duracao_horas":5.19}
+{"id":79,"ordem_servico_id":1371,"causa_parada":"Superaquecimento","duracao_horas":3.68}
+{"id":80,"ordem_servico_id":643,"causa_parada":"Desgaste","duracao_horas":5.95}
+{"id":81,"ordem_servico_id":1205,"causa_parada":"Vazamento","duracao_horas":3.77}
+{"id":82,"ordem_servico_id":3065,"causa_parada":"Superaquecimento","duracao_horas":8.95}
+{"id":83,"ordem_servico_id":4262,"causa_parada":"Falha Elétrica","duracao_horas":5.9}
+{"id":84,"ordem_servico_id":4865,"causa_parada":"Erro de Operação","duracao_horas":23.1}
+{"id":85,"ordem_servico_id":2471,"causa_parada":"Vazamento","duracao_horas":10.35}
+{"id":86,"ordem_servico_id":4122,"causa_parada":"Erro de Operação","duracao_horas":47.83}
+{"id":87,"ordem_servico_id":2402,"causa_parada":"Falha Elétrica","duracao_horas":19.98}
+{"id":88,"ordem_servico_id":4969,"causa_parada":"Desgaste","duracao_horas":19.89}
+{"id":89,"ordem_servico_id":3143,"causa_parada":"Erro de Operação","duracao_horas":12.29}
+{"id":90,"ordem_servico_id":826,"causa_parada":"Desgaste","duracao_horas":16.23}
+{"id":91,"ordem_servico_id":3741,"causa_parada":"Vazamento","duracao_horas":9.1}
+{"id":92,"ordem_servico_id":1426,"causa_parada":"Parada Programada","duracao_horas":15.92}
+{"id":93,"ordem_servico_id":4774,"causa_parada":"Vazamento","duracao_horas":26.41}
+{"id":94,"ordem_servico_id":2660,"causa_parada":"Desgaste","duracao_horas":38.88}
+{"id":95,"ordem_servico_id":226,"causa_parada":"Superaquecimento","duracao_horas":33.82}
+{"id":96,"ordem_servico_id":3315,"causa_parada":"Vazamento","duracao_horas":7.24}
+{"id":97,"ordem_servico_id":2267,"causa_parada":"Desgaste","duracao_horas":22.17}
+{"id":98,"ordem_servico_id":76,"causa_parada":"Superaquecimento","duracao_horas":8.57}
+{"id":99,"ordem_servico_id":2449,"causa_parada":"Falha Mecânica","duracao_horas":6.63}
+{"id":100,"ordem_servico_id":3348,"causa_parada":"Superaquecimento","duracao_horas":2.78}
+{"id":101,"ordem_servico_id":2845,"causa_parada":"Superaquecimento","duracao_horas":6.73}
+{"id":102,"ordem_servico_id":4306,"causa_parada":"Parada Programada","duracao_horas":6.32}
+{"id":103,"ordem_servico_id":4398,"causa_parada":"Parada Programada","duracao_horas":31.16}
+{"id":104,"ordem_servico_id":1423,"causa_parada":"Parada Programada","duracao_horas":36.51}
+{"id":105,"ordem_servico_id":2659,"causa_parada":"Superaquecimento","duracao_horas":8.87}
+{"id":106,"ordem_servico_id":1752,"causa_parada":"Vazamento","duracao_horas":20.69}
+{"id":107,"ordem_servico_id":4317,"causa_parada":"Vazamento","duracao_horas":48.0}
+{"id":108,"ordem_servico_id":3221,"causa_parada":"Falha Mecânica","duracao_horas":31.81}
+{"id":109,"ordem_servico_id":2284,"causa_parada":"Parada Programada","duracao_horas":22.17}
+{"id":110,"ordem_servico_id":720,"causa_parada":"Vazamento","duracao_horas":4.38}
+{"id":111,"ordem_servico_id":1477,"causa_parada":"Vazamento","duracao_horas":7.61}
+{"id":112,"ordem_servico_id":4595,"causa_parada":"Falha Elétrica","duracao_horas":19.71}
+{"id":113,"ordem_servico_id":2513,"causa_parada":"Superaquecimento","duracao_horas":4.81}
+{"id":114,"ordem_servico_id":690,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":115,"ordem_servico_id":3676,"causa_parada":"Falha Elétrica","duracao_horas":11.62}
+{"id":116,"ordem_servico_id":1588,"causa_parada":"Vazamento","duracao_horas":12.27}
+{"id":117,"ordem_servico_id":4616,"causa_parada":"Falha Mecânica","duracao_horas":18.14}
+{"id":118,"ordem_servico_id":2728,"causa_parada":"Superaquecimento","duracao_horas":17.73}
+{"id":119,"ordem_servico_id":1250,"causa_parada":"Falha Mecânica","duracao_horas":42.17}
+{"id":120,"ordem_servico_id":2975,"causa_parada":"Superaquecimento","duracao_horas":20.07}
+{"id":121,"ordem_servico_id":456,"causa_parada":"Desgaste","duracao_horas":12.79}
+{"id":122,"ordem_servico_id":4888,"causa_parada":"Falha Elétrica","duracao_horas":6.26}
+{"id":123,"ordem_servico_id":1934,"causa_parada":"Falha Mecânica","duracao_horas":8.73}
+{"id":124,"ordem_servico_id":1139,"causa_parada":"Desgaste","duracao_horas":25.63}
+{"id":125,"ordem_servico_id":1888,"causa_parada":"Falha Mecânica","duracao_horas":9.54}
+{"id":126,"ordem_servico_id":3366,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":127,"ordem_servico_id":3070,"causa_parada":"Erro de Operação","duracao_horas":11.82}
+{"id":128,"ordem_servico_id":4915,"causa_parada":"Vazamento","duracao_horas":11.01}
+{"id":129,"ordem_servico_id":622,"causa_parada":"Desgaste","duracao_horas":32.22}
+{"id":130,"ordem_servico_id":4630,"causa_parada":"Desgaste","duracao_horas":6.96}
+{"id":131,"ordem_servico_id":4709,"causa_parada":"Vazamento","duracao_horas":7.65}
+{"id":132,"ordem_servico_id":4184,"causa_parada":"Superaquecimento","duracao_horas":3.43}
+{"id":133,"ordem_servico_id":1373,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":134,"ordem_servico_id":4801,"causa_parada":"Vazamento","duracao_horas":7.54}
+{"id":135,"ordem_servico_id":3439,"causa_parada":"Desgaste","duracao_horas":7.13}
+{"id":136,"ordem_servico_id":1822,"causa_parada":"Erro de Operação","duracao_horas":14.32}
+{"id":137,"ordem_servico_id":4442,"causa_parada":"Falha Mecânica","duracao_horas":34.79}
+{"id":138,"ordem_servico_id":158,"causa_parada":"Falha Mecânica","duracao_horas":18.39}
+{"id":139,"ordem_servico_id":788,"causa_parada":"Desgaste","duracao_horas":3.55}
+{"id":140,"ordem_servico_id":49,"causa_parada":"Vazamento","duracao_horas":5.08}
+{"id":141,"ordem_servico_id":4735,"causa_parada":"Falha Mecânica","duracao_horas":1.62}
+{"id":142,"ordem_servico_id":2149,"causa_parada":"Superaquecimento","duracao_horas":16.42}
+{"id":143,"ordem_servico_id":749,"causa_parada":"Desgaste","duracao_horas":9.99}
+{"id":144,"ordem_servico_id":1931,"causa_parada":"Desgaste","duracao_horas":12.69}
+{"id":145,"ordem_servico_id":3907,"causa_parada":"Desgaste","duracao_horas":10.51}
+{"id":146,"ordem_servico_id":1185,"causa_parada":"Falha Elétrica","duracao_horas":11.89}
+{"id":147,"ordem_servico_id":246,"causa_parada":"Falha Elétrica","duracao_horas":1.79}
+{"id":148,"ordem_servico_id":2786,"causa_parada":"Desgaste","duracao_horas":2.42}
+{"id":149,"ordem_servico_id":300,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":150,"ordem_servico_id":3847,"causa_parada":"Desgaste","duracao_horas":5.09}
+{"id":151,"ordem_servico_id":2862,"causa_parada":"Falha Elétrica","duracao_horas":10.65}
+{"id":152,"ordem_servico_id":2222,"causa_parada":"Erro de Operação","duracao_horas":4.17}
+{"id":153,"ordem_servico_id":4051,"causa_parada":"Erro de Operação","duracao_horas":20.62}
+{"id":154,"ordem_servico_id":4533,"causa_parada":"Parada Programada","duracao_horas":4.0}
+{"id":155,"ordem_servico_id":4751,"causa_parada":"Superaquecimento","duracao_horas":5.37}
+{"id":156,"ordem_servico_id":2462,"causa_parada":"Superaquecimento","duracao_horas":23.02}
+{"id":157,"ordem_servico_id":3425,"causa_parada":"Parada Programada","duracao_horas":12.78}
+{"id":158,"ordem_servico_id":95,"causa_parada":"Superaquecimento","duracao_horas":3.28}
+{"id":159,"ordem_servico_id":2856,"causa_parada":"Desgaste","duracao_horas":3.13}
+{"id":160,"ordem_servico_id":1629,"causa_parada":"Superaquecimento","duracao_horas":15.75}
+{"id":161,"ordem_servico_id":2298,"causa_parada":"Falha Elétrica","duracao_horas":31.33}
+{"id":162,"ordem_servico_id":237,"causa_parada":"Superaquecimento","duracao_horas":5.78}
+{"id":163,"ordem_servico_id":1827,"causa_parada":"Desgaste","duracao_horas":5.4}
+{"id":164,"ordem_servico_id":1693,"causa_parada":"Parada Programada","duracao_horas":6.88}
+{"id":165,"ordem_servico_id":2094,"causa_parada":"Parada Programada","duracao_horas":16.46}
+{"id":166,"ordem_servico_id":2054,"causa_parada":"Desgaste","duracao_horas":48.0}
+{"id":167,"ordem_servico_id":2006,"causa_parada":"Superaquecimento","duracao_horas":33.62}
+{"id":168,"ordem_servico_id":2152,"causa_parada":"Desgaste","duracao_horas":3.82}
+{"id":169,"ordem_servico_id":4507,"causa_parada":"Parada Programada","duracao_horas":1.47}
+{"id":170,"ordem_servico_id":3160,"causa_parada":"Desgaste","duracao_horas":19.05}
+{"id":171,"ordem_servico_id":3477,"causa_parada":"Falha Mecânica","duracao_horas":6.08}
+{"id":172,"ordem_servico_id":4325,"causa_parada":"Superaquecimento","duracao_horas":6.14}
+{"id":173,"ordem_servico_id":1839,"causa_parada":"Desgaste","duracao_horas":18.2}
+{"id":174,"ordem_servico_id":197,"causa_parada":"Superaquecimento","duracao_horas":26.34}
+{"id":175,"ordem_servico_id":4654,"causa_parada":"Falha Elétrica","duracao_horas":11.53}
+{"id":176,"ordem_servico_id":1173,"causa_parada":"Superaquecimento","duracao_horas":11.53}
+{"id":177,"ordem_servico_id":3222,"causa_parada":"Desgaste","duracao_horas":19.98}
+{"id":178,"ordem_servico_id":182,"causa_parada":"Falha Mecânica","duracao_horas":5.99}
+{"id":179,"ordem_servico_id":37,"causa_parada":"Vazamento","duracao_horas":8.48}
+{"id":180,"ordem_servico_id":239,"causa_parada":"Parada Programada","duracao_horas":3.34}
+{"id":181,"ordem_servico_id":1088,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":182,"ordem_servico_id":2341,"causa_parada":"Falha Mecânica","duracao_horas":20.14}
+{"id":183,"ordem_servico_id":4587,"causa_parada":"Erro de Operação","duracao_horas":19.28}
+{"id":184,"ordem_servico_id":330,"causa_parada":"Falha Mecânica","duracao_horas":2.61}
+{"id":185,"ordem_servico_id":4602,"causa_parada":"Erro de Operação","duracao_horas":10.6}
+{"id":186,"ordem_servico_id":258,"causa_parada":"Desgaste","duracao_horas":16.31}
+{"id":187,"ordem_servico_id":4209,"causa_parada":"Superaquecimento","duracao_horas":12.6}
+{"id":188,"ordem_servico_id":1348,"causa_parada":"Desgaste","duracao_horas":48.0}
+{"id":189,"ordem_servico_id":2088,"causa_parada":"Falha Mecânica","duracao_horas":23.07}
+{"id":190,"ordem_servico_id":3352,"causa_parada":"Erro de Operação","duracao_horas":1.96}
+{"id":191,"ordem_servico_id":2806,"causa_parada":"Falha Mecânica","duracao_horas":12.43}
+{"id":192,"ordem_servico_id":815,"causa_parada":"Vazamento","duracao_horas":16.21}
+{"id":193,"ordem_servico_id":2729,"causa_parada":"Desgaste","duracao_horas":7.93}
+{"id":194,"ordem_servico_id":929,"causa_parada":"Parada Programada","duracao_horas":7.53}
+{"id":195,"ordem_servico_id":3324,"causa_parada":"Erro de Operação","duracao_horas":1.81}
+{"id":196,"ordem_servico_id":3370,"causa_parada":"Erro de Operação","duracao_horas":4.39}
+{"id":197,"ordem_servico_id":1859,"causa_parada":"Falha Mecânica","duracao_horas":31.27}
+{"id":198,"ordem_servico_id":2318,"causa_parada":"Erro de Operação","duracao_horas":8.07}
+{"id":199,"ordem_servico_id":165,"causa_parada":"Vazamento","duracao_horas":25.71}
+{"id":200,"ordem_servico_id":525,"causa_parada":"Vazamento","duracao_horas":8.67}
+{"id":201,"ordem_servico_id":1043,"causa_parada":"Falha Mecânica","duracao_horas":4.94}
+{"id":202,"ordem_servico_id":480,"causa_parada":"Parada Programada","duracao_horas":11.05}
+{"id":203,"ordem_servico_id":3414,"causa_parada":"Vazamento","duracao_horas":3.54}
+{"id":204,"ordem_servico_id":2447,"causa_parada":"Falha Mecânica","duracao_horas":5.93}
+{"id":205,"ordem_servico_id":4505,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":206,"ordem_servico_id":1535,"causa_parada":"Superaquecimento","duracao_horas":15.59}
+{"id":207,"ordem_servico_id":3368,"causa_parada":"Falha Elétrica","duracao_horas":28.39}
+{"id":208,"ordem_servico_id":2467,"causa_parada":"Superaquecimento","duracao_horas":19.55}
+{"id":209,"ordem_servico_id":3124,"causa_parada":"Superaquecimento","duracao_horas":5.03}
+{"id":210,"ordem_servico_id":961,"causa_parada":"Desgaste","duracao_horas":8.32}
+{"id":211,"ordem_servico_id":211,"causa_parada":"Desgaste","duracao_horas":16.62}
+{"id":212,"ordem_servico_id":499,"causa_parada":"Parada Programada","duracao_horas":6.96}
+{"id":213,"ordem_servico_id":4334,"causa_parada":"Erro de Operação","duracao_horas":3.8}
+{"id":214,"ordem_servico_id":760,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":215,"ordem_servico_id":3437,"causa_parada":"Parada Programada","duracao_horas":15.28}
+{"id":216,"ordem_servico_id":2591,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":217,"ordem_servico_id":1085,"causa_parada":"Desgaste","duracao_horas":5.19}
+{"id":218,"ordem_servico_id":4371,"causa_parada":"Superaquecimento","duracao_horas":3.63}
+{"id":219,"ordem_servico_id":2850,"causa_parada":"Vazamento","duracao_horas":2.6}
+{"id":220,"ordem_servico_id":1627,"causa_parada":"Falha Elétrica","duracao_horas":18.99}
+{"id":221,"ordem_servico_id":3388,"causa_parada":"Superaquecimento","duracao_horas":43.57}
+{"id":222,"ordem_servico_id":3949,"causa_parada":"Erro de Operação","duracao_horas":48.0}
+{"id":223,"ordem_servico_id":880,"causa_parada":"Parada Programada","duracao_horas":5.04}
+{"id":224,"ordem_servico_id":4975,"causa_parada":"Vazamento","duracao_horas":1.45}
+{"id":225,"ordem_servico_id":2083,"causa_parada":"Vazamento","duracao_horas":9.37}
+{"id":226,"ordem_servico_id":2148,"causa_parada":"Parada Programada","duracao_horas":4.33}
+{"id":227,"ordem_servico_id":1162,"causa_parada":"Superaquecimento","duracao_horas":1.19}
+{"id":228,"ordem_servico_id":1828,"causa_parada":"Superaquecimento","duracao_horas":13.06}
+{"id":229,"ordem_servico_id":3703,"causa_parada":"Superaquecimento","duracao_horas":22.68}
+{"id":230,"ordem_servico_id":3553,"causa_parada":"Falha Mecânica","duracao_horas":3.61}
+{"id":231,"ordem_servico_id":4602,"causa_parada":"Falha Mecânica","duracao_horas":5.31}
+{"id":232,"ordem_servico_id":583,"causa_parada":"Falha Mecânica","duracao_horas":10.1}
+{"id":233,"ordem_servico_id":1930,"causa_parada":"Superaquecimento","duracao_horas":27.61}
+{"id":234,"ordem_servico_id":1229,"causa_parada":"Vazamento","duracao_horas":7.08}
+{"id":235,"ordem_servico_id":4145,"causa_parada":"Falha Mecânica","duracao_horas":39.88}
+{"id":236,"ordem_servico_id":2288,"causa_parada":"Erro de Operação","duracao_horas":20.21}
+{"id":237,"ordem_servico_id":214,"causa_parada":"Desgaste","duracao_horas":6.82}
+{"id":238,"ordem_servico_id":666,"causa_parada":"Desgaste","duracao_horas":14.82}
+{"id":239,"ordem_servico_id":4469,"causa_parada":"Superaquecimento","duracao_horas":9.27}
+{"id":240,"ordem_servico_id":1646,"causa_parada":"Desgaste","duracao_horas":3.85}
+{"id":241,"ordem_servico_id":1035,"causa_parada":"Desgaste","duracao_horas":1.42}
+{"id":242,"ordem_servico_id":1955,"causa_parada":"Erro de Operação","duracao_horas":9.2}
+{"id":243,"ordem_servico_id":2508,"causa_parada":"Falha Elétrica","duracao_horas":23.63}
+{"id":244,"ordem_servico_id":2360,"causa_parada":"Vazamento","duracao_horas":4.46}
+{"id":245,"ordem_servico_id":2366,"causa_parada":"Falha Elétrica","duracao_horas":11.1}
+{"id":246,"ordem_servico_id":4961,"causa_parada":"Vazamento","duracao_horas":3.94}
+{"id":247,"ordem_servico_id":2760,"causa_parada":"Vazamento","duracao_horas":12.16}
+{"id":248,"ordem_servico_id":4287,"causa_parada":"Vazamento","duracao_horas":10.96}
+{"id":249,"ordem_servico_id":2437,"causa_parada":"Erro de Operação","duracao_horas":9.97}
+{"id":250,"ordem_servico_id":3945,"causa_parada":"Superaquecimento","duracao_horas":1.98}
+{"id":251,"ordem_servico_id":2805,"causa_parada":"Superaquecimento","duracao_horas":12.07}
+{"id":252,"ordem_servico_id":1126,"causa_parada":"Parada Programada","duracao_horas":6.49}
+{"id":253,"ordem_servico_id":2053,"causa_parada":"Superaquecimento","duracao_horas":10.88}
+{"id":254,"ordem_servico_id":1754,"causa_parada":"Desgaste","duracao_horas":6.9}
+{"id":255,"ordem_servico_id":3598,"causa_parada":"Vazamento","duracao_horas":1.67}
+{"id":256,"ordem_servico_id":1037,"causa_parada":"Vazamento","duracao_horas":35.19}
+{"id":257,"ordem_servico_id":2653,"causa_parada":"Desgaste","duracao_horas":4.91}
+{"id":258,"ordem_servico_id":2676,"causa_parada":"Erro de Operação","duracao_horas":31.28}
+{"id":259,"ordem_servico_id":3537,"causa_parada":"Desgaste","duracao_horas":48.0}
+{"id":260,"ordem_servico_id":4684,"causa_parada":"Falha Mecânica","duracao_horas":4.68}
+{"id":261,"ordem_servico_id":4587,"causa_parada":"Vazamento","duracao_horas":6.11}
+{"id":262,"ordem_servico_id":4207,"causa_parada":"Parada Programada","duracao_horas":6.82}
+{"id":263,"ordem_servico_id":3023,"causa_parada":"Superaquecimento","duracao_horas":4.08}
+{"id":264,"ordem_servico_id":2454,"causa_parada":"Superaquecimento","duracao_horas":6.77}
+{"id":265,"ordem_servico_id":6,"causa_parada":"Falha Elétrica","duracao_horas":10.51}
+{"id":266,"ordem_servico_id":2439,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":267,"ordem_servico_id":2642,"causa_parada":"Parada Programada","duracao_horas":16.62}
+{"id":268,"ordem_servico_id":1064,"causa_parada":"Parada Programada","duracao_horas":47.19}
+{"id":269,"ordem_servico_id":4681,"causa_parada":"Superaquecimento","duracao_horas":3.08}
+{"id":270,"ordem_servico_id":1327,"causa_parada":"Superaquecimento","duracao_horas":5.63}
+{"id":271,"ordem_servico_id":3139,"causa_parada":"Erro de Operação","duracao_horas":1.51}
+{"id":272,"ordem_servico_id":4782,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":273,"ordem_servico_id":2584,"causa_parada":"Vazamento","duracao_horas":23.23}
+{"id":274,"ordem_servico_id":3642,"causa_parada":"Desgaste","duracao_horas":25.21}
+{"id":275,"ordem_servico_id":1579,"causa_parada":"Falha Mecânica","duracao_horas":15.0}
+{"id":276,"ordem_servico_id":4311,"causa_parada":"Erro de Operação","duracao_horas":17.57}
+{"id":277,"ordem_servico_id":2077,"causa_parada":"Parada Programada","duracao_horas":15.17}
+{"id":278,"ordem_servico_id":4458,"causa_parada":"Erro de Operação","duracao_horas":13.73}
+{"id":279,"ordem_servico_id":4862,"causa_parada":"Superaquecimento","duracao_horas":16.53}
+{"id":280,"ordem_servico_id":2839,"causa_parada":"Parada Programada","duracao_horas":7.58}
+{"id":281,"ordem_servico_id":3825,"causa_parada":"Parada Programada","duracao_horas":29.38}
+{"id":282,"ordem_servico_id":4853,"causa_parada":"Desgaste","duracao_horas":6.37}
+{"id":283,"ordem_servico_id":1799,"causa_parada":"Superaquecimento","duracao_horas":17.57}
+{"id":284,"ordem_servico_id":1556,"causa_parada":"Vazamento","duracao_horas":28.99}
+{"id":285,"ordem_servico_id":1460,"causa_parada":"Vazamento","duracao_horas":5.92}
+{"id":286,"ordem_servico_id":4659,"causa_parada":"Falha Mecânica","duracao_horas":4.05}
+{"id":287,"ordem_servico_id":2297,"causa_parada":"Parada Programada","duracao_horas":15.89}
+{"id":288,"ordem_servico_id":3478,"causa_parada":"Falha Mecânica","duracao_horas":22.62}
+{"id":289,"ordem_servico_id":3045,"causa_parada":"Falha Elétrica","duracao_horas":13.83}
+{"id":290,"ordem_servico_id":3975,"causa_parada":"Desgaste","duracao_horas":13.49}
+{"id":291,"ordem_servico_id":3631,"causa_parada":"Falha Elétrica","duracao_horas":13.97}
+{"id":292,"ordem_servico_id":774,"causa_parada":"Erro de Operação","duracao_horas":1.52}
+{"id":293,"ordem_servico_id":327,"causa_parada":"Desgaste","duracao_horas":16.82}
+{"id":294,"ordem_servico_id":4561,"causa_parada":"Falha Mecânica","duracao_horas":3.74}
+{"id":295,"ordem_servico_id":1648,"causa_parada":"Falha Mecânica","duracao_horas":17.51}
+{"id":296,"ordem_servico_id":1380,"causa_parada":"Vazamento","duracao_horas":12.08}
+{"id":297,"ordem_servico_id":3633,"causa_parada":"Falha Elétrica","duracao_horas":33.75}
+{"id":298,"ordem_servico_id":3320,"causa_parada":"Erro de Operação","duracao_horas":15.61}
+{"id":299,"ordem_servico_id":4621,"causa_parada":"Falha Mecânica","duracao_horas":28.2}
+{"id":300,"ordem_servico_id":16,"causa_parada":"Erro de Operação","duracao_horas":13.89}
+{"id":301,"ordem_servico_id":425,"causa_parada":"Vazamento","duracao_horas":48.0}
+{"id":302,"ordem_servico_id":1864,"causa_parada":"Desgaste","duracao_horas":9.8}
+{"id":303,"ordem_servico_id":4850,"causa_parada":"Vazamento","duracao_horas":15.87}
+{"id":304,"ordem_servico_id":3703,"causa_parada":"Falha Mecânica","duracao_horas":8.45}
+{"id":305,"ordem_servico_id":2044,"causa_parada":"Erro de Operação","duracao_horas":3.39}
+{"id":306,"ordem_servico_id":3435,"causa_parada":"Vazamento","duracao_horas":8.86}
+{"id":307,"ordem_servico_id":4931,"causa_parada":"Desgaste","duracao_horas":16.01}
+{"id":308,"ordem_servico_id":387,"causa_parada":"Vazamento","duracao_horas":12.02}
+{"id":309,"ordem_servico_id":500,"causa_parada":"Erro de Operação","duracao_horas":3.01}
+{"id":310,"ordem_servico_id":211,"causa_parada":"Vazamento","duracao_horas":7.7}
+{"id":311,"ordem_servico_id":4751,"causa_parada":"Erro de Operação","duracao_horas":3.47}
+{"id":312,"ordem_servico_id":2054,"causa_parada":"Parada Programada","duracao_horas":10.44}
+{"id":313,"ordem_servico_id":3845,"causa_parada":"Falha Mecânica","duracao_horas":9.77}
+{"id":314,"ordem_servico_id":1313,"causa_parada":"Falha Mecânica","duracao_horas":4.95}
+{"id":315,"ordem_servico_id":1935,"causa_parada":"Falha Mecânica","duracao_horas":18.07}
+{"id":316,"ordem_servico_id":4357,"causa_parada":"Falha Elétrica","duracao_horas":14.97}
+{"id":317,"ordem_servico_id":3952,"causa_parada":"Superaquecimento","duracao_horas":3.92}
+{"id":318,"ordem_servico_id":862,"causa_parada":"Superaquecimento","duracao_horas":13.31}
+{"id":319,"ordem_servico_id":1128,"causa_parada":"Desgaste","duracao_horas":37.82}
+{"id":320,"ordem_servico_id":3602,"causa_parada":"Superaquecimento","duracao_horas":5.58}
+{"id":321,"ordem_servico_id":1502,"causa_parada":"Vazamento","duracao_horas":12.5}
+{"id":322,"ordem_servico_id":4256,"causa_parada":"Parada Programada","duracao_horas":8.04}
+{"id":323,"ordem_servico_id":1806,"causa_parada":"Desgaste","duracao_horas":9.28}
+{"id":324,"ordem_servico_id":2822,"causa_parada":"Superaquecimento","duracao_horas":1.97}
+{"id":325,"ordem_servico_id":1557,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":326,"ordem_servico_id":2785,"causa_parada":"Erro de Operação","duracao_horas":11.02}
+{"id":327,"ordem_servico_id":3786,"causa_parada":"Desgaste","duracao_horas":17.44}
+{"id":328,"ordem_servico_id":1535,"causa_parada":"Falha Mecânica","duracao_horas":8.92}
+{"id":329,"ordem_servico_id":4160,"causa_parada":"Falha Elétrica","duracao_horas":25.54}
+{"id":330,"ordem_servico_id":3689,"causa_parada":"Superaquecimento","duracao_horas":2.73}
+{"id":331,"ordem_servico_id":372,"causa_parada":"Vazamento","duracao_horas":3.39}
+{"id":332,"ordem_servico_id":1772,"causa_parada":"Erro de Operação","duracao_horas":4.73}
+{"id":333,"ordem_servico_id":3756,"causa_parada":"Superaquecimento","duracao_horas":19.46}
+{"id":334,"ordem_servico_id":2254,"causa_parada":"Erro de Operação","duracao_horas":48.0}
+{"id":335,"ordem_servico_id":4707,"causa_parada":"Vazamento","duracao_horas":45.59}
+{"id":336,"ordem_servico_id":4624,"causa_parada":"Vazamento","duracao_horas":7.58}
+{"id":337,"ordem_servico_id":2369,"causa_parada":"Falha Elétrica","duracao_horas":15.3}
+{"id":338,"ordem_servico_id":1600,"causa_parada":"Desgaste","duracao_horas":5.47}
+{"id":339,"ordem_servico_id":4288,"causa_parada":"Vazamento","duracao_horas":8.09}
+{"id":340,"ordem_servico_id":1517,"causa_parada":"Falha Mecânica","duracao_horas":21.6}
+{"id":341,"ordem_servico_id":941,"causa_parada":"Desgaste","duracao_horas":2.94}
+{"id":342,"ordem_servico_id":3668,"causa_parada":"Erro de Operação","duracao_horas":5.75}
+{"id":343,"ordem_servico_id":2328,"causa_parada":"Erro de Operação","duracao_horas":4.24}
+{"id":344,"ordem_servico_id":2032,"causa_parada":"Falha Mecânica","duracao_horas":6.36}
+{"id":345,"ordem_servico_id":4907,"causa_parada":"Falha Mecânica","duracao_horas":3.37}
+{"id":346,"ordem_servico_id":2396,"causa_parada":"Desgaste","duracao_horas":9.74}
+{"id":347,"ordem_servico_id":4444,"causa_parada":"Desgaste","duracao_horas":13.2}
+{"id":348,"ordem_servico_id":1902,"causa_parada":"Desgaste","duracao_horas":36.42}
+{"id":349,"ordem_servico_id":2660,"causa_parada":"Parada Programada","duracao_horas":3.51}
+{"id":350,"ordem_servico_id":135,"causa_parada":"Desgaste","duracao_horas":4.25}
+{"id":351,"ordem_servico_id":26,"causa_parada":"Parada Programada","duracao_horas":2.72}
+{"id":352,"ordem_servico_id":992,"causa_parada":"Desgaste","duracao_horas":13.83}
+{"id":353,"ordem_servico_id":3629,"causa_parada":"Falha Mecânica","duracao_horas":3.15}
+{"id":354,"ordem_servico_id":2022,"causa_parada":"Desgaste","duracao_horas":13.02}
+{"id":355,"ordem_servico_id":4625,"causa_parada":"Vazamento","duracao_horas":3.56}
+{"id":356,"ordem_servico_id":3117,"causa_parada":"Parada Programada","duracao_horas":21.28}
+{"id":357,"ordem_servico_id":847,"causa_parada":"Falha Elétrica","duracao_horas":30.35}
+{"id":358,"ordem_servico_id":674,"causa_parada":"Falha Elétrica","duracao_horas":12.28}
+{"id":359,"ordem_servico_id":4466,"causa_parada":"Falha Elétrica","duracao_horas":33.9}
+{"id":360,"ordem_servico_id":2299,"causa_parada":"Falha Mecânica","duracao_horas":8.63}
+{"id":361,"ordem_servico_id":3733,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":362,"ordem_servico_id":3533,"causa_parada":"Erro de Operação","duracao_horas":33.75}
+{"id":363,"ordem_servico_id":2106,"causa_parada":"Desgaste","duracao_horas":29.36}
+{"id":364,"ordem_servico_id":4220,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":365,"ordem_servico_id":2787,"causa_parada":"Superaquecimento","duracao_horas":24.21}
+{"id":366,"ordem_servico_id":1235,"causa_parada":"Falha Elétrica","duracao_horas":15.16}
+{"id":367,"ordem_servico_id":4208,"causa_parada":"Falha Mecânica","duracao_horas":37.2}
+{"id":368,"ordem_servico_id":3423,"causa_parada":"Vazamento","duracao_horas":17.25}
+{"id":369,"ordem_servico_id":95,"causa_parada":"Superaquecimento","duracao_horas":39.71}
+{"id":370,"ordem_servico_id":23,"causa_parada":"Erro de Operação","duracao_horas":6.08}
+{"id":371,"ordem_servico_id":1384,"causa_parada":"Superaquecimento","duracao_horas":8.17}
+{"id":372,"ordem_servico_id":941,"causa_parada":"Falha Mecânica","duracao_horas":13.99}
+{"id":373,"ordem_servico_id":2160,"causa_parada":"Falha Elétrica","duracao_horas":1.73}
+{"id":374,"ordem_servico_id":2471,"causa_parada":"Falha Mecânica","duracao_horas":4.06}
+{"id":375,"ordem_servico_id":2805,"causa_parada":"Parada Programada","duracao_horas":2.01}
+{"id":376,"ordem_servico_id":3827,"causa_parada":"Desgaste","duracao_horas":33.5}
+{"id":377,"ordem_servico_id":3942,"causa_parada":"Superaquecimento","duracao_horas":18.06}
+{"id":378,"ordem_servico_id":895,"causa_parada":"Desgaste","duracao_horas":2.73}
+{"id":379,"ordem_servico_id":864,"causa_parada":"Falha Mecânica","duracao_horas":13.73}
+{"id":380,"ordem_servico_id":653,"causa_parada":"Desgaste","duracao_horas":3.67}
+{"id":381,"ordem_servico_id":1284,"causa_parada":"Vazamento","duracao_horas":2.51}
+{"id":382,"ordem_servico_id":2794,"causa_parada":"Desgaste","duracao_horas":11.43}
+{"id":383,"ordem_servico_id":1910,"causa_parada":"Superaquecimento","duracao_horas":2.71}
+{"id":384,"ordem_servico_id":2980,"causa_parada":"Desgaste","duracao_horas":11.07}
+{"id":385,"ordem_servico_id":2214,"causa_parada":"Falha Elétrica","duracao_horas":21.5}
+{"id":386,"ordem_servico_id":3889,"causa_parada":"Parada Programada","duracao_horas":1.38}
+{"id":387,"ordem_servico_id":1498,"causa_parada":"Superaquecimento","duracao_horas":8.17}
+{"id":388,"ordem_servico_id":4778,"causa_parada":"Desgaste","duracao_horas":5.45}
+{"id":389,"ordem_servico_id":1751,"causa_parada":"Vazamento","duracao_horas":10.42}
+{"id":390,"ordem_servico_id":592,"causa_parada":"Falha Elétrica","duracao_horas":33.66}
+{"id":391,"ordem_servico_id":4459,"causa_parada":"Parada Programada","duracao_horas":15.55}
+{"id":392,"ordem_servico_id":3721,"causa_parada":"Falha Mecânica","duracao_horas":32.27}
+{"id":393,"ordem_servico_id":4238,"causa_parada":"Vazamento","duracao_horas":8.11}
+{"id":394,"ordem_servico_id":1164,"causa_parada":"Parada Programada","duracao_horas":30.72}
+{"id":395,"ordem_servico_id":2087,"causa_parada":"Superaquecimento","duracao_horas":8.7}
+{"id":396,"ordem_servico_id":495,"causa_parada":"Desgaste","duracao_horas":15.04}
+{"id":397,"ordem_servico_id":4329,"causa_parada":"Superaquecimento","duracao_horas":4.57}
+{"id":398,"ordem_servico_id":2234,"causa_parada":"Superaquecimento","duracao_horas":1.22}
+{"id":399,"ordem_servico_id":2389,"causa_parada":"Parada Programada","duracao_horas":2.49}
+{"id":400,"ordem_servico_id":3392,"causa_parada":"Falha Mecânica","duracao_horas":23.25}
+{"id":401,"ordem_servico_id":1287,"causa_parada":"Falha Mecânica","duracao_horas":8.39}
+{"id":402,"ordem_servico_id":4883,"causa_parada":"Superaquecimento","duracao_horas":22.1}
+{"id":403,"ordem_servico_id":4178,"causa_parada":"Parada Programada","duracao_horas":3.38}
+{"id":404,"ordem_servico_id":3307,"causa_parada":"Vazamento","duracao_horas":5.37}
+{"id":405,"ordem_servico_id":1999,"causa_parada":"Superaquecimento","duracao_horas":5.68}
+{"id":406,"ordem_servico_id":673,"causa_parada":"Parada Programada","duracao_horas":16.11}
+{"id":407,"ordem_servico_id":1114,"causa_parada":"Vazamento","duracao_horas":4.53}
+{"id":408,"ordem_servico_id":2203,"causa_parada":"Superaquecimento","duracao_horas":19.42}
+{"id":409,"ordem_servico_id":2787,"causa_parada":"Parada Programada","duracao_horas":9.3}
+{"id":410,"ordem_servico_id":599,"causa_parada":"Erro de Operação","duracao_horas":16.5}
+{"id":411,"ordem_servico_id":3754,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":412,"ordem_servico_id":1445,"causa_parada":"Falha Elétrica","duracao_horas":5.01}
+{"id":413,"ordem_servico_id":690,"causa_parada":"Erro de Operação","duracao_horas":2.0}
+{"id":414,"ordem_servico_id":4786,"causa_parada":"Vazamento","duracao_horas":35.5}
+{"id":415,"ordem_servico_id":907,"causa_parada":"Desgaste","duracao_horas":13.64}
+{"id":416,"ordem_servico_id":3812,"causa_parada":"Desgaste","duracao_horas":13.69}
+{"id":417,"ordem_servico_id":1768,"causa_parada":"Vazamento","duracao_horas":23.24}
+{"id":418,"ordem_servico_id":1129,"causa_parada":"Desgaste","duracao_horas":5.18}
+{"id":419,"ordem_servico_id":3629,"causa_parada":"Erro de Operação","duracao_horas":4.77}
+{"id":420,"ordem_servico_id":4469,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":421,"ordem_servico_id":293,"causa_parada":"Erro de Operação","duracao_horas":12.95}
+{"id":422,"ordem_servico_id":289,"causa_parada":"Vazamento","duracao_horas":10.86}
+{"id":423,"ordem_servico_id":2695,"causa_parada":"Falha Elétrica","duracao_horas":5.43}
+{"id":424,"ordem_servico_id":261,"causa_parada":"Erro de Operação","duracao_horas":48.0}
+{"id":425,"ordem_servico_id":1504,"causa_parada":"Parada Programada","duracao_horas":14.41}
+{"id":426,"ordem_servico_id":3148,"causa_parada":"Erro de Operação","duracao_horas":18.41}
+{"id":427,"ordem_servico_id":2073,"causa_parada":"Falha Elétrica","duracao_horas":32.26}
+{"id":428,"ordem_servico_id":2453,"causa_parada":"Desgaste","duracao_horas":3.54}
+{"id":429,"ordem_servico_id":1984,"causa_parada":"Desgaste","duracao_horas":5.65}
+{"id":430,"ordem_servico_id":2169,"causa_parada":"Superaquecimento","duracao_horas":18.5}
+{"id":431,"ordem_servico_id":3327,"causa_parada":"Falha Elétrica","duracao_horas":39.81}
+{"id":432,"ordem_servico_id":3954,"causa_parada":"Superaquecimento","duracao_horas":4.27}
+{"id":433,"ordem_servico_id":4397,"causa_parada":"Vazamento","duracao_horas":3.55}
+{"id":434,"ordem_servico_id":1555,"causa_parada":"Falha Elétrica","duracao_horas":30.16}
+{"id":435,"ordem_servico_id":899,"causa_parada":"Erro de Operação","duracao_horas":5.94}
+{"id":436,"ordem_servico_id":1658,"causa_parada":"Desgaste","duracao_horas":11.41}
+{"id":437,"ordem_servico_id":420,"causa_parada":"Parada Programada","duracao_horas":38.92}
+{"id":438,"ordem_servico_id":2991,"causa_parada":"Parada Programada","duracao_horas":21.32}
+{"id":439,"ordem_servico_id":3439,"causa_parada":"Erro de Operação","duracao_horas":4.08}
+{"id":440,"ordem_servico_id":3040,"causa_parada":"Falha Elétrica","duracao_horas":9.6}
+{"id":441,"ordem_servico_id":2243,"causa_parada":"Desgaste","duracao_horas":6.61}
+{"id":442,"ordem_servico_id":4016,"causa_parada":"Parada Programada","duracao_horas":6.52}
+{"id":443,"ordem_servico_id":1263,"causa_parada":"Erro de Operação","duracao_horas":48.0}
+{"id":444,"ordem_servico_id":4520,"causa_parada":"Superaquecimento","duracao_horas":1.24}
+{"id":445,"ordem_servico_id":3716,"causa_parada":"Parada Programada","duracao_horas":1.08}
+{"id":446,"ordem_servico_id":4465,"causa_parada":"Superaquecimento","duracao_horas":1.8}
+{"id":447,"ordem_servico_id":1617,"causa_parada":"Desgaste","duracao_horas":7.47}
+{"id":448,"ordem_servico_id":3160,"causa_parada":"Falha Elétrica","duracao_horas":9.72}
+{"id":449,"ordem_servico_id":95,"causa_parada":"Vazamento","duracao_horas":3.91}
+{"id":450,"ordem_servico_id":1785,"causa_parada":"Falha Mecânica","duracao_horas":12.83}
+{"id":451,"ordem_servico_id":4242,"causa_parada":"Superaquecimento","duracao_horas":6.24}
+{"id":452,"ordem_servico_id":2718,"causa_parada":"Falha Mecânica","duracao_horas":22.47}
+{"id":453,"ordem_servico_id":2483,"causa_parada":"Falha Mecânica","duracao_horas":1.34}
+{"id":454,"ordem_servico_id":2807,"causa_parada":"Vazamento","duracao_horas":14.72}
+{"id":455,"ordem_servico_id":4434,"causa_parada":"Erro de Operação","duracao_horas":8.01}
+{"id":456,"ordem_servico_id":1713,"causa_parada":"Vazamento","duracao_horas":40.0}
+{"id":457,"ordem_servico_id":2875,"causa_parada":"Falha Elétrica","duracao_horas":6.37}
+{"id":458,"ordem_servico_id":1125,"causa_parada":"Falha Mecânica","duracao_horas":10.22}
+{"id":459,"ordem_servico_id":141,"causa_parada":"Falha Elétrica","duracao_horas":2.61}
+{"id":460,"ordem_servico_id":3625,"causa_parada":"Vazamento","duracao_horas":2.1}
+{"id":461,"ordem_servico_id":4271,"causa_parada":"Vazamento","duracao_horas":41.02}
+{"id":462,"ordem_servico_id":3939,"causa_parada":"Desgaste","duracao_horas":14.46}
+{"id":463,"ordem_servico_id":435,"causa_parada":"Parada Programada","duracao_horas":6.31}
+{"id":464,"ordem_servico_id":1039,"causa_parada":"Parada Programada","duracao_horas":10.45}
+{"id":465,"ordem_servico_id":3870,"causa_parada":"Falha Elétrica","duracao_horas":1.47}
+{"id":466,"ordem_servico_id":4832,"causa_parada":"Erro de Operação","duracao_horas":22.48}
+{"id":467,"ordem_servico_id":1768,"causa_parada":"Falha Elétrica","duracao_horas":11.25}
+{"id":468,"ordem_servico_id":318,"causa_parada":"Erro de Operação","duracao_horas":17.79}
+{"id":469,"ordem_servico_id":1674,"causa_parada":"Erro de Operação","duracao_horas":1.9}
+{"id":470,"ordem_servico_id":2098,"causa_parada":"Falha Mecânica","duracao_horas":10.24}
+{"id":471,"ordem_servico_id":277,"causa_parada":"Desgaste","duracao_horas":13.0}
+{"id":472,"ordem_servico_id":3616,"causa_parada":"Superaquecimento","duracao_horas":15.78}
+{"id":473,"ordem_servico_id":3335,"causa_parada":"Erro de Operação","duracao_horas":14.12}
+{"id":474,"ordem_servico_id":1271,"causa_parada":"Desgaste","duracao_horas":48.0}
+{"id":475,"ordem_servico_id":1243,"causa_parada":"Parada Programada","duracao_horas":47.77}
+{"id":476,"ordem_servico_id":161,"causa_parada":"Falha Mecânica","duracao_horas":5.09}
+{"id":477,"ordem_servico_id":1397,"causa_parada":"Superaquecimento","duracao_horas":18.0}
+{"id":478,"ordem_servico_id":3343,"causa_parada":"Parada Programada","duracao_horas":13.26}
+{"id":479,"ordem_servico_id":935,"causa_parada":"Vazamento","duracao_horas":15.53}
+{"id":480,"ordem_servico_id":1365,"causa_parada":"Falha Elétrica","duracao_horas":3.62}
+{"id":481,"ordem_servico_id":4056,"causa_parada":"Falha Elétrica","duracao_horas":12.35}
+{"id":482,"ordem_servico_id":1063,"causa_parada":"Vazamento","duracao_horas":9.17}
+{"id":483,"ordem_servico_id":1359,"causa_parada":"Parada Programada","duracao_horas":6.31}
+{"id":484,"ordem_servico_id":2791,"causa_parada":"Vazamento","duracao_horas":12.36}
+{"id":485,"ordem_servico_id":954,"causa_parada":"Erro de Operação","duracao_horas":4.38}
+{"id":486,"ordem_servico_id":3480,"causa_parada":"Superaquecimento","duracao_horas":13.78}
+{"id":487,"ordem_servico_id":4894,"causa_parada":"Desgaste","duracao_horas":10.82}
+{"id":488,"ordem_servico_id":1247,"causa_parada":"Falha Mecânica","duracao_horas":18.62}
+{"id":489,"ordem_servico_id":4177,"causa_parada":"Desgaste","duracao_horas":12.19}
+{"id":490,"ordem_servico_id":3323,"causa_parada":"Vazamento","duracao_horas":1.93}
+{"id":491,"ordem_servico_id":354,"causa_parada":"Superaquecimento","duracao_horas":10.49}
+{"id":492,"ordem_servico_id":4977,"causa_parada":"Superaquecimento","duracao_horas":22.55}
+{"id":493,"ordem_servico_id":2694,"causa_parada":"Superaquecimento","duracao_horas":5.7}
+{"id":494,"ordem_servico_id":3855,"causa_parada":"Superaquecimento","duracao_horas":4.76}
+{"id":495,"ordem_servico_id":2781,"causa_parada":"Vazamento","duracao_horas":2.83}
+{"id":496,"ordem_servico_id":1352,"causa_parada":"Parada Programada","duracao_horas":37.32}
+{"id":497,"ordem_servico_id":531,"causa_parada":"Desgaste","duracao_horas":9.76}
+{"id":498,"ordem_servico_id":2466,"causa_parada":"Erro de Operação","duracao_horas":11.37}
+{"id":499,"ordem_servico_id":623,"causa_parada":"Parada Programada","duracao_horas":40.74}
+{"id":500,"ordem_servico_id":692,"causa_parada":"Falha Elétrica","duracao_horas":48.0}
+{"id":501,"ordem_servico_id":1225,"causa_parada":"Erro de Operação","duracao_horas":1.52}
+{"id":502,"ordem_servico_id":2726,"causa_parada":"Parada Programada","duracao_horas":5.44}
+{"id":503,"ordem_servico_id":3168,"causa_parada":"Parada Programada","duracao_horas":6.38}
+{"id":504,"ordem_servico_id":1095,"causa_parada":"Falha Elétrica","duracao_horas":31.78}
+{"id":505,"ordem_servico_id":204,"causa_parada":"Erro de Operação","duracao_horas":2.4}
+{"id":506,"ordem_servico_id":4501,"causa_parada":"Erro de Operação","duracao_horas":16.61}
+{"id":507,"ordem_servico_id":1982,"causa_parada":"Desgaste","duracao_horas":2.43}
+{"id":508,"ordem_servico_id":307,"causa_parada":"Vazamento","duracao_horas":12.56}
+{"id":509,"ordem_servico_id":3077,"causa_parada":"Superaquecimento","duracao_horas":9.2}
+{"id":510,"ordem_servico_id":1986,"causa_parada":"Falha Elétrica","duracao_horas":45.42}
+{"id":511,"ordem_servico_id":4246,"causa_parada":"Vazamento","duracao_horas":48.0}
+{"id":512,"ordem_servico_id":3505,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":513,"ordem_servico_id":2466,"causa_parada":"Superaquecimento","duracao_horas":9.76}
+{"id":514,"ordem_servico_id":1249,"causa_parada":"Vazamento","duracao_horas":2.05}
+{"id":515,"ordem_servico_id":4258,"causa_parada":"Superaquecimento","duracao_horas":13.31}
+{"id":516,"ordem_servico_id":4196,"causa_parada":"Erro de Operação","duracao_horas":17.25}
+{"id":517,"ordem_servico_id":2000,"causa_parada":"Erro de Operação","duracao_horas":7.42}
+{"id":518,"ordem_servico_id":2434,"causa_parada":"Falha Mecânica","duracao_horas":12.58}
+{"id":519,"ordem_servico_id":3916,"causa_parada":"Parada Programada","duracao_horas":4.46}
+{"id":520,"ordem_servico_id":4627,"causa_parada":"Falha Elétrica","duracao_horas":5.08}
+{"id":521,"ordem_servico_id":3424,"causa_parada":"Falha Mecânica","duracao_horas":3.92}
+{"id":522,"ordem_servico_id":1350,"causa_parada":"Parada Programada","duracao_horas":39.66}
+{"id":523,"ordem_servico_id":3893,"causa_parada":"Superaquecimento","duracao_horas":24.28}
+{"id":524,"ordem_servico_id":2280,"causa_parada":"Desgaste","duracao_horas":7.13}
+{"id":525,"ordem_servico_id":4928,"causa_parada":"Superaquecimento","duracao_horas":5.28}
+{"id":526,"ordem_servico_id":2426,"causa_parada":"Falha Elétrica","duracao_horas":12.21}
+{"id":527,"ordem_servico_id":3451,"causa_parada":"Desgaste","duracao_horas":10.18}
+{"id":528,"ordem_servico_id":178,"causa_parada":"Erro de Operação","duracao_horas":9.67}
+{"id":529,"ordem_servico_id":576,"causa_parada":"Desgaste","duracao_horas":4.73}
+{"id":530,"ordem_servico_id":957,"causa_parada":"Vazamento","duracao_horas":16.34}
+{"id":531,"ordem_servico_id":4047,"causa_parada":"Parada Programada","duracao_horas":8.65}
+{"id":532,"ordem_servico_id":488,"causa_parada":"Falha Elétrica","duracao_horas":2.87}
+{"id":533,"ordem_servico_id":4035,"causa_parada":"Falha Elétrica","duracao_horas":13.42}
+{"id":534,"ordem_servico_id":2494,"causa_parada":"Desgaste","duracao_horas":3.28}
+{"id":535,"ordem_servico_id":965,"causa_parada":"Falha Mecânica","duracao_horas":10.83}
+{"id":536,"ordem_servico_id":4147,"causa_parada":"Vazamento","duracao_horas":3.16}
+{"id":537,"ordem_servico_id":2378,"causa_parada":"Falha Mecânica","duracao_horas":26.71}
+{"id":538,"ordem_servico_id":3350,"causa_parada":"Falha Elétrica","duracao_horas":2.1}
+{"id":539,"ordem_servico_id":1417,"causa_parada":"Superaquecimento","duracao_horas":22.88}
+{"id":540,"ordem_servico_id":2645,"causa_parada":"Superaquecimento","duracao_horas":35.92}
+{"id":541,"ordem_servico_id":4922,"causa_parada":"Falha Mecânica","duracao_horas":22.01}
+{"id":542,"ordem_servico_id":1561,"causa_parada":"Desgaste","duracao_horas":12.83}
+{"id":543,"ordem_servico_id":3267,"causa_parada":"Erro de Operação","duracao_horas":3.46}
+{"id":544,"ordem_servico_id":4640,"causa_parada":"Erro de Operação","duracao_horas":21.81}
+{"id":545,"ordem_servico_id":69,"causa_parada":"Erro de Operação","duracao_horas":0.92}
+{"id":546,"ordem_servico_id":4867,"causa_parada":"Vazamento","duracao_horas":5.48}
+{"id":547,"ordem_servico_id":4521,"causa_parada":"Desgaste","duracao_horas":28.01}
+{"id":548,"ordem_servico_id":2123,"causa_parada":"Parada Programada","duracao_horas":41.28}
+{"id":549,"ordem_servico_id":2023,"causa_parada":"Parada Programada","duracao_horas":3.13}
+{"id":550,"ordem_servico_id":4308,"causa_parada":"Falha Elétrica","duracao_horas":4.61}
+{"id":551,"ordem_servico_id":2282,"causa_parada":"Falha Mecânica","duracao_horas":11.87}
+{"id":552,"ordem_servico_id":2271,"causa_parada":"Parada Programada","duracao_horas":1.92}
+{"id":553,"ordem_servico_id":3404,"causa_parada":"Vazamento","duracao_horas":11.2}
+{"id":554,"ordem_servico_id":478,"causa_parada":"Desgaste","duracao_horas":2.06}
+{"id":555,"ordem_servico_id":4769,"causa_parada":"Superaquecimento","duracao_horas":1.77}
+{"id":556,"ordem_servico_id":1053,"causa_parada":"Falha Elétrica","duracao_horas":12.66}
+{"id":557,"ordem_servico_id":3309,"causa_parada":"Vazamento","duracao_horas":16.42}
+{"id":558,"ordem_servico_id":3460,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":559,"ordem_servico_id":751,"causa_parada":"Desgaste","duracao_horas":48.0}
+{"id":560,"ordem_servico_id":4780,"causa_parada":"Superaquecimento","duracao_horas":32.2}
+{"id":561,"ordem_servico_id":4174,"causa_parada":"Vazamento","duracao_horas":7.27}
+{"id":562,"ordem_servico_id":4468,"causa_parada":"Falha Mecânica","duracao_horas":7.64}
+{"id":563,"ordem_servico_id":4334,"causa_parada":"Falha Mecânica","duracao_horas":22.27}
+{"id":564,"ordem_servico_id":2361,"causa_parada":"Erro de Operação","duracao_horas":6.03}
+{"id":565,"ordem_servico_id":954,"causa_parada":"Parada Programada","duracao_horas":41.55}
+{"id":566,"ordem_servico_id":4027,"causa_parada":"Superaquecimento","duracao_horas":10.81}
+{"id":567,"ordem_servico_id":2901,"causa_parada":"Falha Elétrica","duracao_horas":2.79}
+{"id":568,"ordem_servico_id":2842,"causa_parada":"Parada Programada","duracao_horas":4.62}
+{"id":569,"ordem_servico_id":891,"causa_parada":"Erro de Operação","duracao_horas":8.08}
+{"id":570,"ordem_servico_id":2688,"causa_parada":"Falha Elétrica","duracao_horas":5.01}
+{"id":571,"ordem_servico_id":3361,"causa_parada":"Desgaste","duracao_horas":15.9}
+{"id":572,"ordem_servico_id":605,"causa_parada":"Erro de Operação","duracao_horas":6.2}
+{"id":573,"ordem_servico_id":931,"causa_parada":"Falha Mecânica","duracao_horas":15.34}
+{"id":574,"ordem_servico_id":4183,"causa_parada":"Falha Mecânica","duracao_horas":6.5}
+{"id":575,"ordem_servico_id":2858,"causa_parada":"Parada Programada","duracao_horas":4.7}
+{"id":576,"ordem_servico_id":271,"causa_parada":"Falha Mecânica","duracao_horas":8.28}
+{"id":577,"ordem_servico_id":213,"causa_parada":"Falha Elétrica","duracao_horas":48.0}
+{"id":578,"ordem_servico_id":1864,"causa_parada":"Erro de Operação","duracao_horas":16.39}
+{"id":579,"ordem_servico_id":2729,"causa_parada":"Falha Elétrica","duracao_horas":5.15}
+{"id":580,"ordem_servico_id":1333,"causa_parada":"Falha Elétrica","duracao_horas":1.66}
+{"id":581,"ordem_servico_id":4805,"causa_parada":"Falha Mecânica","duracao_horas":4.14}
+{"id":582,"ordem_servico_id":1037,"causa_parada":"Falha Mecânica","duracao_horas":7.71}
+{"id":583,"ordem_servico_id":2492,"causa_parada":"Falha Elétrica","duracao_horas":9.52}
+{"id":584,"ordem_servico_id":952,"causa_parada":"Parada Programada","duracao_horas":33.1}
+{"id":585,"ordem_servico_id":3989,"causa_parada":"Superaquecimento","duracao_horas":12.32}
+{"id":586,"ordem_servico_id":693,"causa_parada":"Desgaste","duracao_horas":5.71}
+{"id":587,"ordem_servico_id":2806,"causa_parada":"Falha Elétrica","duracao_horas":26.27}
+{"id":588,"ordem_servico_id":4428,"causa_parada":"Falha Elétrica","duracao_horas":6.17}
+{"id":589,"ordem_servico_id":4292,"causa_parada":"Erro de Operação","duracao_horas":30.49}
+{"id":590,"ordem_servico_id":3486,"causa_parada":"Superaquecimento","duracao_horas":6.98}
+{"id":591,"ordem_servico_id":721,"causa_parada":"Desgaste","duracao_horas":3.92}
+{"id":592,"ordem_servico_id":1655,"causa_parada":"Vazamento","duracao_horas":3.81}
+{"id":593,"ordem_servico_id":3232,"causa_parada":"Falha Mecânica","duracao_horas":10.56}
+{"id":594,"ordem_servico_id":1493,"causa_parada":"Desgaste","duracao_horas":21.29}
+{"id":595,"ordem_servico_id":2066,"causa_parada":"Falha Mecânica","duracao_horas":10.61}
+{"id":596,"ordem_servico_id":3326,"causa_parada":"Falha Mecânica","duracao_horas":6.33}
+{"id":597,"ordem_servico_id":130,"causa_parada":"Parada Programada","duracao_horas":9.43}
+{"id":598,"ordem_servico_id":2636,"causa_parada":"Parada Programada","duracao_horas":5.29}
+{"id":599,"ordem_servico_id":6,"causa_parada":"Falha Mecânica","duracao_horas":28.36}
+{"id":600,"ordem_servico_id":550,"causa_parada":"Erro de Operação","duracao_horas":19.41}
+{"id":601,"ordem_servico_id":1793,"causa_parada":"Falha Mecânica","duracao_horas":11.75}
+{"id":602,"ordem_servico_id":249,"causa_parada":"Falha Elétrica","duracao_horas":48.0}
+{"id":603,"ordem_servico_id":4936,"causa_parada":"Erro de Operação","duracao_horas":3.11}
+{"id":604,"ordem_servico_id":3769,"causa_parada":"Falha Mecânica","duracao_horas":10.63}
+{"id":605,"ordem_servico_id":1410,"causa_parada":"Desgaste","duracao_horas":8.74}
+{"id":606,"ordem_servico_id":2857,"causa_parada":"Falha Mecânica","duracao_horas":13.46}
+{"id":607,"ordem_servico_id":2140,"causa_parada":"Falha Elétrica","duracao_horas":4.58}
+{"id":608,"ordem_servico_id":4151,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":609,"ordem_servico_id":2760,"causa_parada":"Parada Programada","duracao_horas":7.96}
+{"id":610,"ordem_servico_id":3700,"causa_parada":"Vazamento","duracao_horas":4.8}
+{"id":611,"ordem_servico_id":4081,"causa_parada":"Superaquecimento","duracao_horas":9.16}
+{"id":612,"ordem_servico_id":3870,"causa_parada":"Vazamento","duracao_horas":7.63}
+{"id":613,"ordem_servico_id":3340,"causa_parada":"Falha Elétrica","duracao_horas":21.95}
+{"id":614,"ordem_servico_id":4322,"causa_parada":"Desgaste","duracao_horas":8.85}
+{"id":615,"ordem_servico_id":1744,"causa_parada":"Falha Elétrica","duracao_horas":20.64}
+{"id":616,"ordem_servico_id":4327,"causa_parada":"Superaquecimento","duracao_horas":41.29}
+{"id":617,"ordem_servico_id":465,"causa_parada":"Superaquecimento","duracao_horas":14.31}
+{"id":618,"ordem_servico_id":2186,"causa_parada":"Falha Mecânica","duracao_horas":31.28}
+{"id":619,"ordem_servico_id":4525,"causa_parada":"Vazamento","duracao_horas":48.0}
+{"id":620,"ordem_servico_id":4860,"causa_parada":"Falha Elétrica","duracao_horas":21.82}
+{"id":621,"ordem_servico_id":4150,"causa_parada":"Falha Elétrica","duracao_horas":3.77}
+{"id":622,"ordem_servico_id":4895,"causa_parada":"Superaquecimento","duracao_horas":3.45}
+{"id":623,"ordem_servico_id":3981,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":624,"ordem_servico_id":2106,"causa_parada":"Vazamento","duracao_horas":7.98}
+{"id":625,"ordem_servico_id":3564,"causa_parada":"Falha Elétrica","duracao_horas":3.99}
+{"id":626,"ordem_servico_id":1626,"causa_parada":"Superaquecimento","duracao_horas":5.6}
+{"id":627,"ordem_servico_id":1265,"causa_parada":"Vazamento","duracao_horas":3.74}
+{"id":628,"ordem_servico_id":3812,"causa_parada":"Erro de Operação","duracao_horas":32.43}
+{"id":629,"ordem_servico_id":4815,"causa_parada":"Vazamento","duracao_horas":11.08}
+{"id":630,"ordem_servico_id":248,"causa_parada":"Erro de Operação","duracao_horas":22.04}
+{"id":631,"ordem_servico_id":3316,"causa_parada":"Superaquecimento","duracao_horas":5.96}
+{"id":632,"ordem_servico_id":2202,"causa_parada":"Superaquecimento","duracao_horas":4.84}
+{"id":633,"ordem_servico_id":4256,"causa_parada":"Falha Elétrica","duracao_horas":3.31}
+{"id":634,"ordem_servico_id":1473,"causa_parada":"Desgaste","duracao_horas":14.7}
+{"id":635,"ordem_servico_id":14,"causa_parada":"Parada Programada","duracao_horas":5.6}
+{"id":636,"ordem_servico_id":6,"causa_parada":"Desgaste","duracao_horas":2.48}
+{"id":637,"ordem_servico_id":465,"causa_parada":"Falha Mecânica","duracao_horas":3.25}
+{"id":638,"ordem_servico_id":3016,"causa_parada":"Desgaste","duracao_horas":2.71}
+{"id":639,"ordem_servico_id":3550,"causa_parada":"Falha Mecânica","duracao_horas":10.52}
+{"id":640,"ordem_servico_id":2878,"causa_parada":"Superaquecimento","duracao_horas":2.68}
+{"id":641,"ordem_servico_id":1053,"causa_parada":"Falha Mecânica","duracao_horas":6.59}
+{"id":642,"ordem_servico_id":3548,"causa_parada":"Falha Mecânica","duracao_horas":10.34}
+{"id":643,"ordem_servico_id":1031,"causa_parada":"Falha Elétrica","duracao_horas":5.74}
+{"id":644,"ordem_servico_id":3120,"causa_parada":"Vazamento","duracao_horas":10.6}
+{"id":645,"ordem_servico_id":3487,"causa_parada":"Falha Mecânica","duracao_horas":4.19}
+{"id":646,"ordem_servico_id":312,"causa_parada":"Desgaste","duracao_horas":48.0}
+{"id":647,"ordem_servico_id":851,"causa_parada":"Erro de Operação","duracao_horas":20.88}
+{"id":648,"ordem_servico_id":86,"causa_parada":"Superaquecimento","duracao_horas":3.54}
+{"id":649,"ordem_servico_id":2251,"causa_parada":"Falha Elétrica","duracao_horas":25.91}
+{"id":650,"ordem_servico_id":112,"causa_parada":"Falha Mecânica","duracao_horas":4.76}
+{"id":651,"ordem_servico_id":680,"causa_parada":"Vazamento","duracao_horas":31.28}
+{"id":652,"ordem_servico_id":2004,"causa_parada":"Parada Programada","duracao_horas":22.79}
+{"id":653,"ordem_servico_id":1595,"causa_parada":"Superaquecimento","duracao_horas":9.57}
+{"id":654,"ordem_servico_id":4443,"causa_parada":"Erro de Operação","duracao_horas":5.97}
+{"id":655,"ordem_servico_id":4715,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":656,"ordem_servico_id":300,"causa_parada":"Parada Programada","duracao_horas":12.44}
+{"id":657,"ordem_servico_id":1819,"causa_parada":"Parada Programada","duracao_horas":10.1}
+{"id":658,"ordem_servico_id":2880,"causa_parada":"Parada Programada","duracao_horas":23.1}
+{"id":659,"ordem_servico_id":1309,"causa_parada":"Falha Elétrica","duracao_horas":0.99}
+{"id":660,"ordem_servico_id":576,"causa_parada":"Falha Elétrica","duracao_horas":12.79}
+{"id":661,"ordem_servico_id":3354,"causa_parada":"Erro de Operação","duracao_horas":8.08}
+{"id":662,"ordem_servico_id":2810,"causa_parada":"Erro de Operação","duracao_horas":28.34}
+{"id":663,"ordem_servico_id":4027,"causa_parada":"Vazamento","duracao_horas":48.0}
+{"id":664,"ordem_servico_id":2201,"causa_parada":"Desgaste","duracao_horas":13.48}
+{"id":665,"ordem_servico_id":3020,"causa_parada":"Erro de Operação","duracao_horas":18.75}
+{"id":666,"ordem_servico_id":2262,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":667,"ordem_servico_id":3483,"causa_parada":"Falha Elétrica","duracao_horas":3.98}
+{"id":668,"ordem_servico_id":204,"causa_parada":"Falha Elétrica","duracao_horas":8.98}
+{"id":669,"ordem_servico_id":2812,"causa_parada":"Desgaste","duracao_horas":48.0}
+{"id":670,"ordem_servico_id":4464,"causa_parada":"Desgaste","duracao_horas":1.6}
+{"id":671,"ordem_servico_id":2811,"causa_parada":"Parada Programada","duracao_horas":7.34}
+{"id":672,"ordem_servico_id":4472,"causa_parada":"Erro de Operação","duracao_horas":48.0}
+{"id":673,"ordem_servico_id":602,"causa_parada":"Falha Mecânica","duracao_horas":8.79}
+{"id":674,"ordem_servico_id":3713,"causa_parada":"Falha Mecânica","duracao_horas":38.54}
+{"id":675,"ordem_servico_id":3415,"causa_parada":"Superaquecimento","duracao_horas":11.55}
+{"id":676,"ordem_servico_id":3008,"causa_parada":"Falha Elétrica","duracao_horas":5.33}
+{"id":677,"ordem_servico_id":4846,"causa_parada":"Parada Programada","duracao_horas":5.59}
+{"id":678,"ordem_servico_id":4912,"causa_parada":"Vazamento","duracao_horas":6.9}
+{"id":679,"ordem_servico_id":1039,"causa_parada":"Falha Mecânica","duracao_horas":11.9}
+{"id":680,"ordem_servico_id":3078,"causa_parada":"Erro de Operação","duracao_horas":4.37}
+{"id":681,"ordem_servico_id":80,"causa_parada":"Erro de Operação","duracao_horas":6.63}
+{"id":682,"ordem_servico_id":2457,"causa_parada":"Desgaste","duracao_horas":32.01}
+{"id":683,"ordem_servico_id":4858,"causa_parada":"Falha Elétrica","duracao_horas":23.23}
+{"id":684,"ordem_servico_id":781,"causa_parada":"Parada Programada","duracao_horas":4.67}
+{"id":685,"ordem_servico_id":1375,"causa_parada":"Desgaste","duracao_horas":14.19}
+{"id":686,"ordem_servico_id":2703,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":687,"ordem_servico_id":1745,"causa_parada":"Falha Elétrica","duracao_horas":4.52}
+{"id":688,"ordem_servico_id":353,"causa_parada":"Vazamento","duracao_horas":7.17}
+{"id":689,"ordem_servico_id":4537,"causa_parada":"Vazamento","duracao_horas":18.27}
+{"id":690,"ordem_servico_id":3411,"causa_parada":"Superaquecimento","duracao_horas":6.39}
+{"id":691,"ordem_servico_id":1872,"causa_parada":"Superaquecimento","duracao_horas":1.43}
+{"id":692,"ordem_servico_id":4809,"causa_parada":"Superaquecimento","duracao_horas":7.04}
+{"id":693,"ordem_servico_id":3960,"causa_parada":"Superaquecimento","duracao_horas":3.39}
+{"id":694,"ordem_servico_id":2767,"causa_parada":"Falha Mecânica","duracao_horas":13.68}
+{"id":695,"ordem_servico_id":1740,"causa_parada":"Falha Mecânica","duracao_horas":9.26}
+{"id":696,"ordem_servico_id":4406,"causa_parada":"Desgaste","duracao_horas":3.8}
+{"id":697,"ordem_servico_id":1942,"causa_parada":"Desgaste","duracao_horas":4.28}
+{"id":698,"ordem_servico_id":983,"causa_parada":"Desgaste","duracao_horas":3.8}
+{"id":699,"ordem_servico_id":3508,"causa_parada":"Vazamento","duracao_horas":25.97}
+{"id":700,"ordem_servico_id":989,"causa_parada":"Desgaste","duracao_horas":14.04}
+{"id":701,"ordem_servico_id":3258,"causa_parada":"Falha Mecânica","duracao_horas":7.97}
+{"id":702,"ordem_servico_id":2849,"causa_parada":"Falha Mecânica","duracao_horas":16.5}
+{"id":703,"ordem_servico_id":4228,"causa_parada":"Superaquecimento","duracao_horas":3.14}
+{"id":704,"ordem_servico_id":1130,"causa_parada":"Falha Mecânica","duracao_horas":11.53}
+{"id":705,"ordem_servico_id":652,"causa_parada":"Falha Elétrica","duracao_horas":1.81}
+{"id":706,"ordem_servico_id":2631,"causa_parada":"Parada Programada","duracao_horas":23.95}
+{"id":707,"ordem_servico_id":4408,"causa_parada":"Erro de Operação","duracao_horas":3.69}
+{"id":708,"ordem_servico_id":4129,"causa_parada":"Desgaste","duracao_horas":3.32}
+{"id":709,"ordem_servico_id":4956,"causa_parada":"Desgaste","duracao_horas":10.68}
+{"id":710,"ordem_servico_id":2362,"causa_parada":"Superaquecimento","duracao_horas":3.15}
+{"id":711,"ordem_servico_id":2516,"causa_parada":"Parada Programada","duracao_horas":2.34}
+{"id":712,"ordem_servico_id":1959,"causa_parada":"Vazamento","duracao_horas":8.39}
+{"id":713,"ordem_servico_id":2192,"causa_parada":"Falha Mecânica","duracao_horas":1.67}
+{"id":714,"ordem_servico_id":3666,"causa_parada":"Falha Elétrica","duracao_horas":12.13}
+{"id":715,"ordem_servico_id":755,"causa_parada":"Falha Elétrica","duracao_horas":24.16}
+{"id":716,"ordem_servico_id":414,"causa_parada":"Erro de Operação","duracao_horas":2.08}
+{"id":717,"ordem_servico_id":3190,"causa_parada":"Superaquecimento","duracao_horas":3.64}
+{"id":718,"ordem_servico_id":4369,"causa_parada":"Falha Mecânica","duracao_horas":7.62}
+{"id":719,"ordem_servico_id":1762,"causa_parada":"Superaquecimento","duracao_horas":1.55}
+{"id":720,"ordem_servico_id":1248,"causa_parada":"Parada Programada","duracao_horas":21.18}
+{"id":721,"ordem_servico_id":1547,"causa_parada":"Vazamento","duracao_horas":10.41}
+{"id":722,"ordem_servico_id":1440,"causa_parada":"Falha Elétrica","duracao_horas":13.81}
+{"id":723,"ordem_servico_id":3913,"causa_parada":"Falha Mecânica","duracao_horas":17.56}
+{"id":724,"ordem_servico_id":3757,"causa_parada":"Parada Programada","duracao_horas":3.38}
+{"id":725,"ordem_servico_id":1558,"causa_parada":"Vazamento","duracao_horas":32.42}
+{"id":726,"ordem_servico_id":3999,"causa_parada":"Desgaste","duracao_horas":1.26}
+{"id":727,"ordem_servico_id":3074,"causa_parada":"Superaquecimento","duracao_horas":7.8}
+{"id":728,"ordem_servico_id":2371,"causa_parada":"Vazamento","duracao_horas":7.71}
+{"id":729,"ordem_servico_id":1762,"causa_parada":"Falha Elétrica","duracao_horas":13.82}
+{"id":730,"ordem_servico_id":170,"causa_parada":"Falha Elétrica","duracao_horas":4.21}
+{"id":731,"ordem_servico_id":4062,"causa_parada":"Falha Mecânica","duracao_horas":6.35}
+{"id":732,"ordem_servico_id":4848,"causa_parada":"Falha Mecânica","duracao_horas":11.5}
+{"id":733,"ordem_servico_id":3938,"causa_parada":"Erro de Operação","duracao_horas":3.65}
+{"id":734,"ordem_servico_id":2861,"causa_parada":"Superaquecimento","duracao_horas":11.09}
+{"id":735,"ordem_servico_id":2199,"causa_parada":"Desgaste","duracao_horas":8.28}
+{"id":736,"ordem_servico_id":3786,"causa_parada":"Falha Mecânica","duracao_horas":2.69}
+{"id":737,"ordem_servico_id":73,"causa_parada":"Erro de Operação","duracao_horas":19.72}
+{"id":738,"ordem_servico_id":1349,"causa_parada":"Falha Elétrica","duracao_horas":14.93}
+{"id":739,"ordem_servico_id":2616,"causa_parada":"Falha Mecânica","duracao_horas":21.92}
+{"id":740,"ordem_servico_id":4926,"causa_parada":"Erro de Operação","duracao_horas":35.99}
+{"id":741,"ordem_servico_id":2700,"causa_parada":"Superaquecimento","duracao_horas":18.79}
+{"id":742,"ordem_servico_id":2234,"causa_parada":"Falha Elétrica","duracao_horas":14.28}
+{"id":743,"ordem_servico_id":4144,"causa_parada":"Falha Mecânica","duracao_horas":2.65}
+{"id":744,"ordem_servico_id":4942,"causa_parada":"Vazamento","duracao_horas":3.21}
+{"id":745,"ordem_servico_id":2605,"causa_parada":"Superaquecimento","duracao_horas":9.45}
+{"id":746,"ordem_servico_id":2486,"causa_parada":"Desgaste","duracao_horas":4.54}
+{"id":747,"ordem_servico_id":2514,"causa_parada":"Falha Mecânica","duracao_horas":7.87}
+{"id":748,"ordem_servico_id":104,"causa_parada":"Erro de Operação","duracao_horas":5.84}
+{"id":749,"ordem_servico_id":4226,"causa_parada":"Vazamento","duracao_horas":17.47}
+{"id":750,"ordem_servico_id":4531,"causa_parada":"Falha Elétrica","duracao_horas":13.01}
+{"id":751,"ordem_servico_id":1322,"causa_parada":"Superaquecimento","duracao_horas":16.64}
+{"id":752,"ordem_servico_id":1650,"causa_parada":"Parada Programada","duracao_horas":5.19}
+{"id":753,"ordem_servico_id":4124,"causa_parada":"Vazamento","duracao_horas":13.97}
+{"id":754,"ordem_servico_id":7,"causa_parada":"Erro de Operação","duracao_horas":3.12}
+{"id":755,"ordem_servico_id":4828,"causa_parada":"Desgaste","duracao_horas":6.0}
+{"id":756,"ordem_servico_id":3394,"causa_parada":"Falha Mecânica","duracao_horas":31.56}
+{"id":757,"ordem_servico_id":1181,"causa_parada":"Parada Programada","duracao_horas":14.12}
+{"id":758,"ordem_servico_id":2507,"causa_parada":"Falha Mecânica","duracao_horas":5.77}
+{"id":759,"ordem_servico_id":2840,"causa_parada":"Falha Elétrica","duracao_horas":1.32}
+{"id":760,"ordem_servico_id":2962,"causa_parada":"Erro de Operação","duracao_horas":16.46}
+{"id":761,"ordem_servico_id":4979,"causa_parada":"Falha Mecânica","duracao_horas":5.0}
+{"id":762,"ordem_servico_id":3459,"causa_parada":"Falha Elétrica","duracao_horas":24.82}
+{"id":763,"ordem_servico_id":3866,"causa_parada":"Desgaste","duracao_horas":10.85}
+{"id":764,"ordem_servico_id":120,"causa_parada":"Falha Mecânica","duracao_horas":13.47}
+{"id":765,"ordem_servico_id":4467,"causa_parada":"Parada Programada","duracao_horas":40.46}
+{"id":766,"ordem_servico_id":3453,"causa_parada":"Desgaste","duracao_horas":6.56}
+{"id":767,"ordem_servico_id":2869,"causa_parada":"Erro de Operação","duracao_horas":4.38}
+{"id":768,"ordem_servico_id":1905,"causa_parada":"Erro de Operação","duracao_horas":12.77}
+{"id":769,"ordem_servico_id":3315,"causa_parada":"Superaquecimento","duracao_horas":5.18}
+{"id":770,"ordem_servico_id":4570,"causa_parada":"Vazamento","duracao_horas":44.35}
+{"id":771,"ordem_servico_id":1869,"causa_parada":"Falha Elétrica","duracao_horas":26.23}
+{"id":772,"ordem_servico_id":2272,"causa_parada":"Falha Elétrica","duracao_horas":32.19}
+{"id":773,"ordem_servico_id":1333,"causa_parada":"Falha Elétrica","duracao_horas":19.45}
+{"id":774,"ordem_servico_id":4756,"causa_parada":"Vazamento","duracao_horas":24.17}
+{"id":775,"ordem_servico_id":3646,"causa_parada":"Vazamento","duracao_horas":2.89}
+{"id":776,"ordem_servico_id":3810,"causa_parada":"Desgaste","duracao_horas":2.57}
+{"id":777,"ordem_servico_id":1843,"causa_parada":"Falha Mecânica","duracao_horas":15.43}
+{"id":778,"ordem_servico_id":3436,"causa_parada":"Falha Mecânica","duracao_horas":5.07}
+{"id":779,"ordem_servico_id":4077,"causa_parada":"Desgaste","duracao_horas":2.16}
+{"id":780,"ordem_servico_id":4139,"causa_parada":"Falha Elétrica","duracao_horas":11.02}
+{"id":781,"ordem_servico_id":2805,"causa_parada":"Erro de Operação","duracao_horas":6.23}
+{"id":782,"ordem_servico_id":2931,"causa_parada":"Falha Mecânica","duracao_horas":11.1}
+{"id":783,"ordem_servico_id":3534,"causa_parada":"Falha Mecânica","duracao_horas":6.24}
+{"id":784,"ordem_servico_id":3263,"causa_parada":"Desgaste","duracao_horas":48.0}
+{"id":785,"ordem_servico_id":3665,"causa_parada":"Parada Programada","duracao_horas":19.39}
+{"id":786,"ordem_servico_id":3748,"causa_parada":"Falha Elétrica","duracao_horas":2.18}
+{"id":787,"ordem_servico_id":3843,"causa_parada":"Erro de Operação","duracao_horas":9.37}
+{"id":788,"ordem_servico_id":2847,"causa_parada":"Vazamento","duracao_horas":16.11}
+{"id":789,"ordem_servico_id":2023,"causa_parada":"Vazamento","duracao_horas":4.89}
+{"id":790,"ordem_servico_id":3633,"causa_parada":"Vazamento","duracao_horas":6.0}
+{"id":791,"ordem_servico_id":3381,"causa_parada":"Falha Mecânica","duracao_horas":13.89}
+{"id":792,"ordem_servico_id":1200,"causa_parada":"Desgaste","duracao_horas":23.02}
+{"id":793,"ordem_servico_id":212,"causa_parada":"Falha Mecânica","duracao_horas":5.07}
+{"id":794,"ordem_servico_id":1171,"causa_parada":"Desgaste","duracao_horas":3.43}
+{"id":795,"ordem_servico_id":2211,"causa_parada":"Erro de Operação","duracao_horas":23.47}
+{"id":796,"ordem_servico_id":3527,"causa_parada":"Superaquecimento","duracao_horas":22.26}
+{"id":797,"ordem_servico_id":3381,"causa_parada":"Desgaste","duracao_horas":11.71}
+{"id":798,"ordem_servico_id":53,"causa_parada":"Parada Programada","duracao_horas":18.08}
+{"id":799,"ordem_servico_id":4582,"causa_parada":"Falha Elétrica","duracao_horas":3.32}
+{"id":800,"ordem_servico_id":1203,"causa_parada":"Falha Mecânica","duracao_horas":8.8}
+{"id":801,"ordem_servico_id":2831,"causa_parada":"Vazamento","duracao_horas":7.24}
+{"id":802,"ordem_servico_id":48,"causa_parada":"Vazamento","duracao_horas":10.73}
+{"id":803,"ordem_servico_id":2833,"causa_parada":"Vazamento","duracao_horas":2.54}
+{"id":804,"ordem_servico_id":504,"causa_parada":"Falha Elétrica","duracao_horas":22.52}
+{"id":805,"ordem_servico_id":1477,"causa_parada":"Erro de Operação","duracao_horas":12.15}
+{"id":806,"ordem_servico_id":1152,"causa_parada":"Falha Elétrica","duracao_horas":17.16}
+{"id":807,"ordem_servico_id":75,"causa_parada":"Superaquecimento","duracao_horas":7.44}
+{"id":808,"ordem_servico_id":2162,"causa_parada":"Parada Programada","duracao_horas":28.08}
+{"id":809,"ordem_servico_id":260,"causa_parada":"Desgaste","duracao_horas":18.15}
+{"id":810,"ordem_servico_id":2992,"causa_parada":"Falha Mecânica","duracao_horas":25.86}
+{"id":811,"ordem_servico_id":3422,"causa_parada":"Falha Mecânica","duracao_horas":6.27}
+{"id":812,"ordem_servico_id":2982,"causa_parada":"Erro de Operação","duracao_horas":5.02}
+{"id":813,"ordem_servico_id":1516,"causa_parada":"Desgaste","duracao_horas":19.96}
+{"id":814,"ordem_servico_id":1885,"causa_parada":"Desgaste","duracao_horas":3.97}
+{"id":815,"ordem_servico_id":2668,"causa_parada":"Vazamento","duracao_horas":30.64}
+{"id":816,"ordem_servico_id":2121,"causa_parada":"Falha Elétrica","duracao_horas":1.82}
+{"id":817,"ordem_servico_id":370,"causa_parada":"Parada Programada","duracao_horas":37.29}
+{"id":818,"ordem_servico_id":114,"causa_parada":"Vazamento","duracao_horas":18.02}
+{"id":819,"ordem_servico_id":4984,"causa_parada":"Desgaste","duracao_horas":2.45}
+{"id":820,"ordem_servico_id":893,"causa_parada":"Falha Elétrica","duracao_horas":11.87}
+{"id":821,"ordem_servico_id":1270,"causa_parada":"Erro de Operação","duracao_horas":22.15}
+{"id":822,"ordem_servico_id":2134,"causa_parada":"Vazamento","duracao_horas":20.77}
+{"id":823,"ordem_servico_id":2634,"causa_parada":"Falha Elétrica","duracao_horas":4.71}
+{"id":824,"ordem_servico_id":2969,"causa_parada":"Superaquecimento","duracao_horas":9.18}
+{"id":825,"ordem_servico_id":2399,"causa_parada":"Falha Elétrica","duracao_horas":48.0}
+{"id":826,"ordem_servico_id":1071,"causa_parada":"Desgaste","duracao_horas":4.6}
+{"id":827,"ordem_servico_id":30,"causa_parada":"Falha Elétrica","duracao_horas":33.74}
+{"id":828,"ordem_servico_id":3758,"causa_parada":"Falha Elétrica","duracao_horas":8.43}
+{"id":829,"ordem_servico_id":2963,"causa_parada":"Parada Programada","duracao_horas":3.98}
+{"id":830,"ordem_servico_id":437,"causa_parada":"Falha Mecânica","duracao_horas":6.95}
+{"id":831,"ordem_servico_id":4363,"causa_parada":"Vazamento","duracao_horas":25.81}
+{"id":832,"ordem_servico_id":1486,"causa_parada":"Erro de Operação","duracao_horas":16.8}
+{"id":833,"ordem_servico_id":232,"causa_parada":"Parada Programada","duracao_horas":39.88}
+{"id":834,"ordem_servico_id":2116,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":835,"ordem_servico_id":3167,"causa_parada":"Superaquecimento","duracao_horas":35.79}
+{"id":836,"ordem_servico_id":1093,"causa_parada":"Superaquecimento","duracao_horas":13.3}
+{"id":837,"ordem_servico_id":4464,"causa_parada":"Desgaste","duracao_horas":17.91}
+{"id":838,"ordem_servico_id":2462,"causa_parada":"Falha Elétrica","duracao_horas":10.33}
+{"id":839,"ordem_servico_id":1699,"causa_parada":"Parada Programada","duracao_horas":7.97}
+{"id":840,"ordem_servico_id":238,"causa_parada":"Parada Programada","duracao_horas":41.47}
+{"id":841,"ordem_servico_id":1345,"causa_parada":"Falha Mecânica","duracao_horas":1.88}
+{"id":842,"ordem_servico_id":3828,"causa_parada":"Erro de Operação","duracao_horas":28.38}
+{"id":843,"ordem_servico_id":4463,"causa_parada":"Falha Elétrica","duracao_horas":1.99}
+{"id":844,"ordem_servico_id":2752,"causa_parada":"Falha Elétrica","duracao_horas":6.59}
+{"id":845,"ordem_servico_id":387,"causa_parada":"Erro de Operação","duracao_horas":48.0}
+{"id":846,"ordem_servico_id":920,"causa_parada":"Vazamento","duracao_horas":6.52}
+{"id":847,"ordem_servico_id":3617,"causa_parada":"Erro de Operação","duracao_horas":4.79}
+{"id":848,"ordem_servico_id":4023,"causa_parada":"Superaquecimento","duracao_horas":14.44}
+{"id":849,"ordem_servico_id":4507,"causa_parada":"Falha Elétrica","duracao_horas":4.47}
+{"id":850,"ordem_servico_id":4891,"causa_parada":"Erro de Operação","duracao_horas":30.71}
+{"id":851,"ordem_servico_id":4558,"causa_parada":"Parada Programada","duracao_horas":4.76}
+{"id":852,"ordem_servico_id":1951,"causa_parada":"Vazamento","duracao_horas":12.67}
+{"id":853,"ordem_servico_id":4631,"causa_parada":"Vazamento","duracao_horas":5.32}
+{"id":854,"ordem_servico_id":4803,"causa_parada":"Falha Mecânica","duracao_horas":11.41}
+{"id":855,"ordem_servico_id":707,"causa_parada":"Falha Mecânica","duracao_horas":3.19}
+{"id":856,"ordem_servico_id":402,"causa_parada":"Falha Mecânica","duracao_horas":5.76}
+{"id":857,"ordem_servico_id":3778,"causa_parada":"Superaquecimento","duracao_horas":27.6}
+{"id":858,"ordem_servico_id":1406,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":859,"ordem_servico_id":3146,"causa_parada":"Superaquecimento","duracao_horas":1.98}
+{"id":860,"ordem_servico_id":4391,"causa_parada":"Falha Mecânica","duracao_horas":1.13}
+{"id":861,"ordem_servico_id":1058,"causa_parada":"Falha Elétrica","duracao_horas":21.88}
+{"id":862,"ordem_servico_id":1674,"causa_parada":"Parada Programada","duracao_horas":30.38}
+{"id":863,"ordem_servico_id":1373,"causa_parada":"Vazamento","duracao_horas":17.91}
+{"id":864,"ordem_servico_id":356,"causa_parada":"Superaquecimento","duracao_horas":6.32}
+{"id":865,"ordem_servico_id":3413,"causa_parada":"Vazamento","duracao_horas":28.89}
+{"id":866,"ordem_servico_id":1193,"causa_parada":"Falha Elétrica","duracao_horas":33.05}
+{"id":867,"ordem_servico_id":1454,"causa_parada":"Falha Mecânica","duracao_horas":33.6}
+{"id":868,"ordem_servico_id":4263,"causa_parada":"Vazamento","duracao_horas":12.2}
+{"id":869,"ordem_servico_id":2639,"causa_parada":"Desgaste","duracao_horas":6.06}
+{"id":870,"ordem_servico_id":3322,"causa_parada":"Superaquecimento","duracao_horas":2.28}
+{"id":871,"ordem_servico_id":2737,"causa_parada":"Desgaste","duracao_horas":2.89}
+{"id":872,"ordem_servico_id":4109,"causa_parada":"Falha Mecânica","duracao_horas":8.03}
+{"id":873,"ordem_servico_id":4743,"causa_parada":"Vazamento","duracao_horas":2.95}
+{"id":874,"ordem_servico_id":2676,"causa_parada":"Desgaste","duracao_horas":13.77}
+{"id":875,"ordem_servico_id":395,"causa_parada":"Falha Mecânica","duracao_horas":16.26}
+{"id":876,"ordem_servico_id":672,"causa_parada":"Desgaste","duracao_horas":40.25}
+{"id":877,"ordem_servico_id":3899,"causa_parada":"Superaquecimento","duracao_horas":6.78}
+{"id":878,"ordem_servico_id":1165,"causa_parada":"Superaquecimento","duracao_horas":6.36}
+{"id":879,"ordem_servico_id":3674,"causa_parada":"Falha Mecânica","duracao_horas":6.73}
+{"id":880,"ordem_servico_id":3383,"causa_parada":"Falha Elétrica","duracao_horas":6.54}
+{"id":881,"ordem_servico_id":3848,"causa_parada":"Vazamento","duracao_horas":12.23}
+{"id":882,"ordem_servico_id":2406,"causa_parada":"Falha Mecânica","duracao_horas":5.19}
+{"id":883,"ordem_servico_id":1840,"causa_parada":"Vazamento","duracao_horas":10.27}
+{"id":884,"ordem_servico_id":3181,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":885,"ordem_servico_id":399,"causa_parada":"Vazamento","duracao_horas":8.91}
+{"id":886,"ordem_servico_id":3306,"causa_parada":"Desgaste","duracao_horas":4.25}
+{"id":887,"ordem_servico_id":449,"causa_parada":"Superaquecimento","duracao_horas":7.28}
+{"id":888,"ordem_servico_id":2123,"causa_parada":"Erro de Operação","duracao_horas":10.34}
+{"id":889,"ordem_servico_id":4630,"causa_parada":"Erro de Operação","duracao_horas":21.24}
+{"id":890,"ordem_servico_id":20,"causa_parada":"Falha Elétrica","duracao_horas":9.88}
+{"id":891,"ordem_servico_id":3070,"causa_parada":"Vazamento","duracao_horas":9.93}
+{"id":892,"ordem_servico_id":2765,"causa_parada":"Parada Programada","duracao_horas":22.93}
+{"id":893,"ordem_servico_id":4456,"causa_parada":"Falha Elétrica","duracao_horas":7.02}
+{"id":894,"ordem_servico_id":590,"causa_parada":"Parada Programada","duracao_horas":12.28}
+{"id":895,"ordem_servico_id":4235,"causa_parada":"Erro de Operação","duracao_horas":25.12}
+{"id":896,"ordem_servico_id":1181,"causa_parada":"Falha Mecânica","duracao_horas":16.28}
+{"id":897,"ordem_servico_id":3402,"causa_parada":"Parada Programada","duracao_horas":3.24}
+{"id":898,"ordem_servico_id":3519,"causa_parada":"Parada Programada","duracao_horas":1.75}
+{"id":899,"ordem_servico_id":3517,"causa_parada":"Falha Mecânica","duracao_horas":1.04}
+{"id":900,"ordem_servico_id":3150,"causa_parada":"Desgaste","duracao_horas":3.04}
+{"id":901,"ordem_servico_id":1004,"causa_parada":"Falha Mecânica","duracao_horas":3.43}
+{"id":902,"ordem_servico_id":2946,"causa_parada":"Vazamento","duracao_horas":6.06}
+{"id":903,"ordem_servico_id":1915,"causa_parada":"Vazamento","duracao_horas":12.57}
+{"id":904,"ordem_servico_id":2097,"causa_parada":"Falha Elétrica","duracao_horas":11.83}
+{"id":905,"ordem_servico_id":1469,"causa_parada":"Desgaste","duracao_horas":2.96}
+{"id":906,"ordem_servico_id":2296,"causa_parada":"Parada Programada","duracao_horas":2.39}
+{"id":907,"ordem_servico_id":1930,"causa_parada":"Falha Elétrica","duracao_horas":5.91}
+{"id":908,"ordem_servico_id":4849,"causa_parada":"Falha Elétrica","duracao_horas":48.0}
+{"id":909,"ordem_servico_id":3332,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":910,"ordem_servico_id":301,"causa_parada":"Falha Mecânica","duracao_horas":4.33}
+{"id":911,"ordem_servico_id":2716,"causa_parada":"Parada Programada","duracao_horas":4.53}
+{"id":912,"ordem_servico_id":1503,"causa_parada":"Superaquecimento","duracao_horas":6.88}
+{"id":913,"ordem_servico_id":372,"causa_parada":"Falha Mecânica","duracao_horas":11.38}
+{"id":914,"ordem_servico_id":3818,"causa_parada":"Falha Elétrica","duracao_horas":5.17}
+{"id":915,"ordem_servico_id":3975,"causa_parada":"Superaquecimento","duracao_horas":5.5}
+{"id":916,"ordem_servico_id":4905,"causa_parada":"Erro de Operação","duracao_horas":21.96}
+{"id":917,"ordem_servico_id":4234,"causa_parada":"Vazamento","duracao_horas":4.07}
+{"id":918,"ordem_servico_id":3800,"causa_parada":"Falha Elétrica","duracao_horas":7.98}
+{"id":919,"ordem_servico_id":659,"causa_parada":"Superaquecimento","duracao_horas":4.14}
+{"id":920,"ordem_servico_id":2772,"causa_parada":"Desgaste","duracao_horas":33.28}
+{"id":921,"ordem_servico_id":1935,"causa_parada":"Superaquecimento","duracao_horas":10.17}
+{"id":922,"ordem_servico_id":253,"causa_parada":"Desgaste","duracao_horas":2.99}
+{"id":923,"ordem_servico_id":749,"causa_parada":"Falha Mecânica","duracao_horas":24.16}
+{"id":924,"ordem_servico_id":3604,"causa_parada":"Erro de Operação","duracao_horas":8.35}
+{"id":925,"ordem_servico_id":3396,"causa_parada":"Desgaste","duracao_horas":29.65}
+{"id":926,"ordem_servico_id":571,"causa_parada":"Superaquecimento","duracao_horas":10.01}
+{"id":927,"ordem_servico_id":1993,"causa_parada":"Desgaste","duracao_horas":4.16}
+{"id":928,"ordem_servico_id":2067,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":929,"ordem_servico_id":3924,"causa_parada":"Parada Programada","duracao_horas":2.41}
+{"id":930,"ordem_servico_id":1300,"causa_parada":"Erro de Operação","duracao_horas":17.73}
+{"id":931,"ordem_servico_id":2856,"causa_parada":"Falha Mecânica","duracao_horas":7.73}
+{"id":932,"ordem_servico_id":375,"causa_parada":"Falha Elétrica","duracao_horas":48.0}
+{"id":933,"ordem_servico_id":2884,"causa_parada":"Superaquecimento","duracao_horas":3.3}
+{"id":934,"ordem_servico_id":311,"causa_parada":"Falha Elétrica","duracao_horas":6.81}
+{"id":935,"ordem_servico_id":2770,"causa_parada":"Erro de Operação","duracao_horas":16.98}
+{"id":936,"ordem_servico_id":711,"causa_parada":"Desgaste","duracao_horas":8.81}
+{"id":937,"ordem_servico_id":2964,"causa_parada":"Vazamento","duracao_horas":1.46}
+{"id":938,"ordem_servico_id":4821,"causa_parada":"Erro de Operação","duracao_horas":4.67}
+{"id":939,"ordem_servico_id":1196,"causa_parada":"Vazamento","duracao_horas":20.76}
+{"id":940,"ordem_servico_id":115,"causa_parada":"Desgaste","duracao_horas":8.17}
+{"id":941,"ordem_servico_id":3628,"causa_parada":"Superaquecimento","duracao_horas":7.65}
+{"id":942,"ordem_servico_id":538,"causa_parada":"Vazamento","duracao_horas":9.47}
+{"id":943,"ordem_servico_id":83,"causa_parada":"Falha Elétrica","duracao_horas":6.65}
+{"id":944,"ordem_servico_id":1835,"causa_parada":"Falha Elétrica","duracao_horas":25.47}
+{"id":945,"ordem_servico_id":2181,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":946,"ordem_servico_id":48,"causa_parada":"Desgaste","duracao_horas":11.54}
+{"id":947,"ordem_servico_id":4757,"causa_parada":"Desgaste","duracao_horas":48.0}
+{"id":948,"ordem_servico_id":4880,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":949,"ordem_servico_id":3517,"causa_parada":"Superaquecimento","duracao_horas":10.92}
+{"id":950,"ordem_servico_id":3941,"causa_parada":"Falha Elétrica","duracao_horas":11.52}
+{"id":951,"ordem_servico_id":2617,"causa_parada":"Desgaste","duracao_horas":4.34}
+{"id":952,"ordem_servico_id":3533,"causa_parada":"Falha Elétrica","duracao_horas":12.86}
+{"id":953,"ordem_servico_id":2298,"causa_parada":"Desgaste","duracao_horas":9.18}
+{"id":954,"ordem_servico_id":2955,"causa_parada":"Parada Programada","duracao_horas":6.66}
+{"id":955,"ordem_servico_id":2714,"causa_parada":"Erro de Operação","duracao_horas":12.39}
+{"id":956,"ordem_servico_id":4453,"causa_parada":"Desgaste","duracao_horas":10.27}
+{"id":957,"ordem_servico_id":604,"causa_parada":"Parada Programada","duracao_horas":7.37}
+{"id":958,"ordem_servico_id":2489,"causa_parada":"Falha Mecânica","duracao_horas":7.16}
+{"id":959,"ordem_servico_id":1842,"causa_parada":"Desgaste","duracao_horas":2.0}
+{"id":960,"ordem_servico_id":1569,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":961,"ordem_servico_id":1182,"causa_parada":"Erro de Operação","duracao_horas":2.31}
+{"id":962,"ordem_servico_id":1537,"causa_parada":"Superaquecimento","duracao_horas":7.21}
+{"id":963,"ordem_servico_id":4329,"causa_parada":"Vazamento","duracao_horas":4.55}
+{"id":964,"ordem_servico_id":2856,"causa_parada":"Falha Elétrica","duracao_horas":22.06}
+{"id":965,"ordem_servico_id":3625,"causa_parada":"Vazamento","duracao_horas":13.17}
+{"id":966,"ordem_servico_id":2946,"causa_parada":"Superaquecimento","duracao_horas":3.18}
+{"id":967,"ordem_servico_id":749,"causa_parada":"Superaquecimento","duracao_horas":12.59}
+{"id":968,"ordem_servico_id":3329,"causa_parada":"Desgaste","duracao_horas":3.07}
+{"id":969,"ordem_servico_id":2429,"causa_parada":"Erro de Operação","duracao_horas":40.34}
+{"id":970,"ordem_servico_id":765,"causa_parada":"Falha Mecânica","duracao_horas":16.87}
+{"id":971,"ordem_servico_id":209,"causa_parada":"Erro de Operação","duracao_horas":48.0}
+{"id":972,"ordem_servico_id":1625,"causa_parada":"Falha Elétrica","duracao_horas":3.7}
+{"id":973,"ordem_servico_id":2413,"causa_parada":"Falha Mecânica","duracao_horas":3.77}
+{"id":974,"ordem_servico_id":1460,"causa_parada":"Desgaste","duracao_horas":25.69}
+{"id":975,"ordem_servico_id":4204,"causa_parada":"Erro de Operação","duracao_horas":3.59}
+{"id":976,"ordem_servico_id":3522,"causa_parada":"Vazamento","duracao_horas":6.83}
+{"id":977,"ordem_servico_id":1888,"causa_parada":"Superaquecimento","duracao_horas":28.38}
+{"id":978,"ordem_servico_id":1561,"causa_parada":"Desgaste","duracao_horas":2.3}
+{"id":979,"ordem_servico_id":4807,"causa_parada":"Vazamento","duracao_horas":4.37}
+{"id":980,"ordem_servico_id":2780,"causa_parada":"Vazamento","duracao_horas":12.67}
+{"id":981,"ordem_servico_id":4048,"causa_parada":"Erro de Operação","duracao_horas":32.16}
+{"id":982,"ordem_servico_id":4714,"causa_parada":"Falha Elétrica","duracao_horas":16.83}
+{"id":983,"ordem_servico_id":2032,"causa_parada":"Falha Elétrica","duracao_horas":32.42}
+{"id":984,"ordem_servico_id":2314,"causa_parada":"Superaquecimento","duracao_horas":12.24}
+{"id":985,"ordem_servico_id":1755,"causa_parada":"Desgaste","duracao_horas":12.32}
+{"id":986,"ordem_servico_id":4484,"causa_parada":"Vazamento","duracao_horas":36.02}
+{"id":987,"ordem_servico_id":356,"causa_parada":"Parada Programada","duracao_horas":17.69}
+{"id":988,"ordem_servico_id":1825,"causa_parada":"Parada Programada","duracao_horas":22.92}
+{"id":989,"ordem_servico_id":710,"causa_parada":"Parada Programada","duracao_horas":24.22}
+{"id":990,"ordem_servico_id":1147,"causa_parada":"Vazamento","duracao_horas":5.72}
+{"id":991,"ordem_servico_id":3189,"causa_parada":"Falha Mecânica","duracao_horas":13.52}
+{"id":992,"ordem_servico_id":3430,"causa_parada":"Parada Programada","duracao_horas":18.84}
+{"id":993,"ordem_servico_id":2981,"causa_parada":"Vazamento","duracao_horas":1.71}
+{"id":994,"ordem_servico_id":2767,"causa_parada":"Falha Elétrica","duracao_horas":5.08}
+{"id":995,"ordem_servico_id":1769,"causa_parada":"Vazamento","duracao_horas":3.83}
+{"id":996,"ordem_servico_id":4892,"causa_parada":"Falha Mecânica","duracao_horas":6.52}
+{"id":997,"ordem_servico_id":3046,"causa_parada":"Erro de Operação","duracao_horas":17.71}
+{"id":998,"ordem_servico_id":3484,"causa_parada":"Erro de Operação","duracao_horas":27.49}
+{"id":999,"ordem_servico_id":576,"causa_parada":"Vazamento","duracao_horas":48.0}
+{"id":1000,"ordem_servico_id":934,"causa_parada":"Parada Programada","duracao_horas":9.92}
+{"id":1001,"ordem_servico_id":2351,"causa_parada":"Erro de Operação","duracao_horas":1.29}
+{"id":1002,"ordem_servico_id":1717,"causa_parada":"Falha Mecânica","duracao_horas":16.15}
+{"id":1003,"ordem_servico_id":4860,"causa_parada":"Desgaste","duracao_horas":14.03}
+{"id":1004,"ordem_servico_id":967,"causa_parada":"Erro de Operação","duracao_horas":27.71}
+{"id":1005,"ordem_servico_id":4069,"causa_parada":"Desgaste","duracao_horas":15.85}
+{"id":1006,"ordem_servico_id":3241,"causa_parada":"Falha Elétrica","duracao_horas":26.69}
+{"id":1007,"ordem_servico_id":4215,"causa_parada":"Vazamento","duracao_horas":8.12}
+{"id":1008,"ordem_servico_id":2775,"causa_parada":"Superaquecimento","duracao_horas":21.88}
+{"id":1009,"ordem_servico_id":3647,"causa_parada":"Vazamento","duracao_horas":21.05}
+{"id":1010,"ordem_servico_id":3709,"causa_parada":"Falha Mecânica","duracao_horas":4.87}
+{"id":1011,"ordem_servico_id":4674,"causa_parada":"Falha Elétrica","duracao_horas":36.0}
+{"id":1012,"ordem_servico_id":2139,"causa_parada":"Desgaste","duracao_horas":11.56}
+{"id":1013,"ordem_servico_id":3108,"causa_parada":"Parada Programada","duracao_horas":10.29}
+{"id":1014,"ordem_servico_id":4546,"causa_parada":"Parada Programada","duracao_horas":14.22}
+{"id":1015,"ordem_servico_id":3403,"causa_parada":"Parada Programada","duracao_horas":20.76}
+{"id":1016,"ordem_servico_id":1194,"causa_parada":"Desgaste","duracao_horas":31.61}
+{"id":1017,"ordem_servico_id":460,"causa_parada":"Desgaste","duracao_horas":15.06}
+{"id":1018,"ordem_servico_id":1632,"causa_parada":"Falha Mecânica","duracao_horas":8.18}
+{"id":1019,"ordem_servico_id":1767,"causa_parada":"Parada Programada","duracao_horas":4.95}
+{"id":1020,"ordem_servico_id":1413,"causa_parada":"Erro de Operação","duracao_horas":1.89}
+{"id":1021,"ordem_servico_id":355,"causa_parada":"Erro de Operação","duracao_horas":17.65}
+{"id":1022,"ordem_servico_id":4688,"causa_parada":"Falha Mecânica","duracao_horas":8.37}
+{"id":1023,"ordem_servico_id":1579,"causa_parada":"Falha Mecânica","duracao_horas":35.63}
+{"id":1024,"ordem_servico_id":8,"causa_parada":"Parada Programada","duracao_horas":26.01}
+{"id":1025,"ordem_servico_id":1108,"causa_parada":"Falha Elétrica","duracao_horas":23.78}
+{"id":1026,"ordem_servico_id":3087,"causa_parada":"Superaquecimento","duracao_horas":20.24}
+{"id":1027,"ordem_servico_id":2253,"causa_parada":"Falha Mecânica","duracao_horas":4.37}
+{"id":1028,"ordem_servico_id":3412,"causa_parada":"Erro de Operação","duracao_horas":1.93}
+{"id":1029,"ordem_servico_id":3061,"causa_parada":"Erro de Operação","duracao_horas":1.45}
+{"id":1030,"ordem_servico_id":1255,"causa_parada":"Vazamento","duracao_horas":15.01}
+{"id":1031,"ordem_servico_id":2188,"causa_parada":"Parada Programada","duracao_horas":2.98}
+{"id":1032,"ordem_servico_id":303,"causa_parada":"Desgaste","duracao_horas":27.61}
+{"id":1033,"ordem_servico_id":3516,"causa_parada":"Desgaste","duracao_horas":27.86}
+{"id":1034,"ordem_servico_id":2536,"causa_parada":"Vazamento","duracao_horas":12.97}
+{"id":1035,"ordem_servico_id":2792,"causa_parada":"Erro de Operação","duracao_horas":41.56}
+{"id":1036,"ordem_servico_id":3502,"causa_parada":"Falha Mecânica","duracao_horas":14.25}
+{"id":1037,"ordem_servico_id":4236,"causa_parada":"Vazamento","duracao_horas":16.13}
+{"id":1038,"ordem_servico_id":2695,"causa_parada":"Falha Elétrica","duracao_horas":36.5}
+{"id":1039,"ordem_servico_id":3416,"causa_parada":"Desgaste","duracao_horas":7.68}
+{"id":1040,"ordem_servico_id":3639,"causa_parada":"Superaquecimento","duracao_horas":2.02}
+{"id":1041,"ordem_servico_id":4035,"causa_parada":"Parada Programada","duracao_horas":20.88}
+{"id":1042,"ordem_servico_id":4056,"causa_parada":"Vazamento","duracao_horas":48.0}
+{"id":1043,"ordem_servico_id":514,"causa_parada":"Vazamento","duracao_horas":4.74}
+{"id":1044,"ordem_servico_id":3278,"causa_parada":"Parada Programada","duracao_horas":37.3}
+{"id":1045,"ordem_servico_id":3685,"causa_parada":"Desgaste","duracao_horas":13.14}
+{"id":1046,"ordem_servico_id":3705,"causa_parada":"Falha Mecânica","duracao_horas":17.49}
+{"id":1047,"ordem_servico_id":2995,"causa_parada":"Erro de Operação","duracao_horas":6.33}
+{"id":1048,"ordem_servico_id":1570,"causa_parada":"Vazamento","duracao_horas":13.4}
+{"id":1049,"ordem_servico_id":723,"causa_parada":"Parada Programada","duracao_horas":4.1}
+{"id":1050,"ordem_servico_id":2107,"causa_parada":"Falha Elétrica","duracao_horas":27.88}
+{"id":1051,"ordem_servico_id":1477,"causa_parada":"Erro de Operação","duracao_horas":5.44}
+{"id":1052,"ordem_servico_id":4342,"causa_parada":"Erro de Operação","duracao_horas":28.07}
+{"id":1053,"ordem_servico_id":2437,"causa_parada":"Erro de Operação","duracao_horas":5.24}
+{"id":1054,"ordem_servico_id":4485,"causa_parada":"Falha Mecânica","duracao_horas":2.36}
+{"id":1055,"ordem_servico_id":2476,"causa_parada":"Vazamento","duracao_horas":2.62}
+{"id":1056,"ordem_servico_id":822,"causa_parada":"Parada Programada","duracao_horas":2.68}
+{"id":1057,"ordem_servico_id":1680,"causa_parada":"Falha Mecânica","duracao_horas":7.3}
+{"id":1058,"ordem_servico_id":1291,"causa_parada":"Superaquecimento","duracao_horas":3.0}
+{"id":1059,"ordem_servico_id":3114,"causa_parada":"Falha Elétrica","duracao_horas":4.94}
+{"id":1060,"ordem_servico_id":777,"causa_parada":"Desgaste","duracao_horas":20.51}
+{"id":1061,"ordem_servico_id":2010,"causa_parada":"Superaquecimento","duracao_horas":22.56}
+{"id":1062,"ordem_servico_id":32,"causa_parada":"Desgaste","duracao_horas":12.43}
+{"id":1063,"ordem_servico_id":246,"causa_parada":"Superaquecimento","duracao_horas":3.21}
+{"id":1064,"ordem_servico_id":1469,"causa_parada":"Superaquecimento","duracao_horas":1.46}
+{"id":1065,"ordem_servico_id":4662,"causa_parada":"Erro de Operação","duracao_horas":1.77}
+{"id":1066,"ordem_servico_id":4622,"causa_parada":"Falha Elétrica","duracao_horas":18.2}
+{"id":1067,"ordem_servico_id":4437,"causa_parada":"Desgaste","duracao_horas":3.25}
+{"id":1068,"ordem_servico_id":210,"causa_parada":"Desgaste","duracao_horas":10.39}
+{"id":1069,"ordem_servico_id":4493,"causa_parada":"Erro de Operação","duracao_horas":7.07}
+{"id":1070,"ordem_servico_id":1790,"causa_parada":"Vazamento","duracao_horas":14.64}
+{"id":1071,"ordem_servico_id":1600,"causa_parada":"Vazamento","duracao_horas":14.84}
+{"id":1072,"ordem_servico_id":2043,"causa_parada":"Superaquecimento","duracao_horas":14.01}
+{"id":1073,"ordem_servico_id":2660,"causa_parada":"Erro de Operação","duracao_horas":33.12}
+{"id":1074,"ordem_servico_id":2529,"causa_parada":"Desgaste","duracao_horas":5.49}
+{"id":1075,"ordem_servico_id":3537,"causa_parada":"Falha Mecânica","duracao_horas":9.75}
+{"id":1076,"ordem_servico_id":1693,"causa_parada":"Desgaste","duracao_horas":12.27}
+{"id":1077,"ordem_servico_id":568,"causa_parada":"Parada Programada","duracao_horas":11.2}
+{"id":1078,"ordem_servico_id":2482,"causa_parada":"Falha Mecânica","duracao_horas":37.11}
+{"id":1079,"ordem_servico_id":366,"causa_parada":"Vazamento","duracao_horas":3.24}
+{"id":1080,"ordem_servico_id":2976,"causa_parada":"Erro de Operação","duracao_horas":10.81}
+{"id":1081,"ordem_servico_id":3893,"causa_parada":"Vazamento","duracao_horas":40.03}
+{"id":1082,"ordem_servico_id":4599,"causa_parada":"Vazamento","duracao_horas":2.58}
+{"id":1083,"ordem_servico_id":4571,"causa_parada":"Parada Programada","duracao_horas":14.96}
+{"id":1084,"ordem_servico_id":1525,"causa_parada":"Parada Programada","duracao_horas":1.67}
+{"id":1085,"ordem_servico_id":149,"causa_parada":"Vazamento","duracao_horas":3.12}
+{"id":1086,"ordem_servico_id":2653,"causa_parada":"Superaquecimento","duracao_horas":2.32}
+{"id":1087,"ordem_servico_id":3550,"causa_parada":"Parada Programada","duracao_horas":9.37}
+{"id":1088,"ordem_servico_id":310,"causa_parada":"Falha Elétrica","duracao_horas":48.0}
+{"id":1089,"ordem_servico_id":2801,"causa_parada":"Vazamento","duracao_horas":15.08}
+{"id":1090,"ordem_servico_id":2810,"causa_parada":"Vazamento","duracao_horas":3.38}
+{"id":1091,"ordem_servico_id":4598,"causa_parada":"Desgaste","duracao_horas":9.03}
+{"id":1092,"ordem_servico_id":3628,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":1093,"ordem_servico_id":238,"causa_parada":"Falha Elétrica","duracao_horas":14.78}
+{"id":1094,"ordem_servico_id":1833,"causa_parada":"Erro de Operação","duracao_horas":2.43}
+{"id":1095,"ordem_servico_id":1519,"causa_parada":"Falha Elétrica","duracao_horas":8.06}
+{"id":1096,"ordem_servico_id":4065,"causa_parada":"Falha Mecânica","duracao_horas":3.4}
+{"id":1097,"ordem_servico_id":2674,"causa_parada":"Desgaste","duracao_horas":5.76}
+{"id":1098,"ordem_servico_id":2753,"causa_parada":"Falha Mecânica","duracao_horas":2.2}
+{"id":1099,"ordem_servico_id":837,"causa_parada":"Falha Elétrica","duracao_horas":4.27}
+{"id":1100,"ordem_servico_id":2089,"causa_parada":"Falha Mecânica","duracao_horas":3.93}
+{"id":1101,"ordem_servico_id":4542,"causa_parada":"Falha Elétrica","duracao_horas":2.2}
+{"id":1102,"ordem_servico_id":3342,"causa_parada":"Parada Programada","duracao_horas":23.59}
+{"id":1103,"ordem_servico_id":4228,"causa_parada":"Desgaste","duracao_horas":23.93}
+{"id":1104,"ordem_servico_id":3931,"causa_parada":"Falha Elétrica","duracao_horas":26.85}
+{"id":1105,"ordem_servico_id":155,"causa_parada":"Parada Programada","duracao_horas":3.55}
+{"id":1106,"ordem_servico_id":3914,"causa_parada":"Superaquecimento","duracao_horas":12.73}
+{"id":1107,"ordem_servico_id":4120,"causa_parada":"Erro de Operação","duracao_horas":14.31}
+{"id":1108,"ordem_servico_id":3357,"causa_parada":"Vazamento","duracao_horas":24.32}
+{"id":1109,"ordem_servico_id":4071,"causa_parada":"Desgaste","duracao_horas":5.03}
+{"id":1110,"ordem_servico_id":741,"causa_parada":"Falha Mecânica","duracao_horas":13.32}
+{"id":1111,"ordem_servico_id":411,"causa_parada":"Erro de Operação","duracao_horas":3.55}
+{"id":1112,"ordem_servico_id":4576,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":1113,"ordem_servico_id":4133,"causa_parada":"Vazamento","duracao_horas":1.3}
+{"id":1114,"ordem_servico_id":4884,"causa_parada":"Falha Elétrica","duracao_horas":34.28}
+{"id":1115,"ordem_servico_id":4343,"causa_parada":"Desgaste","duracao_horas":36.47}
+{"id":1116,"ordem_servico_id":2525,"causa_parada":"Falha Elétrica","duracao_horas":4.62}
+{"id":1117,"ordem_servico_id":509,"causa_parada":"Superaquecimento","duracao_horas":11.62}
+{"id":1118,"ordem_servico_id":1291,"causa_parada":"Falha Mecânica","duracao_horas":18.12}
+{"id":1119,"ordem_servico_id":4385,"causa_parada":"Vazamento","duracao_horas":11.05}
+{"id":1120,"ordem_servico_id":661,"causa_parada":"Erro de Operação","duracao_horas":48.0}
+{"id":1121,"ordem_servico_id":2788,"causa_parada":"Vazamento","duracao_horas":2.91}
+{"id":1122,"ordem_servico_id":4766,"causa_parada":"Falha Mecânica","duracao_horas":22.0}
+{"id":1123,"ordem_servico_id":4709,"causa_parada":"Falha Mecânica","duracao_horas":17.54}
+{"id":1124,"ordem_servico_id":2890,"causa_parada":"Superaquecimento","duracao_horas":8.95}
+{"id":1125,"ordem_servico_id":4212,"causa_parada":"Falha Mecânica","duracao_horas":5.78}
+{"id":1126,"ordem_servico_id":1410,"causa_parada":"Desgaste","duracao_horas":6.28}
+{"id":1127,"ordem_servico_id":2220,"causa_parada":"Parada Programada","duracao_horas":17.87}
+{"id":1128,"ordem_servico_id":954,"causa_parada":"Falha Mecânica","duracao_horas":5.5}
+{"id":1129,"ordem_servico_id":2494,"causa_parada":"Falha Mecânica","duracao_horas":47.44}
+{"id":1130,"ordem_servico_id":1877,"causa_parada":"Falha Mecânica","duracao_horas":4.15}
+{"id":1131,"ordem_servico_id":4135,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":1132,"ordem_servico_id":4148,"causa_parada":"Vazamento","duracao_horas":22.47}
+{"id":1133,"ordem_servico_id":3865,"causa_parada":"Falha Mecânica","duracao_horas":25.08}
+{"id":1134,"ordem_servico_id":2291,"causa_parada":"Desgaste","duracao_horas":13.91}
+{"id":1135,"ordem_servico_id":386,"causa_parada":"Falha Elétrica","duracao_horas":24.84}
+{"id":1136,"ordem_servico_id":2149,"causa_parada":"Falha Elétrica","duracao_horas":4.27}
+{"id":1137,"ordem_servico_id":4100,"causa_parada":"Superaquecimento","duracao_horas":11.18}
+{"id":1138,"ordem_servico_id":4286,"causa_parada":"Parada Programada","duracao_horas":14.6}
+{"id":1139,"ordem_servico_id":1373,"causa_parada":"Desgaste","duracao_horas":11.45}
+{"id":1140,"ordem_servico_id":2007,"causa_parada":"Superaquecimento","duracao_horas":44.27}
+{"id":1141,"ordem_servico_id":4223,"causa_parada":"Desgaste","duracao_horas":11.5}
+{"id":1142,"ordem_servico_id":2670,"causa_parada":"Parada Programada","duracao_horas":20.93}
+{"id":1143,"ordem_servico_id":501,"causa_parada":"Superaquecimento","duracao_horas":7.13}
+{"id":1144,"ordem_servico_id":3761,"causa_parada":"Falha Mecânica","duracao_horas":9.78}
+{"id":1145,"ordem_servico_id":2417,"causa_parada":"Falha Elétrica","duracao_horas":3.53}
+{"id":1146,"ordem_servico_id":1895,"causa_parada":"Vazamento","duracao_horas":10.44}
+{"id":1147,"ordem_servico_id":3741,"causa_parada":"Parada Programada","duracao_horas":2.34}
+{"id":1148,"ordem_servico_id":546,"causa_parada":"Parada Programada","duracao_horas":5.49}
+{"id":1149,"ordem_servico_id":1037,"causa_parada":"Superaquecimento","duracao_horas":4.32}
+{"id":1150,"ordem_servico_id":2742,"causa_parada":"Falha Elétrica","duracao_horas":32.08}
+{"id":1151,"ordem_servico_id":4838,"causa_parada":"Falha Mecânica","duracao_horas":6.57}
+{"id":1152,"ordem_servico_id":3347,"causa_parada":"Falha Mecânica","duracao_horas":9.06}
+{"id":1153,"ordem_servico_id":3289,"causa_parada":"Parada Programada","duracao_horas":12.42}
+{"id":1154,"ordem_servico_id":3406,"causa_parada":"Vazamento","duracao_horas":11.88}
+{"id":1155,"ordem_servico_id":368,"causa_parada":"Parada Programada","duracao_horas":1.86}
+{"id":1156,"ordem_servico_id":727,"causa_parada":"Superaquecimento","duracao_horas":1.4}
+{"id":1157,"ordem_servico_id":3128,"causa_parada":"Desgaste","duracao_horas":9.7}
+{"id":1158,"ordem_servico_id":522,"causa_parada":"Vazamento","duracao_horas":8.04}
+{"id":1159,"ordem_servico_id":550,"causa_parada":"Desgaste","duracao_horas":24.73}
+{"id":1160,"ordem_servico_id":2915,"causa_parada":"Vazamento","duracao_horas":4.2}
+{"id":1161,"ordem_servico_id":1951,"causa_parada":"Erro de Operação","duracao_horas":22.39}
+{"id":1162,"ordem_servico_id":3919,"causa_parada":"Superaquecimento","duracao_horas":14.2}
+{"id":1163,"ordem_servico_id":2741,"causa_parada":"Parada Programada","duracao_horas":11.32}
+{"id":1164,"ordem_servico_id":2265,"causa_parada":"Erro de Operação","duracao_horas":48.0}
+{"id":1165,"ordem_servico_id":1273,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":1166,"ordem_servico_id":3034,"causa_parada":"Erro de Operação","duracao_horas":33.45}
+{"id":1167,"ordem_servico_id":4747,"causa_parada":"Falha Elétrica","duracao_horas":19.08}
+{"id":1168,"ordem_servico_id":3753,"causa_parada":"Falha Elétrica","duracao_horas":7.53}
+{"id":1169,"ordem_servico_id":3352,"causa_parada":"Superaquecimento","duracao_horas":9.73}
+{"id":1170,"ordem_servico_id":202,"causa_parada":"Falha Mecânica","duracao_horas":11.19}
+{"id":1171,"ordem_servico_id":4544,"causa_parada":"Desgaste","duracao_horas":22.18}
+{"id":1172,"ordem_servico_id":3120,"causa_parada":"Erro de Operação","duracao_horas":7.29}
+{"id":1173,"ordem_servico_id":2572,"causa_parada":"Desgaste","duracao_horas":23.08}
+{"id":1174,"ordem_servico_id":3462,"causa_parada":"Superaquecimento","duracao_horas":3.03}
+{"id":1175,"ordem_servico_id":3902,"causa_parada":"Falha Elétrica","duracao_horas":9.25}
+{"id":1176,"ordem_servico_id":2295,"causa_parada":"Falha Elétrica","duracao_horas":2.55}
+{"id":1177,"ordem_servico_id":902,"causa_parada":"Superaquecimento","duracao_horas":19.45}
+{"id":1178,"ordem_servico_id":2764,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":1179,"ordem_servico_id":1732,"causa_parada":"Falha Elétrica","duracao_horas":22.57}
+{"id":1180,"ordem_servico_id":3816,"causa_parada":"Vazamento","duracao_horas":5.83}
+{"id":1181,"ordem_servico_id":3702,"causa_parada":"Falha Mecânica","duracao_horas":39.67}
+{"id":1182,"ordem_servico_id":1680,"causa_parada":"Falha Elétrica","duracao_horas":21.67}
+{"id":1183,"ordem_servico_id":3278,"causa_parada":"Parada Programada","duracao_horas":1.02}
+{"id":1184,"ordem_servico_id":2530,"causa_parada":"Vazamento","duracao_horas":13.76}
+{"id":1185,"ordem_servico_id":251,"causa_parada":"Falha Elétrica","duracao_horas":3.47}
+{"id":1186,"ordem_servico_id":2443,"causa_parada":"Erro de Operação","duracao_horas":7.98}
+{"id":1187,"ordem_servico_id":121,"causa_parada":"Vazamento","duracao_horas":26.89}
+{"id":1188,"ordem_servico_id":3473,"causa_parada":"Erro de Operação","duracao_horas":27.37}
+{"id":1189,"ordem_servico_id":2922,"causa_parada":"Desgaste","duracao_horas":23.35}
+{"id":1190,"ordem_servico_id":805,"causa_parada":"Parada Programada","duracao_horas":20.06}
+{"id":1191,"ordem_servico_id":1573,"causa_parada":"Erro de Operação","duracao_horas":10.88}
+{"id":1192,"ordem_servico_id":3310,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":1193,"ordem_servico_id":4433,"causa_parada":"Parada Programada","duracao_horas":4.25}
+{"id":1194,"ordem_servico_id":3525,"causa_parada":"Vazamento","duracao_horas":0.9}
+{"id":1195,"ordem_servico_id":1962,"causa_parada":"Vazamento","duracao_horas":5.8}
+{"id":1196,"ordem_servico_id":2593,"causa_parada":"Falha Elétrica","duracao_horas":8.94}
+{"id":1197,"ordem_servico_id":4423,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":1198,"ordem_servico_id":2552,"causa_parada":"Falha Mecânica","duracao_horas":11.96}
+{"id":1199,"ordem_servico_id":4721,"causa_parada":"Vazamento","duracao_horas":3.65}
+{"id":1200,"ordem_servico_id":1464,"causa_parada":"Vazamento","duracao_horas":38.26}
+{"id":1201,"ordem_servico_id":1314,"causa_parada":"Desgaste","duracao_horas":14.98}
+{"id":1202,"ordem_servico_id":1357,"causa_parada":"Falha Elétrica","duracao_horas":38.05}
+{"id":1203,"ordem_servico_id":2629,"causa_parada":"Falha Mecânica","duracao_horas":7.64}
+{"id":1204,"ordem_servico_id":1999,"causa_parada":"Falha Mecânica","duracao_horas":33.24}
+{"id":1205,"ordem_servico_id":1259,"causa_parada":"Erro de Operação","duracao_horas":3.37}
+{"id":1206,"ordem_servico_id":200,"causa_parada":"Desgaste","duracao_horas":2.47}
+{"id":1207,"ordem_servico_id":4867,"causa_parada":"Vazamento","duracao_horas":10.18}
+{"id":1208,"ordem_servico_id":2356,"causa_parada":"Desgaste","duracao_horas":35.98}
+{"id":1209,"ordem_servico_id":1184,"causa_parada":"Superaquecimento","duracao_horas":18.87}
+{"id":1210,"ordem_servico_id":4470,"causa_parada":"Vazamento","duracao_horas":10.4}
+{"id":1211,"ordem_servico_id":1046,"causa_parada":"Parada Programada","duracao_horas":5.67}
+{"id":1212,"ordem_servico_id":1831,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":1213,"ordem_servico_id":1703,"causa_parada":"Parada Programada","duracao_horas":6.92}
+{"id":1214,"ordem_servico_id":1741,"causa_parada":"Parada Programada","duracao_horas":15.89}
+{"id":1215,"ordem_servico_id":2288,"causa_parada":"Erro de Operação","duracao_horas":29.36}
+{"id":1216,"ordem_servico_id":2052,"causa_parada":"Desgaste","duracao_horas":29.22}
+{"id":1217,"ordem_servico_id":2904,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":1218,"ordem_servico_id":3644,"causa_parada":"Vazamento","duracao_horas":7.77}
+{"id":1219,"ordem_servico_id":2575,"causa_parada":"Erro de Operação","duracao_horas":5.8}
+{"id":1220,"ordem_servico_id":1965,"causa_parada":"Desgaste","duracao_horas":11.12}
+{"id":1221,"ordem_servico_id":3646,"causa_parada":"Falha Mecânica","duracao_horas":16.74}
+{"id":1222,"ordem_servico_id":2782,"causa_parada":"Erro de Operação","duracao_horas":19.97}
+{"id":1223,"ordem_servico_id":1776,"causa_parada":"Superaquecimento","duracao_horas":41.43}
+{"id":1224,"ordem_servico_id":4252,"causa_parada":"Desgaste","duracao_horas":6.92}
+{"id":1225,"ordem_servico_id":2241,"causa_parada":"Superaquecimento","duracao_horas":21.43}
+{"id":1226,"ordem_servico_id":139,"causa_parada":"Parada Programada","duracao_horas":2.38}
+{"id":1227,"ordem_servico_id":4930,"causa_parada":"Falha Elétrica","duracao_horas":9.87}
+{"id":1228,"ordem_servico_id":2261,"causa_parada":"Desgaste","duracao_horas":28.16}
+{"id":1229,"ordem_servico_id":806,"causa_parada":"Erro de Operação","duracao_horas":1.45}
+{"id":1230,"ordem_servico_id":4858,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":1231,"ordem_servico_id":3529,"causa_parada":"Falha Mecânica","duracao_horas":28.27}
+{"id":1232,"ordem_servico_id":2033,"causa_parada":"Desgaste","duracao_horas":48.0}
+{"id":1233,"ordem_servico_id":4037,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":1234,"ordem_servico_id":1111,"causa_parada":"Desgaste","duracao_horas":42.04}
+{"id":1235,"ordem_servico_id":2064,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":1236,"ordem_servico_id":3501,"causa_parada":"Superaquecimento","duracao_horas":3.05}
+{"id":1237,"ordem_servico_id":1063,"causa_parada":"Parada Programada","duracao_horas":8.99}
+{"id":1238,"ordem_servico_id":2192,"causa_parada":"Vazamento","duracao_horas":10.39}
+{"id":1239,"ordem_servico_id":1870,"causa_parada":"Desgaste","duracao_horas":5.25}
+{"id":1240,"ordem_servico_id":3807,"causa_parada":"Vazamento","duracao_horas":21.06}
+{"id":1241,"ordem_servico_id":3721,"causa_parada":"Desgaste","duracao_horas":1.88}
+{"id":1242,"ordem_servico_id":3823,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":1243,"ordem_servico_id":4872,"causa_parada":"Superaquecimento","duracao_horas":12.67}
+{"id":1244,"ordem_servico_id":1330,"causa_parada":"Vazamento","duracao_horas":40.26}
+{"id":1245,"ordem_servico_id":1105,"causa_parada":"Vazamento","duracao_horas":2.64}
+{"id":1246,"ordem_servico_id":360,"causa_parada":"Falha Elétrica","duracao_horas":4.43}
+{"id":1247,"ordem_servico_id":887,"causa_parada":"Parada Programada","duracao_horas":35.58}
+{"id":1248,"ordem_servico_id":3880,"causa_parada":"Vazamento","duracao_horas":10.12}
+{"id":1249,"ordem_servico_id":4980,"causa_parada":"Vazamento","duracao_horas":48.0}
+{"id":1250,"ordem_servico_id":4500,"causa_parada":"Falha Mecânica","duracao_horas":2.45}
+{"id":1251,"ordem_servico_id":3376,"causa_parada":"Vazamento","duracao_horas":3.29}
+{"id":1252,"ordem_servico_id":521,"causa_parada":"Falha Mecânica","duracao_horas":25.42}
+{"id":1253,"ordem_servico_id":1739,"causa_parada":"Vazamento","duracao_horas":19.68}
+{"id":1254,"ordem_servico_id":4688,"causa_parada":"Erro de Operação","duracao_horas":48.0}
+{"id":1255,"ordem_servico_id":2218,"causa_parada":"Vazamento","duracao_horas":23.93}
+{"id":1256,"ordem_servico_id":545,"causa_parada":"Desgaste","duracao_horas":9.07}
+{"id":1257,"ordem_servico_id":3961,"causa_parada":"Vazamento","duracao_horas":9.32}
+{"id":1258,"ordem_servico_id":3271,"causa_parada":"Superaquecimento","duracao_horas":4.82}
+{"id":1259,"ordem_servico_id":431,"causa_parada":"Falha Mecânica","duracao_horas":29.23}
+{"id":1260,"ordem_servico_id":1573,"causa_parada":"Parada Programada","duracao_horas":27.88}
+{"id":1261,"ordem_servico_id":1321,"causa_parada":"Parada Programada","duracao_horas":3.52}
+{"id":1262,"ordem_servico_id":1620,"causa_parada":"Desgaste","duracao_horas":13.89}
+{"id":1263,"ordem_servico_id":2405,"causa_parada":"Parada Programada","duracao_horas":1.84}
+{"id":1264,"ordem_servico_id":4795,"causa_parada":"Erro de Operação","duracao_horas":48.0}
+{"id":1265,"ordem_servico_id":3693,"causa_parada":"Falha Mecânica","duracao_horas":10.44}
+{"id":1266,"ordem_servico_id":3743,"causa_parada":"Falha Elétrica","duracao_horas":21.3}
+{"id":1267,"ordem_servico_id":4108,"causa_parada":"Vazamento","duracao_horas":5.61}
+{"id":1268,"ordem_servico_id":1638,"causa_parada":"Falha Elétrica","duracao_horas":8.59}
+{"id":1269,"ordem_servico_id":1252,"causa_parada":"Desgaste","duracao_horas":1.7}
+{"id":1270,"ordem_servico_id":3559,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":1271,"ordem_servico_id":1772,"causa_parada":"Erro de Operação","duracao_horas":13.89}
+{"id":1272,"ordem_servico_id":788,"causa_parada":"Parada Programada","duracao_horas":11.69}
+{"id":1273,"ordem_servico_id":469,"causa_parada":"Superaquecimento","duracao_horas":8.67}
+{"id":1274,"ordem_servico_id":4331,"causa_parada":"Erro de Operação","duracao_horas":3.25}
+{"id":1275,"ordem_servico_id":154,"causa_parada":"Falha Elétrica","duracao_horas":11.6}
+{"id":1276,"ordem_servico_id":1890,"causa_parada":"Parada Programada","duracao_horas":3.3}
+{"id":1277,"ordem_servico_id":2139,"causa_parada":"Vazamento","duracao_horas":18.02}
+{"id":1278,"ordem_servico_id":1044,"causa_parada":"Desgaste","duracao_horas":20.61}
+{"id":1279,"ordem_servico_id":1254,"causa_parada":"Falha Elétrica","duracao_horas":7.92}
+{"id":1280,"ordem_servico_id":3133,"causa_parada":"Falha Mecânica","duracao_horas":5.07}
+{"id":1281,"ordem_servico_id":430,"causa_parada":"Erro de Operação","duracao_horas":30.45}
+{"id":1282,"ordem_servico_id":3926,"causa_parada":"Parada Programada","duracao_horas":12.66}
+{"id":1283,"ordem_servico_id":1074,"causa_parada":"Parada Programada","duracao_horas":5.91}
+{"id":1284,"ordem_servico_id":2749,"causa_parada":"Parada Programada","duracao_horas":46.7}
+{"id":1285,"ordem_servico_id":1048,"causa_parada":"Falha Mecânica","duracao_horas":21.79}
+{"id":1286,"ordem_servico_id":4251,"causa_parada":"Falha Mecânica","duracao_horas":9.86}
+{"id":1287,"ordem_servico_id":1650,"causa_parada":"Vazamento","duracao_horas":48.0}
+{"id":1288,"ordem_servico_id":2350,"causa_parada":"Erro de Operação","duracao_horas":22.85}
+{"id":1289,"ordem_servico_id":1232,"causa_parada":"Parada Programada","duracao_horas":5.3}
+{"id":1290,"ordem_servico_id":3766,"causa_parada":"Erro de Operação","duracao_horas":8.39}
+{"id":1291,"ordem_servico_id":3029,"causa_parada":"Falha Elétrica","duracao_horas":8.59}
+{"id":1292,"ordem_servico_id":317,"causa_parada":"Falha Elétrica","duracao_horas":29.76}
+{"id":1293,"ordem_servico_id":749,"causa_parada":"Erro de Operação","duracao_horas":17.07}
+{"id":1294,"ordem_servico_id":4205,"causa_parada":"Falha Mecânica","duracao_horas":35.29}
+{"id":1295,"ordem_servico_id":1641,"causa_parada":"Parada Programada","duracao_horas":19.86}
+{"id":1296,"ordem_servico_id":3037,"causa_parada":"Falha Elétrica","duracao_horas":5.12}
+{"id":1297,"ordem_servico_id":2587,"causa_parada":"Erro de Operação","duracao_horas":20.54}
+{"id":1298,"ordem_servico_id":2224,"causa_parada":"Erro de Operação","duracao_horas":28.49}
+{"id":1299,"ordem_servico_id":4848,"causa_parada":"Parada Programada","duracao_horas":3.48}
+{"id":1300,"ordem_servico_id":741,"causa_parada":"Falha Elétrica","duracao_horas":17.73}
+{"id":1301,"ordem_servico_id":4718,"causa_parada":"Parada Programada","duracao_horas":29.37}
+{"id":1302,"ordem_servico_id":3976,"causa_parada":"Vazamento","duracao_horas":10.67}
+{"id":1303,"ordem_servico_id":1472,"causa_parada":"Superaquecimento","duracao_horas":10.76}
+{"id":1304,"ordem_servico_id":874,"causa_parada":"Vazamento","duracao_horas":21.47}
+{"id":1305,"ordem_servico_id":213,"causa_parada":"Erro de Operação","duracao_horas":18.51}
+{"id":1306,"ordem_servico_id":3618,"causa_parada":"Falha Elétrica","duracao_horas":28.0}
+{"id":1307,"ordem_servico_id":2706,"causa_parada":"Vazamento","duracao_horas":15.9}
+{"id":1308,"ordem_servico_id":658,"causa_parada":"Erro de Operação","duracao_horas":15.8}
+{"id":1309,"ordem_servico_id":2741,"causa_parada":"Falha Elétrica","duracao_horas":39.79}
+{"id":1310,"ordem_servico_id":4570,"causa_parada":"Falha Elétrica","duracao_horas":20.75}
+{"id":1311,"ordem_servico_id":3539,"causa_parada":"Superaquecimento","duracao_horas":9.48}
+{"id":1312,"ordem_servico_id":2852,"causa_parada":"Falha Mecânica","duracao_horas":4.62}
+{"id":1313,"ordem_servico_id":2799,"causa_parada":"Desgaste","duracao_horas":12.57}
+{"id":1314,"ordem_servico_id":2142,"causa_parada":"Falha Mecânica","duracao_horas":18.03}
+{"id":1315,"ordem_servico_id":3816,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":1316,"ordem_servico_id":187,"causa_parada":"Superaquecimento","duracao_horas":3.57}
+{"id":1317,"ordem_servico_id":1964,"causa_parada":"Erro de Operação","duracao_horas":17.17}
+{"id":1318,"ordem_servico_id":3602,"causa_parada":"Parada Programada","duracao_horas":13.76}
+{"id":1319,"ordem_servico_id":2266,"causa_parada":"Falha Elétrica","duracao_horas":29.09}
+{"id":1320,"ordem_servico_id":4384,"causa_parada":"Parada Programada","duracao_horas":2.12}
+{"id":1321,"ordem_servico_id":86,"causa_parada":"Falha Elétrica","duracao_horas":1.54}
+{"id":1322,"ordem_servico_id":3108,"causa_parada":"Erro de Operação","duracao_horas":2.33}
+{"id":1323,"ordem_servico_id":1191,"causa_parada":"Falha Elétrica","duracao_horas":17.33}
+{"id":1324,"ordem_servico_id":817,"causa_parada":"Falha Elétrica","duracao_horas":8.19}
+{"id":1325,"ordem_servico_id":3794,"causa_parada":"Parada Programada","duracao_horas":6.04}
+{"id":1326,"ordem_servico_id":1370,"causa_parada":"Erro de Operação","duracao_horas":18.2}
+{"id":1327,"ordem_servico_id":2913,"causa_parada":"Superaquecimento","duracao_horas":5.66}
+{"id":1328,"ordem_servico_id":4716,"causa_parada":"Erro de Operação","duracao_horas":4.69}
+{"id":1329,"ordem_servico_id":4626,"causa_parada":"Erro de Operação","duracao_horas":12.2}
+{"id":1330,"ordem_servico_id":1319,"causa_parada":"Vazamento","duracao_horas":10.03}
+{"id":1331,"ordem_servico_id":4999,"causa_parada":"Vazamento","duracao_horas":32.6}
+{"id":1332,"ordem_servico_id":3121,"causa_parada":"Superaquecimento","duracao_horas":9.55}
+{"id":1333,"ordem_servico_id":2147,"causa_parada":"Desgaste","duracao_horas":2.37}
+{"id":1334,"ordem_servico_id":326,"causa_parada":"Parada Programada","duracao_horas":30.94}
+{"id":1335,"ordem_servico_id":292,"causa_parada":"Vazamento","duracao_horas":34.26}
+{"id":1336,"ordem_servico_id":1587,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":1337,"ordem_servico_id":4667,"causa_parada":"Vazamento","duracao_horas":7.23}
+{"id":1338,"ordem_servico_id":1844,"causa_parada":"Desgaste","duracao_horas":6.03}
+{"id":1339,"ordem_servico_id":4740,"causa_parada":"Falha Mecânica","duracao_horas":5.46}
+{"id":1340,"ordem_servico_id":635,"causa_parada":"Desgaste","duracao_horas":48.0}
+{"id":1341,"ordem_servico_id":2128,"causa_parada":"Falha Elétrica","duracao_horas":11.73}
+{"id":1342,"ordem_servico_id":2159,"causa_parada":"Desgaste","duracao_horas":2.67}
+{"id":1343,"ordem_servico_id":561,"causa_parada":"Vazamento","duracao_horas":11.92}
+{"id":1344,"ordem_servico_id":4588,"causa_parada":"Falha Mecânica","duracao_horas":16.26}
+{"id":1345,"ordem_servico_id":1033,"causa_parada":"Falha Mecânica","duracao_horas":4.93}
+{"id":1346,"ordem_servico_id":3638,"causa_parada":"Erro de Operação","duracao_horas":5.11}
+{"id":1347,"ordem_servico_id":2341,"causa_parada":"Falha Mecânica","duracao_horas":42.03}
+{"id":1348,"ordem_servico_id":1540,"causa_parada":"Desgaste","duracao_horas":17.25}
+{"id":1349,"ordem_servico_id":4642,"causa_parada":"Vazamento","duracao_horas":2.2}
+{"id":1350,"ordem_servico_id":2709,"causa_parada":"Vazamento","duracao_horas":9.36}
+{"id":1351,"ordem_servico_id":2590,"causa_parada":"Falha Mecânica","duracao_horas":34.41}
+{"id":1352,"ordem_servico_id":1057,"causa_parada":"Parada Programada","duracao_horas":2.35}
+{"id":1353,"ordem_servico_id":1650,"causa_parada":"Falha Elétrica","duracao_horas":9.9}
+{"id":1354,"ordem_servico_id":1975,"causa_parada":"Desgaste","duracao_horas":3.65}
+{"id":1355,"ordem_servico_id":3755,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":1356,"ordem_servico_id":1684,"causa_parada":"Superaquecimento","duracao_horas":9.13}
+{"id":1357,"ordem_servico_id":2503,"causa_parada":"Superaquecimento","duracao_horas":5.34}
+{"id":1358,"ordem_servico_id":1185,"causa_parada":"Erro de Operação","duracao_horas":20.29}
+{"id":1359,"ordem_servico_id":566,"causa_parada":"Falha Elétrica","duracao_horas":42.31}
+{"id":1360,"ordem_servico_id":4470,"causa_parada":"Erro de Operação","duracao_horas":21.5}
+{"id":1361,"ordem_servico_id":3422,"causa_parada":"Superaquecimento","duracao_horas":27.15}
+{"id":1362,"ordem_servico_id":1471,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":1363,"ordem_servico_id":2889,"causa_parada":"Falha Elétrica","duracao_horas":27.71}
+{"id":1364,"ordem_servico_id":130,"causa_parada":"Superaquecimento","duracao_horas":19.46}
+{"id":1365,"ordem_servico_id":1340,"causa_parada":"Desgaste","duracao_horas":12.16}
+{"id":1366,"ordem_servico_id":2800,"causa_parada":"Superaquecimento","duracao_horas":22.26}
+{"id":1367,"ordem_servico_id":3145,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":1368,"ordem_servico_id":3477,"causa_parada":"Falha Elétrica","duracao_horas":7.26}
+{"id":1369,"ordem_servico_id":3313,"causa_parada":"Falha Elétrica","duracao_horas":2.51}
+{"id":1370,"ordem_servico_id":3119,"causa_parada":"Falha Elétrica","duracao_horas":13.59}
+{"id":1371,"ordem_servico_id":2087,"causa_parada":"Superaquecimento","duracao_horas":2.35}
+{"id":1372,"ordem_servico_id":3573,"causa_parada":"Desgaste","duracao_horas":17.85}
+{"id":1373,"ordem_servico_id":3359,"causa_parada":"Vazamento","duracao_horas":47.66}
+{"id":1374,"ordem_servico_id":3115,"causa_parada":"Erro de Operação","duracao_horas":1.79}
+{"id":1375,"ordem_servico_id":3016,"causa_parada":"Vazamento","duracao_horas":3.25}
+{"id":1376,"ordem_servico_id":2375,"causa_parada":"Erro de Operação","duracao_horas":11.23}
+{"id":1377,"ordem_servico_id":3613,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":1378,"ordem_servico_id":1254,"causa_parada":"Superaquecimento","duracao_horas":14.68}
+{"id":1379,"ordem_servico_id":3073,"causa_parada":"Vazamento","duracao_horas":6.84}
+{"id":1380,"ordem_servico_id":1073,"causa_parada":"Superaquecimento","duracao_horas":24.39}
+{"id":1381,"ordem_servico_id":2572,"causa_parada":"Falha Mecânica","duracao_horas":1.38}
+{"id":1382,"ordem_servico_id":1776,"causa_parada":"Falha Mecânica","duracao_horas":4.19}
+{"id":1383,"ordem_servico_id":3930,"causa_parada":"Desgaste","duracao_horas":21.8}
+{"id":1384,"ordem_servico_id":298,"causa_parada":"Desgaste","duracao_horas":14.79}
+{"id":1385,"ordem_servico_id":2503,"causa_parada":"Falha Mecânica","duracao_horas":8.85}
+{"id":1386,"ordem_servico_id":4768,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":1387,"ordem_servico_id":3090,"causa_parada":"Falha Elétrica","duracao_horas":3.78}
+{"id":1388,"ordem_servico_id":4600,"causa_parada":"Erro de Operação","duracao_horas":35.31}
+{"id":1389,"ordem_servico_id":4718,"causa_parada":"Falha Mecânica","duracao_horas":17.48}
+{"id":1390,"ordem_servico_id":3790,"causa_parada":"Falha Elétrica","duracao_horas":13.67}
+{"id":1391,"ordem_servico_id":2837,"causa_parada":"Desgaste","duracao_horas":2.39}
+{"id":1392,"ordem_servico_id":1485,"causa_parada":"Parada Programada","duracao_horas":2.12}
+{"id":1393,"ordem_servico_id":1467,"causa_parada":"Superaquecimento","duracao_horas":48.0}
+{"id":1394,"ordem_servico_id":2572,"causa_parada":"Falha Mecânica","duracao_horas":25.46}
+{"id":1395,"ordem_servico_id":3757,"causa_parada":"Falha Elétrica","duracao_horas":30.68}
+{"id":1396,"ordem_servico_id":3792,"causa_parada":"Falha Elétrica","duracao_horas":25.46}
+{"id":1397,"ordem_servico_id":647,"causa_parada":"Parada Programada","duracao_horas":8.9}
+{"id":1398,"ordem_servico_id":3187,"causa_parada":"Desgaste","duracao_horas":3.89}
+{"id":1399,"ordem_servico_id":316,"causa_parada":"Desgaste","duracao_horas":5.54}
+{"id":1400,"ordem_servico_id":1226,"causa_parada":"Desgaste","duracao_horas":4.42}
+{"id":1401,"ordem_servico_id":4132,"causa_parada":"Falha Elétrica","duracao_horas":5.65}
+{"id":1402,"ordem_servico_id":2306,"causa_parada":"Vazamento","duracao_horas":48.0}
+{"id":1403,"ordem_servico_id":4879,"causa_parada":"Desgaste","duracao_horas":6.4}
+{"id":1404,"ordem_servico_id":4714,"causa_parada":"Falha Mecânica","duracao_horas":14.48}
+{"id":1405,"ordem_servico_id":3736,"causa_parada":"Erro de Operação","duracao_horas":4.36}
+{"id":1406,"ordem_servico_id":3112,"causa_parada":"Parada Programada","duracao_horas":14.83}
+{"id":1407,"ordem_servico_id":3779,"causa_parada":"Falha Elétrica","duracao_horas":16.77}
+{"id":1408,"ordem_servico_id":2819,"causa_parada":"Desgaste","duracao_horas":8.73}
+{"id":1409,"ordem_servico_id":3618,"causa_parada":"Erro de Operação","duracao_horas":21.11}
+{"id":1410,"ordem_servico_id":3928,"causa_parada":"Superaquecimento","duracao_horas":5.75}
+{"id":1411,"ordem_servico_id":4940,"causa_parada":"Falha Elétrica","duracao_horas":6.84}
+{"id":1412,"ordem_servico_id":826,"causa_parada":"Erro de Operação","duracao_horas":48.0}
+{"id":1413,"ordem_servico_id":1716,"causa_parada":"Falha Elétrica","duracao_horas":9.12}
+{"id":1414,"ordem_servico_id":3354,"causa_parada":"Vazamento","duracao_horas":4.52}
+{"id":1415,"ordem_servico_id":4254,"causa_parada":"Falha Elétrica","duracao_horas":5.02}
+{"id":1416,"ordem_servico_id":4847,"causa_parada":"Superaquecimento","duracao_horas":21.25}
+{"id":1417,"ordem_servico_id":167,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":1418,"ordem_servico_id":633,"causa_parada":"Parada Programada","duracao_horas":4.22}
+{"id":1419,"ordem_servico_id":54,"causa_parada":"Superaquecimento","duracao_horas":41.97}
+{"id":1420,"ordem_servico_id":4488,"causa_parada":"Desgaste","duracao_horas":5.85}
+{"id":1421,"ordem_servico_id":506,"causa_parada":"Vazamento","duracao_horas":9.34}
+{"id":1422,"ordem_servico_id":2798,"causa_parada":"Falha Elétrica","duracao_horas":8.01}
+{"id":1423,"ordem_servico_id":3081,"causa_parada":"Superaquecimento","duracao_horas":4.39}
+{"id":1424,"ordem_servico_id":3546,"causa_parada":"Parada Programada","duracao_horas":26.78}
+{"id":1425,"ordem_servico_id":3263,"causa_parada":"Falha Mecânica","duracao_horas":4.96}
+{"id":1426,"ordem_servico_id":3964,"causa_parada":"Falha Mecânica","duracao_horas":30.8}
+{"id":1427,"ordem_servico_id":3700,"causa_parada":"Erro de Operação","duracao_horas":26.08}
+{"id":1428,"ordem_servico_id":4464,"causa_parada":"Erro de Operação","duracao_horas":16.2}
+{"id":1429,"ordem_servico_id":1108,"causa_parada":"Desgaste","duracao_horas":7.58}
+{"id":1430,"ordem_servico_id":4837,"causa_parada":"Vazamento","duracao_horas":18.91}
+{"id":1431,"ordem_servico_id":943,"causa_parada":"Falha Mecânica","duracao_horas":9.36}
+{"id":1432,"ordem_servico_id":4990,"causa_parada":"Erro de Operação","duracao_horas":42.51}
+{"id":1433,"ordem_servico_id":2648,"causa_parada":"Vazamento","duracao_horas":13.11}
+{"id":1434,"ordem_servico_id":495,"causa_parada":"Superaquecimento","duracao_horas":8.43}
+{"id":1435,"ordem_servico_id":4226,"causa_parada":"Erro de Operação","duracao_horas":12.74}
+{"id":1436,"ordem_servico_id":3876,"causa_parada":"Superaquecimento","duracao_horas":1.12}
+{"id":1437,"ordem_servico_id":651,"causa_parada":"Desgaste","duracao_horas":48.0}
+{"id":1438,"ordem_servico_id":239,"causa_parada":"Desgaste","duracao_horas":8.94}
+{"id":1439,"ordem_servico_id":703,"causa_parada":"Falha Mecânica","duracao_horas":6.75}
+{"id":1440,"ordem_servico_id":2506,"causa_parada":"Falha Elétrica","duracao_horas":15.83}
+{"id":1441,"ordem_servico_id":256,"causa_parada":"Vazamento","duracao_horas":10.45}
+{"id":1442,"ordem_servico_id":4489,"causa_parada":"Superaquecimento","duracao_horas":2.79}
+{"id":1443,"ordem_servico_id":496,"causa_parada":"Erro de Operação","duracao_horas":16.16}
+{"id":1444,"ordem_servico_id":1321,"causa_parada":"Falha Elétrica","duracao_horas":17.84}
+{"id":1445,"ordem_servico_id":460,"causa_parada":"Parada Programada","duracao_horas":1.61}
+{"id":1446,"ordem_servico_id":3859,"causa_parada":"Superaquecimento","duracao_horas":37.56}
+{"id":1447,"ordem_servico_id":2824,"causa_parada":"Superaquecimento","duracao_horas":17.02}
+{"id":1448,"ordem_servico_id":2580,"causa_parada":"Superaquecimento","duracao_horas":7.82}
+{"id":1449,"ordem_servico_id":3248,"causa_parada":"Desgaste","duracao_horas":7.89}
+{"id":1450,"ordem_servico_id":1001,"causa_parada":"Falha Mecânica","duracao_horas":30.22}
+{"id":1451,"ordem_servico_id":2521,"causa_parada":"Superaquecimento","duracao_horas":15.36}
+{"id":1452,"ordem_servico_id":4783,"causa_parada":"Falha Elétrica","duracao_horas":13.73}
+{"id":1453,"ordem_servico_id":1003,"causa_parada":"Superaquecimento","duracao_horas":7.86}
+{"id":1454,"ordem_servico_id":2015,"causa_parada":"Falha Mecânica","duracao_horas":48.0}
+{"id":1455,"ordem_servico_id":3659,"causa_parada":"Superaquecimento","duracao_horas":9.22}
+{"id":1456,"ordem_servico_id":2215,"causa_parada":"Desgaste","duracao_horas":4.45}
+{"id":1457,"ordem_servico_id":4015,"causa_parada":"Vazamento","duracao_horas":24.33}
+{"id":1458,"ordem_servico_id":499,"causa_parada":"Parada Programada","duracao_horas":1.35}
+{"id":1459,"ordem_servico_id":4786,"causa_parada":"Desgaste","duracao_horas":5.6}
+{"id":1460,"ordem_servico_id":3785,"causa_parada":"Desgaste","duracao_horas":10.44}
+{"id":1461,"ordem_servico_id":2122,"causa_parada":"Desgaste","duracao_horas":2.85}
+{"id":1462,"ordem_servico_id":4340,"causa_parada":"Desgaste","duracao_horas":4.33}
+{"id":1463,"ordem_servico_id":4657,"causa_parada":"Parada Programada","duracao_horas":20.25}
+{"id":1464,"ordem_servico_id":1937,"causa_parada":"Erro de Operação","duracao_horas":3.16}
+{"id":1465,"ordem_servico_id":2546,"causa_parada":"Falha Mecânica","duracao_horas":2.23}
+{"id":1466,"ordem_servico_id":2585,"causa_parada":"Falha Elétrica","duracao_horas":2.85}
+{"id":1467,"ordem_servico_id":2175,"causa_parada":"Falha Elétrica","duracao_horas":48.0}
+{"id":1468,"ordem_servico_id":4802,"causa_parada":"Erro de Operação","duracao_horas":9.27}
+{"id":1469,"ordem_servico_id":1470,"causa_parada":"Falha Mecânica","duracao_horas":4.52}
+{"id":1470,"ordem_servico_id":2565,"causa_parada":"Falha Elétrica","duracao_horas":7.04}
+{"id":1471,"ordem_servico_id":4663,"causa_parada":"Falha Mecânica","duracao_horas":9.19}
+{"id":1472,"ordem_servico_id":2171,"causa_parada":"Falha Elétrica","duracao_horas":12.49}
+{"id":1473,"ordem_servico_id":3518,"causa_parada":"Vazamento","duracao_horas":0.87}
+{"id":1474,"ordem_servico_id":2422,"causa_parada":"Falha Mecânica","duracao_horas":32.46}
+{"id":1475,"ordem_servico_id":2565,"causa_parada":"Falha Mecânica","duracao_horas":10.17}
+{"id":1476,"ordem_servico_id":2056,"causa_parada":"Superaquecimento","duracao_horas":11.4}
+{"id":1477,"ordem_servico_id":4289,"causa_parada":"Desgaste","duracao_horas":29.0}
+{"id":1478,"ordem_servico_id":4278,"causa_parada":"Parada Programada","duracao_horas":48.0}
+{"id":1479,"ordem_servico_id":3355,"causa_parada":"Parada Programada","duracao_horas":30.19}
+{"id":1480,"ordem_servico_id":85,"causa_parada":"Vazamento","duracao_horas":18.79}
+{"id":1481,"ordem_servico_id":4262,"causa_parada":"Superaquecimento","duracao_horas":7.97}
+{"id":1482,"ordem_servico_id":1287,"causa_parada":"Falha Mecânica","duracao_horas":2.39}
+{"id":1483,"ordem_servico_id":1768,"causa_parada":"Superaquecimento","duracao_horas":6.74}
+{"id":1484,"ordem_servico_id":4512,"causa_parada":"Desgaste","duracao_horas":4.6}
+{"id":1485,"ordem_servico_id":3577,"causa_parada":"Falha Mecânica","duracao_horas":7.6}
+{"id":1486,"ordem_servico_id":2303,"causa_parada":"Parada Programada","duracao_horas":5.52}
+{"id":1487,"ordem_servico_id":4050,"causa_parada":"Falha Elétrica","duracao_horas":48.0}
+{"id":1488,"ordem_servico_id":4057,"causa_parada":"Erro de Operação","duracao_horas":35.12}
+{"id":1489,"ordem_servico_id":3279,"causa_parada":"Falha Mecânica","duracao_horas":8.08}
+{"id":1490,"ordem_servico_id":367,"causa_parada":"Superaquecimento","duracao_horas":5.9}
+{"id":1491,"ordem_servico_id":4955,"causa_parada":"Vazamento","duracao_horas":31.66}
+{"id":1492,"ordem_servico_id":297,"causa_parada":"Superaquecimento","duracao_horas":14.95}
+{"id":1493,"ordem_servico_id":1810,"causa_parada":"Superaquecimento","duracao_horas":11.73}
+{"id":1494,"ordem_servico_id":1092,"causa_parada":"Superaquecimento","duracao_horas":13.05}
+{"id":1495,"ordem_servico_id":3833,"causa_parada":"Vazamento","duracao_horas":10.91}
+{"id":1496,"ordem_servico_id":3511,"causa_parada":"Desgaste","duracao_horas":7.68}
+{"id":1497,"ordem_servico_id":1167,"causa_parada":"Falha Elétrica","duracao_horas":48.0}
+{"id":1498,"ordem_servico_id":803,"causa_parada":"Erro de Operação","duracao_horas":1.87}
+{"id":1499,"ordem_servico_id":3715,"causa_parada":"Superaquecimento","duracao_horas":6.09}
+{"id":1500,"ordem_servico_id":3983,"causa_parada":"Falha Elétrica","duracao_horas":28.0}

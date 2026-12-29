@@ -1,7 +1,7 @@
 domain: gestao_manutencao_industrial
 tables:
   equipamentos:
-    rows: 50
+    rows: 100
     columns:
       id:
         dtype: int_seq
@@ -39,7 +39,11 @@ tables:
       data_aquisicao:
         dtype: date
         min: -10y
-        max: -2y
+        max: -3y
+      custo_hora_parada:
+        dtype: float
+        min: 100
+        max: 5000
   tecnicos:
     rows: 20
     columns:
@@ -68,6 +72,10 @@ tables:
           - Pleno
           - Sênior
           - Especialista
+      custo_hora:
+        dtype: float
+        min: 40
+        max: 150
   ordens_servico:
     rows: 5000
     columns:
@@ -91,32 +99,67 @@ tables:
           - Corretiva
           - Preditiva
           - Emergencial
+      prioridade:
+        dtype: str
+        choices:
+          - Baixa
+          - Média
+          - Alta
+          - Urgente
       status:
         dtype: str
         choices:
           - Concluída
-          - Em Aberto
           - Em Execução
-          - Cancelada
+          - Em Aberto
           - Aguardando Peças
+          - Cancelada
       data_abertura:
         dtype: date
         min: -2y
-        max: -1y
-      data_conclusao:
-        dtype: date
-        nullable: 0.1
-        min: -1y
-        max: today
-      custo_material:
-        dtype: float
-        nullable: 0.2
-        min: 0
-        max: 15000
+        max: -30d
+      prazo_dias:
+        dtype: int
+        min: 2
+        max: 30
+      dias_ate_conclusao:
+        dtype: int
+        min: 2
+        max: 30
       horas_trabalhadas:
         dtype: float
         min: 0.5
-        max: 48
+        max: 16
+      custo_material:
+        dtype: float
+        nullable: 0.1
+        min: 0
+        max: 15000
       descricao_servico:
         dtype: text
-        nullable: 0.3
+        nullable: 0.2
+  paradas_equipamento:
+    rows: 1500
+    columns:
+      id:
+        dtype: int_seq
+        primary_key: true
+      ordem_servico_id:
+        dtype: int
+        foreign_key:
+          table: ordens_servico
+          column: id
+      causa_parada:
+        dtype: str
+        choices:
+          - Desgaste
+          - Falha Elétrica
+          - Falha Mecânica
+          - Superaquecimento
+          - Vazamento
+          - Erro de Operação
+          - Parada Programada
+      duracao_horas:
+        dtype: float
+        min: 0.5
+        max: 48
