@@ -1,7 +1,7 @@
 version: 2
 
 sources:
-  - name: ingestao
+  - name: staging
     description: Dados sintéticos carregados do GCS pelo Cloud Run, em modo append.
     schema: staging
     loader: Cloud Run (ingestao-manutencaobr)
@@ -11,11 +11,79 @@ sources:
         # Carga manual e dados estáticos: apenas avisa
         warn_after: {count: 35, period: day}
     tables:
+      # As descrições são gravadas no BigQuery pela macro documentar_sources
       - name: equipamentos
-        description: Cadastro de equipamentos. Pode repetir o id após um reenvio.
+        description: Cadastro de equipamentos, como veio da origem. O id se repete se o registro for reenviado. Dados sintéticos.
+        columns:
+          - name: id
+            description: Identificador do equipamento na origem.
+          - name: nome
+            description: Nome do equipamento, que indica o tipo (ex. Compressor de Ar).
+          - name: tag
+            description: Código do equipamento em campo.
+          - name: setor
+            description: Setor onde o equipamento está instalado.
+          - name: criticidade
+            description: "Importância do equipamento para a operação: Baixa, Média, Alta ou Crítica."
+          - name: data_aquisicao
+            description: Data de compra.
+          - name: custo_hora_parada
+            description: Custo, em reais, de cada hora parada.
+
       - name: tecnicos
-        description: Cadastro de técnicos, com e-mail e telefone fictícios.
+        description: Cadastro de técnicos, como veio da origem. O id se repete se o registro for reenviado. Dados sintéticos.
+        columns:
+          - name: id
+            description: Identificador do técnico na origem.
+          - name: nome
+            description: Nome do técnico (fictício).
+          - name: especialidade
+            description: Especialidade do técnico (ex. Eletricista).
+          - name: email
+            description: E-mail do técnico (fictício). Não segue para as views stg_*.
+          - name: telefone
+            description: Telefone do técnico (fictício). Não segue para as views stg_*.
+          - name: nivel_experiencia
+            description: "Nível de experiência: Júnior, Pleno, Sênior ou Especialista."
+          - name: custo_hora
+            description: Custo, em reais, da hora de trabalho.
+
       - name: ordens_servico
-        description: Ordens de serviço.
+        description: Ordens de serviço de manutenção, como vieram da origem. O id se repete se o registro for reenviado. Dados sintéticos.
+        columns:
+          - name: id
+            description: Identificador da ordem de serviço na origem.
+          - name: equipamento_id
+            description: Equipamento atendido (equipamentos.id).
+          - name: tecnico_id
+            description: Técnico responsável (tecnicos.id).
+          - name: tipo_manutencao
+            description: "Tipo da manutenção: Preventiva, Corretiva, Preditiva ou Emergencial."
+          - name: prioridade
+            description: "Prioridade da ordem: Baixa, Média, Alta ou Urgente."
+          - name: status
+            description: "Situação da ordem: Em Aberto, Em Execução, Aguardando Peças, Concluída ou Cancelada."
+          - name: data_abertura
+            description: Data de abertura da ordem.
+          - name: prazo_dias
+            description: Prazo combinado, em dias a partir da abertura.
+          - name: dias_ate_conclusao
+            description: Dias entre abertura e conclusão. Vem preenchido em todas as ordens, mas só vale para as concluídas.
+          - name: horas_trabalhadas
+            description: Horas de trabalho registradas na ordem.
+          - name: custo_material
+            description: Custo de material, em reais. Nulo quando não informado.
+          - name: descricao_servico
+            description: Descrição do serviço em texto livre. Nula quando não informada.
+
       - name: paradas_equipamento
-        description: Paradas de equipamentos, ligadas a uma ordem.
+        description: Paradas de equipamentos, como vieram da origem. O id se repete se o registro for reenviado. Dados sintéticos.
+        columns:
+          - name: id
+            description: Identificador da parada na origem.
+          - name: ordem_servico_id
+            description: Ordem ligada à parada (ordens_servico.id). Uma ordem pode ter várias paradas.
+          - name: causa_parada
+            description: Causa informada (ex. Falha Elétrica, Desgaste). Não define se a parada é falha.
+          - name: duracao_horas
+            description: Duração da parada, em horas. A origem não informa quando ela começou.

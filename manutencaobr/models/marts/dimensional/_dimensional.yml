@@ -27,7 +27,7 @@ models:
         description: "Chave primária. Técnico responsável."
         data_tests: [unique, not_null]
       - name: nome
-        description: "Nome do equipamento."
+        description: "Nome do técnico."
       - name: especialidade
         description: "Especialidade do técnico."
       - name: nivel_experiencia

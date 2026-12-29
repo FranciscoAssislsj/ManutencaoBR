@@ -9,9 +9,47 @@ models:
       - name: ordem_servico_id
         description: Chave primária.
         data_tests: [unique, not_null]
+      - name: equipamento_id
+        description: Equipamento atendido.
+      - name: tecnico_id
+        description: Técnico responsável.
+      - name: tipo_manutencao
+        description: "Preventiva, Corretiva, Preditiva ou Emergencial."
+      - name: prioridade
+        description: Prioridade da ordem.
+      - name: status
+        description: Situação da ordem.
+      - name: data_abertura
+        description: Data de abertura.
+      - name: prazo_dias
+        description: Prazo combinado, em dias.
+      - name: data_limite
+        description: Abertura mais o prazo combinado.
+      - name: horas_trabalhadas
+        description: Horas de trabalho registradas na ordem, em qualquer situação.
+      - name: dias_ate_conclusao
+        description: Dias entre abertura e conclusão. Nulo se não concluída (R5).
+      - name: data_conclusao
+        description: Abertura mais os dias até a conclusão. Nula se não concluída (R5).
+      - name: concluida_no_prazo
+        description: Se foi concluída dentro do prazo. Nulo se não concluída.
+      - name: custo_material_realizado
+        description: Custo de material, em reais. Zero se não concluída ou não informado.
       - name: custo_mao_obra
         description: Horas trabalhadas × custo por hora do técnico. Zero se não concluída.
         data_tests: [not_null]
+      - name: sem_custo_material
+        description: Ordem concluída sem custo de material informado.
+      - name: eh_cancelada
+        description: Ordem cancelada, excluída dos KPIs (R2).
+      - name: eh_concluida
+        description: Ordem concluída.
+      - name: eh_pendente
+        description: Ordem Em Aberto, Em Execução ou Aguardando Peças.
+      - name: eh_falha
+        description: Ordem Corretiva ou Emergencial (R4).
+      - name: eh_preventiva
+        description: Ordem Preventiva.
 
   - name: int_paradas
     description: Uma linha por parada, com os sinais herdados da ordem e o custo da parada.
@@ -19,9 +57,21 @@ models:
       - name: parada_id
         description: Chave primária.
         data_tests: [unique, not_null]
+      - name: ordem_servico_id
+        description: Ordem ligada à parada.
+      - name: equipamento_id
+        description: Equipamento parado, obtido da ordem.
+      - name: data_parada
+        description: Data de abertura da ordem, porque a origem não informa a data da parada.
+      - name: causa_parada
+        description: Causa informada. Não define se é falha.
+      - name: duracao_horas
+        description: Duração da parada, em horas.
       - name: custo_parada
         description: Duração × custo por hora parada do equipamento.
         data_tests: [not_null]
       - name: eh_valida_kpi
         description: Falso quando a ordem foi cancelada.
         data_tests: [not_null]
+      - name: eh_falha
+        description: Ligada a uma ordem Corretiva ou Emergencial (R4).

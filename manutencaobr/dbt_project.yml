@@ -28,8 +28,16 @@ vars:
   periodo_fim: '2026-11-29'
   data_referencia: '2026-12-29'
 
+# Grava as descrições das sources como comentários no BigQuery
+on-run-end:
+  - "{{ documentar_sources() }}"
+
 models:
   manutencaobr:
+    # Grava as descrições dos modelos e colunas como comentários no BigQuery
+    +persist_docs:
+      relation: true
+      columns: true
     staging:
       +materialized: view
       +schema: staging

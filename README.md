@@ -163,6 +163,8 @@ dbt docs serve
 
 O navegador abre com a descrição de cada modelo e coluna e o grafo de linhagem.
 
+As mesmas descrições aparecem no BigQuery: o `dbt run` e o `dbt build` as gravam como comentários nas tabelas carregadas, nos modelos e nas colunas. Para mudar um texto, edite o `.yml` correspondente e rode o dbt de novo.
+
 ### Testes da ingestão
 
 Na raiz do repositório:
