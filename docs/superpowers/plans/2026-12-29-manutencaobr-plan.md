@@ -175,7 +175,7 @@ Se houver erro de permissão ao criar o dataset, conceder `roles/bigquery.user` 
 
 **Como verificar:** `dbt build` termina sem erros, e o teste `assert_kpis_referencia` confirma os valores do PRD (critérios 2 e 4).
 
-### Passo 14: Provar que o reenvio não altera os KPIs
+### Passo 14: Provar que o reenvio não altera os KPIs (concluído)
 
 **Arquivo(s):** nenhum; altera o bucket e as tabelas carregadas
 
@@ -195,7 +195,7 @@ Se houver erro de permissão ao criar o dataset, conceder `roles/bigquery.user` 
 
 ## Fase 5: Documentação
 
-### Passo 15: Atualizar o README
+### Passo 15: Atualizar o README (escrito; falta executar do zero em um projeto novo)
 
 **Arquivo(s):** `README.md`, `manutencaobr/README.md`
 
@@ -211,7 +211,7 @@ Se houver erro de permissão ao criar o dataset, conceder `roles/bigquery.user` 
 
 **Como verificar:** seguir o README do início ao fim, em um terminal novo, sem consultar este plano. Nenhum arquivo versionado pode conter credenciais.
 
-### Passo 16: Gerar a documentação do dbt
+### Passo 16: Gerar a documentação do dbt (concluído)
 
 **Arquivo(s):** nenhum; a saída vai para `manutencaobr/target/`, que não é versionada
 
