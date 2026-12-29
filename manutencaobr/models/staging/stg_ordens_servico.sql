@@ -1,6 +1,6 @@
 with source as (
     select *, _PARTITIONTIME as _ingerido_em
-    from {{ source('ingestao', 'ordens_servico') }}
+    from {{ source('staging', 'ordens_servico') }}
 ),
 
 ultima_versao as (
