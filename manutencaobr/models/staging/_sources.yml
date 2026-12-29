@@ -87,3 +87,32 @@ sources:
             description: Causa informada (ex. Falha Elétrica, Desgaste). Não define se a parada é falha.
           - name: duracao_horas
             description: Duração da parada, em horas. A origem não informa quando ela começou.
+
+      - name: ingestion_logs
+        description: Log da ingestão. Uma linha por arquivo processado em cada execução do Cloud Run.
+        config:
+          # Tem partição por started_at, sem _PARTITIONTIME, e só recebe linhas quando há arquivos
+          freshness: null
+        columns:
+          - name: run_id
+            description: Identificador da execução. É o mesmo para todos os arquivos de uma chamada.
+          - name: domain
+            description: Domínio dos dados, que é também a subpasta dos arquivos no bucket.
+          - name: status
+            description: SUCCESS ou ERROR.
+          - name: source_file
+            description: Caminho do arquivo no bucket, antes da ingestão.
+          - name: destination_file
+            description: Caminho do arquivo depois de movido para processed/ ou error/. Nulo se o arquivo não foi movido.
+          - name: table_name
+            description: Tabela de destino. Nula se a pasta ou o arquivo é inválido.
+          - name: rows_loaded
+            description: Quantidade de linhas carregadas. Zero se a carga falhou.
+          - name: job_id
+            description: Identificador do job de carga no BigQuery. Nulo se a carga não foi concluída.
+          - name: error_message
+            description: Mensagem de erro. Nula em caso de sucesso.
+          - name: started_at
+            description: Início do processamento do arquivo (UTC). É a coluna de partição.
+          - name: finished_at
+            description: Fim do processamento do arquivo (UTC).
