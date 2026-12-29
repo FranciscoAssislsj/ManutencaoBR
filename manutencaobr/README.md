@@ -1,15 +1,14 @@
-Welcome to your new dbt project!
+# Projeto dbt do ManutencaoBR
 
-### Using the starter project
+Transforma as tabelas carregadas pelo Cloud Run em um modelo dimensional e em marts de KPI. Para configurar e executar, veja o [README principal](../README.md).
 
-Try running the following commands:
-- dbt run
-- dbt test
+| Pasta | Dataset | Conteúdo |
+|---|---|---|
+| `models/staging/` | `staging` | Views `stg_*`: última versão de cada registro, com nomes e tipos ajustados |
+| `models/intermediate/` | `intermediate` | Views `int_*`: regras de negócio |
+| `models/marts/dimensional/` | `marts` | Tabelas `dim_*` e `fct_*` |
+| `models/marts/stakeholders/` | `marts` | Disponibilidade e custos |
+| `models/marts/tecnico/` | `marts` | Backlog e desempenho dos técnicos |
+| `tests/` | | Testes em SQL, incluindo a conferência dos KPIs com o PRD |
 
-
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+Se o dataset sintético for gerado de novo, atualize as datas em `dbt_project.yml` e os valores em `tests/assert_kpis_referencia.sql`.
