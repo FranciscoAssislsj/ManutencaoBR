@@ -1,20 +1,20 @@
-{"id":1,"nome":"Vincent Mahoney","especialidade":"Mecânico Industrial","email":"npope@example.net","telefone":"391-446-5346x2511","nivel_experiencia":"Pleno"}
-{"id":2,"nome":"Christina Sanchez","especialidade":"Técnico em Refrigeração","email":"andrew34@example.com","telefone":"933-317-4226x62511","nivel_experiencia":"Pleno"}
-{"id":3,"nome":"Cynthia Perry","especialidade":"Hidráulico","email":"ricejane@example.net","telefone":"(345)206-9894","nivel_experiencia":"Sênior"}
-{"id":4,"nome":"Paul Jones","especialidade":"Eletricista","email":"zcunningham@example.org","telefone":"(749)583-1393","nivel_experiencia":"Pleno"}
-{"id":5,"nome":"Andrew Rodriguez","especialidade":"Encanador","email":"ulewis@example.net","telefone":"388-431-3339x356","nivel_experiencia":"Júnior"}
-{"id":6,"nome":"Robert Webb","especialidade":"Hidráulico","email":"bankspamela@example.com","telefone":"377.425.5041","nivel_experiencia":"Pleno"}
-{"id":7,"nome":"Jason Tran","especialidade":"Encanador","email":"hhouse@example.net","telefone":"5875668465","nivel_experiencia":"Sênior"}
-{"id":8,"nome":"Emily Davis","especialidade":"Mecânico Industrial","email":"bhowell@example.net","telefone":"394-407-4534x550","nivel_experiencia":"Júnior"}
-{"id":9,"nome":"Kristine Ramos","especialidade":"Hidráulico","email":"valerie54@example.org","telefone":"+1-356-938-5181x86734","nivel_experiencia":"Júnior"}
-{"id":10,"nome":"Scott Herrera","especialidade":"Hidráulico","email":"allison18@example.net","telefone":"(582)406-6665x496","nivel_experiencia":"Sênior"}
-{"id":11,"nome":"Alexander Clay","especialidade":"Eletricista","email":"paulgolden@example.net","telefone":"(839)334-0172x40986","nivel_experiencia":"Pleno"}
-{"id":12,"nome":"Robert Burns","especialidade":"Encanador","email":"umolina@example.net","telefone":"(661)398-2306x503","nivel_experiencia":"Júnior"}
-{"id":13,"nome":"Joanna Carpenter","especialidade":"Técnico em Refrigeração","email":"nelsonmelissa@example.org","telefone":"465-777-2100","nivel_experiencia":"Júnior"}
-{"id":14,"nome":"Manuel Woodward","especialidade":"Eletrônico","email":"charles57@example.org","telefone":"570.433.6382x0437","nivel_experiencia":"Sênior"}
-{"id":15,"nome":"Destiny Yoder","especialidade":"Encanador","email":"joneselizabeth@example.com","telefone":"(927)409-7485","nivel_experiencia":"Júnior"}
-{"id":16,"nome":"Scott Huffman","especialidade":"Eletricista","email":"erinrice@example.com","telefone":"959-940-1112","nivel_experiencia":"Especialista"}
-{"id":17,"nome":"Dana Beasley","especialidade":"Mecânico Industrial","email":"oscar68@example.com","telefone":"+1-260-372-3515x98463","nivel_experiencia":"Júnior"}
-{"id":18,"nome":"Sabrina Boyd","especialidade":"Técnico em Refrigeração","email":"emurphy@example.net","telefone":"9186464041","nivel_experiencia":"Júnior"}
-{"id":19,"nome":"Curtis Ross","especialidade":"Eletrônico","email":"gonzalesemily@example.com","telefone":"+1-740-836-7376x7546","nivel_experiencia":"Sênior"}
-{"id":20,"nome":"John Dougherty","especialidade":"Técnico em Refrigeração","email":"aray@example.org","telefone":"(809)955-5053x35002","nivel_experiencia":"Júnior"}
+{"id":1,"nome":"Natalie Garcia","especialidade":"Eletricista","email":"msteele@example.com","telefone":"437.901.9657","nivel_experiencia":"Júnior","custo_hora":41.73}
+{"id":2,"nome":"Kim Ramsey","especialidade":"Técnico em Refrigeração","email":"burnsmary@example.org","telefone":"415.552.1872x62999","nivel_experiencia":"Júnior","custo_hora":42.75}
+{"id":3,"nome":"John Kim","especialidade":"Eletricista","email":"tylerjohnson@example.com","telefone":"(237)348-5638","nivel_experiencia":"Especialista","custo_hora":47.97}
+{"id":4,"nome":"Randy Gonzalez","especialidade":"Hidráulico","email":"gabriel57@example.net","telefone":"895.965.9585x4865","nivel_experiencia":"Sênior","custo_hora":108.22}
+{"id":5,"nome":"Shelly Garcia","especialidade":"Técnico em Refrigeração","email":"antoniocarney@example.net","telefone":"001-972-530-6341x92797","nivel_experiencia":"Pleno","custo_hora":113.08}
+{"id":6,"nome":"Kristen Clark","especialidade":"Eletricista","email":"joseph31@example.com","telefone":"6778679248","nivel_experiencia":"Júnior","custo_hora":82.28}
+{"id":7,"nome":"Carlos Velasquez","especialidade":"Encanador","email":"mary27@example.net","telefone":"001-679-261-6773x5917","nivel_experiencia":"Sênior","custo_hora":51.03}
+{"id":8,"nome":"Stephanie Willis","especialidade":"Mecânico Industrial","email":"jeanette66@example.com","telefone":"+1-618-739-0457x91996","nivel_experiencia":"Sênior","custo_hora":89.07}
+{"id":9,"nome":"Todd Shelton","especialidade":"Mecânico Industrial","email":"pearsonangela@example.org","telefone":"001-704-409-7461","nivel_experiencia":"Especialista","custo_hora":54.24}
+{"id":10,"nome":"Madison Chavez","especialidade":"Eletricista","email":"grahamjohn@example.net","telefone":"001-569-772-2413x89540","nivel_experiencia":"Pleno","custo_hora":150.0}
+{"id":11,"nome":"Jeffrey Montgomery","especialidade":"Eletrônico","email":"zlewis@example.org","telefone":"+1-289-404-4517x73384","nivel_experiencia":"Pleno","custo_hora":54.81}
+{"id":12,"nome":"Jerry Mcclure","especialidade":"Mecânico Industrial","email":"petersenkenneth@example.net","telefone":"700.320.9352x10574","nivel_experiencia":"Sênior","custo_hora":54.7}
+{"id":13,"nome":"Amber Wolfe MD","especialidade":"Hidráulico","email":"robinsonjordan@example.net","telefone":"001-228-328-8680x723","nivel_experiencia":"Sênior","custo_hora":58.42}
+{"id":14,"nome":"Sherri Barnes","especialidade":"Hidráulico","email":"jasonyates@example.org","telefone":"816.689.8421","nivel_experiencia":"Júnior","custo_hora":80.17}
+{"id":15,"nome":"Ashley Sanders","especialidade":"Mecânico Industrial","email":"wrightdavid@example.org","telefone":"(465)389-0893","nivel_experiencia":"Especialista","custo_hora":44.63}
+{"id":16,"nome":"Kyle Reid","especialidade":"Hidráulico","email":"lucaschristopher@example.net","telefone":"001-417-462-3625x032","nivel_experiencia":"Especialista","custo_hora":51.51}
+{"id":17,"nome":"Nathan Dennis","especialidade":"Mecânico Industrial","email":"yconrad@example.com","telefone":"395.616.8401x652","nivel_experiencia":"Sênior","custo_hora":51.2}
+{"id":18,"nome":"Antonio Irwin","especialidade":"Encanador","email":"michelle82@example.com","telefone":"+1-893-802-0062x2721","nivel_experiencia":"Especialista","custo_hora":44.85}
+{"id":19,"nome":"Gregory Rice","especialidade":"Técnico em Refrigeração","email":"steven09@example.com","telefone":"772-957-8671x5606","nivel_experiencia":"Pleno","custo_hora":45.52}
+{"id":20,"nome":"Brent Smith","especialidade":"Eletrônico","email":"pwarren@example.com","telefone":"(893)363-8337","nivel_experiencia":"Pleno","custo_hora":110.83}

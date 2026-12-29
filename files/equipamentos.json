@@ -1,50 +1,100 @@
-{"id":1,"nome":"Compressor de Ar","tag":"50 qq","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2020-05-06"}
-{"id":2,"nome":"Elevador de Carga","tag":"52 yt","setor":"Logística","criticidade":"Baixa","data_aquisicao":"2017-10-17"}
-{"id":3,"nome":"Compressor de Ar","tag":"95 Ha","setor":"Produção","criticidade":"Crítica","data_aquisicao":"2022-02-07"}
-{"id":4,"nome":"Elevador de Carga","tag":"30 Yy","setor":"Oficina","criticidade":"Média","data_aquisicao":"2021-04-05"}
-{"id":5,"nome":"Compressor de Ar","tag":"27 ZT","setor":"Oficina","criticidade":"Média","data_aquisicao":"2024-05-24"}
-{"id":6,"nome":"Bomba de Recalque","tag":"34 Fp","setor":"Almoxarifado","criticidade":"Baixa","data_aquisicao":"2023-07-14"}
-{"id":7,"nome":"Elevador de Carga","tag":"27 Qr","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2024-08-11"}
-{"id":8,"nome":"Ar Condicionado Central","tag":"74 Zg","setor":"Escritório Central","criticidade":"Média","data_aquisicao":"2020-09-01"}
-{"id":9,"nome":"Bomba de Recalque","tag":"44 pk","setor":"Oficina","criticidade":"Baixa","data_aquisicao":"2020-03-15"}
-{"id":10,"nome":"Bomba de Recalque","tag":"97 YU","setor":"Almoxarifado","criticidade":"Alta","data_aquisicao":"2018-09-02"}
-{"id":11,"nome":"Transformador","tag":"33 zm","setor":"Almoxarifado","criticidade":"Baixa","data_aquisicao":"2022-05-09"}
-{"id":12,"nome":"Transformador","tag":"70 kI","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2023-02-21"}
-{"id":13,"nome":"Compressor de Ar","tag":"40 bJ","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2020-02-05"}
-{"id":14,"nome":"Transformador","tag":"74 ia","setor":"Logística","criticidade":"Alta","data_aquisicao":"2017-03-03"}
-{"id":15,"nome":"Compressor de Ar","tag":"50 Su","setor":"Escritório Central","criticidade":"Média","data_aquisicao":"2024-11-13"}
-{"id":16,"nome":"Transformador","tag":"83 EO","setor":"Logística","criticidade":"Crítica","data_aquisicao":"2019-10-21"}
-{"id":17,"nome":"Painel de Controle","tag":"29 bp","setor":"Produção","criticidade":"Alta","data_aquisicao":"2021-05-21"}
-{"id":18,"nome":"Painel de Controle","tag":"60 Gq","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2017-08-18"}
-{"id":19,"nome":"Compressor de Ar","tag":"84 YU","setor":"Oficina","criticidade":"Média","data_aquisicao":"2023-11-29"}
-{"id":20,"nome":"Bomba de Recalque","tag":"75 so","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2017-03-15"}
-{"id":21,"nome":"Chillers","tag":"39 ni","setor":"Produção","criticidade":"Alta","data_aquisicao":"2022-02-14"}
-{"id":22,"nome":"Painel de Controle","tag":"06 st","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2019-03-29"}
-{"id":23,"nome":"Elevador de Carga","tag":"51 cF","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2023-10-11"}
-{"id":24,"nome":"Chillers","tag":"37 br","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2020-09-08"}
-{"id":25,"nome":"Chillers","tag":"67 GW","setor":"Escritório Central","criticidade":"Alta","data_aquisicao":"2023-09-04"}
-{"id":26,"nome":"Painel de Controle","tag":"71 ao","setor":"TI","criticidade":"Crítica","data_aquisicao":"2021-12-24"}
-{"id":27,"nome":"Chillers","tag":"90 OT","setor":"Logística","criticidade":"Crítica","data_aquisicao":"2019-09-04"}
-{"id":28,"nome":"Transformador","tag":"16 zL","setor":"Logística","criticidade":"Média","data_aquisicao":"2022-08-03"}
-{"id":29,"nome":"Chillers","tag":"46 Oh","setor":"Logística","criticidade":"Baixa","data_aquisicao":"2022-01-12"}
-{"id":30,"nome":"Gerador de Energia","tag":"75 HI","setor":"TI","criticidade":"Baixa","data_aquisicao":"2019-03-06"}
-{"id":31,"nome":"Gerador de Energia","tag":"56 rH","setor":"Produção","criticidade":"Baixa","data_aquisicao":"2020-11-15"}
-{"id":32,"nome":"Ar Condicionado Central","tag":"86 JY","setor":"Escritório Central","criticidade":"Baixa","data_aquisicao":"2023-06-11"}
-{"id":33,"nome":"Bomba de Recalque","tag":"12 ew","setor":"Escritório Central","criticidade":"Baixa","data_aquisicao":"2022-05-12"}
-{"id":34,"nome":"Bomba de Recalque","tag":"56 rV","setor":"Logística","criticidade":"Alta","data_aquisicao":"2024-01-25"}
-{"id":35,"nome":"Transformador","tag":"00 YG","setor":"TI","criticidade":"Baixa","data_aquisicao":"2023-09-29"}
-{"id":36,"nome":"Gerador de Energia","tag":"52 Hs","setor":"Almoxarifado","criticidade":"Média","data_aquisicao":"2020-12-09"}
-{"id":37,"nome":"Bomba de Recalque","tag":"62 bu","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2018-01-07"}
-{"id":38,"nome":"Elevador de Carga","tag":"39 iA","setor":"Oficina","criticidade":"Média","data_aquisicao":"2017-12-31"}
-{"id":39,"nome":"Chillers","tag":"82 Ky","setor":"Logística","criticidade":"Alta","data_aquisicao":"2021-08-08"}
-{"id":40,"nome":"Bomba de Recalque","tag":"28 ea","setor":"Logística","criticidade":"Média","data_aquisicao":"2020-11-19"}
-{"id":41,"nome":"Ar Condicionado Central","tag":"95 jZ","setor":"Logística","criticidade":"Alta","data_aquisicao":"2020-12-01"}
-{"id":42,"nome":"Gerador de Energia","tag":"77 sk","setor":"Produção","criticidade":"Alta","data_aquisicao":"2017-05-16"}
-{"id":43,"nome":"Elevador de Carga","tag":"91 QF","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2021-08-23"}
-{"id":44,"nome":"Ar Condicionado Central","tag":"30 wi","setor":"Oficina","criticidade":"Baixa","data_aquisicao":"2018-03-20"}
-{"id":45,"nome":"Compressor de Ar","tag":"78 jD","setor":"Oficina","criticidade":"Média","data_aquisicao":"2024-08-09"}
-{"id":46,"nome":"Compressor de Ar","tag":"44 RT","setor":"Produção","criticidade":"Média","data_aquisicao":"2024-07-09"}
-{"id":47,"nome":"Chillers","tag":"40 AT","setor":"Produção","criticidade":"Crítica","data_aquisicao":"2023-02-21"}
-{"id":48,"nome":"Compressor de Ar","tag":"17 ht","setor":"TI","criticidade":"Alta","data_aquisicao":"2020-05-21"}
-{"id":49,"nome":"Elevador de Carga","tag":"36 Tb","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2019-02-01"}
-{"id":50,"nome":"Chillers","tag":"01 YE","setor":"Logística","criticidade":"Baixa","data_aquisicao":"2024-08-04"}
+{"id":1,"nome":"Painel de Controle","tag":"98 IC","setor":"TI","criticidade":"Alta","data_aquisicao":"2022-05-03","custo_hora_parada":636.76}
+{"id":2,"nome":"Compressor de Ar","tag":"95 vw","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2017-01-07","custo_hora_parada":2299.45}
+{"id":3,"nome":"Elevador de Carga","tag":"29 fO","setor":"Escritório Central","criticidade":"Alta","data_aquisicao":"2020-11-05","custo_hora_parada":1469.81}
+{"id":4,"nome":"Compressor de Ar","tag":"99 mO","setor":"Escritório Central","criticidade":"Crítica","data_aquisicao":"2018-07-27","custo_hora_parada":2081.8}
+{"id":5,"nome":"Painel de Controle","tag":"61 IC","setor":"Almoxarifado","criticidade":"Alta","data_aquisicao":"2020-07-14","custo_hora_parada":301.79}
+{"id":6,"nome":"Ar Condicionado Central","tag":"43 LX","setor":"Produção","criticidade":"Baixa","data_aquisicao":"2018-01-12","custo_hora_parada":1605.43}
+{"id":7,"nome":"Chillers","tag":"34 bH","setor":"Oficina","criticidade":"Alta","data_aquisicao":"2020-04-29","custo_hora_parada":680.6}
+{"id":8,"nome":"Bomba de Recalque","tag":"07 cj","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2019-04-01","custo_hora_parada":1000.66}
+{"id":9,"nome":"Compressor de Ar","tag":"69 Sh","setor":"TI","criticidade":"Alta","data_aquisicao":"2023-11-29","custo_hora_parada":2418.29}
+{"id":10,"nome":"Gerador de Energia","tag":"50 vh","setor":"Logística","criticidade":"Alta","data_aquisicao":"2021-01-21","custo_hora_parada":759.4}
+{"id":11,"nome":"Compressor de Ar","tag":"24 xa","setor":"TI","criticidade":"Crítica","data_aquisicao":"2019-01-30","custo_hora_parada":283.29}
+{"id":12,"nome":"Transformador","tag":"38 iy","setor":"Almoxarifado","criticidade":"Alta","data_aquisicao":"2022-10-02","custo_hora_parada":265.61}
+{"id":13,"nome":"Chillers","tag":"36 sM","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2023-01-18","custo_hora_parada":2421.82}
+{"id":14,"nome":"Gerador de Energia","tag":"04 HM","setor":"Escritório Central","criticidade":"Média","data_aquisicao":"2018-08-04","custo_hora_parada":1333.64}
+{"id":15,"nome":"Ar Condicionado Central","tag":"32 tt","setor":"Almoxarifado","criticidade":"Baixa","data_aquisicao":"2020-05-02","custo_hora_parada":247.5}
+{"id":16,"nome":"Ar Condicionado Central","tag":"33 oa","setor":"Logística","criticidade":"Baixa","data_aquisicao":"2020-12-19","custo_hora_parada":527.11}
+{"id":17,"nome":"Elevador de Carga","tag":"89 iJ","setor":"Produção","criticidade":"Baixa","data_aquisicao":"2017-02-27","custo_hora_parada":2760.87}
+{"id":18,"nome":"Transformador","tag":"35 uO","setor":"Produção","criticidade":"Baixa","data_aquisicao":"2022-03-21","custo_hora_parada":979.6}
+{"id":19,"nome":"Ar Condicionado Central","tag":"05 cH","setor":"TI","criticidade":"Alta","data_aquisicao":"2020-06-01","custo_hora_parada":3194.14}
+{"id":20,"nome":"Chillers","tag":"75 zq","setor":"Almoxarifado","criticidade":"Alta","data_aquisicao":"2017-10-20","custo_hora_parada":1117.9}
+{"id":21,"nome":"Ar Condicionado Central","tag":"61 Jh","setor":"Logística","criticidade":"Crítica","data_aquisicao":"2023-10-30","custo_hora_parada":550.87}
+{"id":22,"nome":"Bomba de Recalque","tag":"31 uK","setor":"Logística","criticidade":"Média","data_aquisicao":"2018-05-18","custo_hora_parada":4342.55}
+{"id":23,"nome":"Ar Condicionado Central","tag":"14 Sm","setor":"TI","criticidade":"Baixa","data_aquisicao":"2019-11-02","custo_hora_parada":330.18}
+{"id":24,"nome":"Painel de Controle","tag":"91 Aj","setor":"Almoxarifado","criticidade":"Alta","data_aquisicao":"2020-06-11","custo_hora_parada":2308.89}
+{"id":25,"nome":"Gerador de Energia","tag":"22 JF","setor":"Produção","criticidade":"Crítica","data_aquisicao":"2021-08-15","custo_hora_parada":1705.56}
+{"id":26,"nome":"Chillers","tag":"19 DG","setor":"Escritório Central","criticidade":"Crítica","data_aquisicao":"2017-10-16","custo_hora_parada":1896.81}
+{"id":27,"nome":"Elevador de Carga","tag":"00 Oo","setor":"Produção","criticidade":"Alta","data_aquisicao":"2017-07-24","custo_hora_parada":5000.0}
+{"id":28,"nome":"Chillers","tag":"14 eX","setor":"TI","criticidade":"Média","data_aquisicao":"2022-11-08","custo_hora_parada":2025.7}
+{"id":29,"nome":"Ar Condicionado Central","tag":"83 Vx","setor":"Logística","criticidade":"Média","data_aquisicao":"2019-06-10","custo_hora_parada":1552.96}
+{"id":30,"nome":"Chillers","tag":"20 ac","setor":"Escritório Central","criticidade":"Média","data_aquisicao":"2018-06-20","custo_hora_parada":265.01}
+{"id":31,"nome":"Transformador","tag":"39 Rk","setor":"Produção","criticidade":"Média","data_aquisicao":"2019-02-04","custo_hora_parada":390.68}
+{"id":32,"nome":"Elevador de Carga","tag":"17 Uo","setor":"Almoxarifado","criticidade":"Média","data_aquisicao":"2017-10-10","custo_hora_parada":759.54}
+{"id":33,"nome":"Bomba de Recalque","tag":"16 OQ","setor":"TI","criticidade":"Alta","data_aquisicao":"2022-05-25","custo_hora_parada":592.46}
+{"id":34,"nome":"Gerador de Energia","tag":"80 TD","setor":"Escritório Central","criticidade":"Crítica","data_aquisicao":"2023-12-26","custo_hora_parada":415.82}
+{"id":35,"nome":"Elevador de Carga","tag":"80 In","setor":"Logística","criticidade":"Baixa","data_aquisicao":"2023-12-13","custo_hora_parada":545.47}
+{"id":36,"nome":"Elevador de Carga","tag":"00 Va","setor":"Logística","criticidade":"Crítica","data_aquisicao":"2022-09-16","custo_hora_parada":3944.65}
+{"id":37,"nome":"Painel de Controle","tag":"59 me","setor":"Escritório Central","criticidade":"Média","data_aquisicao":"2022-12-26","custo_hora_parada":863.42}
+{"id":38,"nome":"Compressor de Ar","tag":"24 iU","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2021-05-13","custo_hora_parada":1288.75}
+{"id":39,"nome":"Chillers","tag":"29 Nt","setor":"Escritório Central","criticidade":"Baixa","data_aquisicao":"2017-02-22","custo_hora_parada":877.77}
+{"id":40,"nome":"Elevador de Carga","tag":"14 VI","setor":"Escritório Central","criticidade":"Baixa","data_aquisicao":"2022-06-27","custo_hora_parada":1668.85}
+{"id":41,"nome":"Transformador","tag":"11 MG","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2019-02-13","custo_hora_parada":1286.74}
+{"id":42,"nome":"Ar Condicionado Central","tag":"42 vS","setor":"Produção","criticidade":"Alta","data_aquisicao":"2020-06-12","custo_hora_parada":3617.99}
+{"id":43,"nome":"Ar Condicionado Central","tag":"88 HE","setor":"Almoxarifado","criticidade":"Média","data_aquisicao":"2023-11-29","custo_hora_parada":3621.33}
+{"id":44,"nome":"Gerador de Energia","tag":"69 gv","setor":"Logística","criticidade":"Alta","data_aquisicao":"2021-12-07","custo_hora_parada":2965.19}
+{"id":45,"nome":"Ar Condicionado Central","tag":"75 gJ","setor":"Logística","criticidade":"Média","data_aquisicao":"2019-05-13","custo_hora_parada":166.39}
+{"id":46,"nome":"Bomba de Recalque","tag":"61 Dt","setor":"TI","criticidade":"Baixa","data_aquisicao":"2022-10-28","custo_hora_parada":3098.44}
+{"id":47,"nome":"Chillers","tag":"22 Bm","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2017-03-07","custo_hora_parada":5000.0}
+{"id":48,"nome":"Compressor de Ar","tag":"73 fB","setor":"TI","criticidade":"Alta","data_aquisicao":"2020-09-16","custo_hora_parada":1955.61}
+{"id":49,"nome":"Painel de Controle","tag":"17 aj","setor":"Almoxarifado","criticidade":"Baixa","data_aquisicao":"2018-05-22","custo_hora_parada":1092.52}
+{"id":50,"nome":"Bomba de Recalque","tag":"49 vT","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2018-04-18","custo_hora_parada":1030.82}
+{"id":51,"nome":"Bomba de Recalque","tag":"69 vh","setor":"TI","criticidade":"Alta","data_aquisicao":"2019-06-07","custo_hora_parada":447.05}
+{"id":52,"nome":"Transformador","tag":"93 Vt","setor":"TI","criticidade":"Média","data_aquisicao":"2018-02-11","custo_hora_parada":5000.0}
+{"id":53,"nome":"Chillers","tag":"87 Fi","setor":"Produção","criticidade":"Crítica","data_aquisicao":"2018-06-10","custo_hora_parada":403.41}
+{"id":54,"nome":"Chillers","tag":"86 Aw","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2018-12-24","custo_hora_parada":506.53}
+{"id":55,"nome":"Gerador de Energia","tag":"73 Id","setor":"Oficina","criticidade":"Alta","data_aquisicao":"2023-04-01","custo_hora_parada":820.41}
+{"id":56,"nome":"Bomba de Recalque","tag":"09 QB","setor":"Oficina","criticidade":"Alta","data_aquisicao":"2021-08-15","custo_hora_parada":1045.26}
+{"id":57,"nome":"Bomba de Recalque","tag":"88 hj","setor":"Escritório Central","criticidade":"Baixa","data_aquisicao":"2023-12-02","custo_hora_parada":520.74}
+{"id":58,"nome":"Bomba de Recalque","tag":"59 xY","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2017-05-24","custo_hora_parada":634.93}
+{"id":59,"nome":"Transformador","tag":"32 yn","setor":"Escritório Central","criticidade":"Alta","data_aquisicao":"2020-06-10","custo_hora_parada":549.95}
+{"id":60,"nome":"Painel de Controle","tag":"04 wF","setor":"Logística","criticidade":"Alta","data_aquisicao":"2019-12-08","custo_hora_parada":1874.09}
+{"id":61,"nome":"Elevador de Carga","tag":"14 ud","setor":"Almoxarifado","criticidade":"Crítica","data_aquisicao":"2019-11-29","custo_hora_parada":249.82}
+{"id":62,"nome":"Transformador","tag":"99 TK","setor":"Oficina","criticidade":"Alta","data_aquisicao":"2018-08-06","custo_hora_parada":4316.94}
+{"id":63,"nome":"Painel de Controle","tag":"47 yW","setor":"Oficina","criticidade":"Baixa","data_aquisicao":"2022-10-17","custo_hora_parada":2842.98}
+{"id":64,"nome":"Chillers","tag":"11 Du","setor":"Oficina","criticidade":"Baixa","data_aquisicao":"2020-07-29","custo_hora_parada":838.38}
+{"id":65,"nome":"Bomba de Recalque","tag":"12 XR","setor":"Escritório Central","criticidade":"Média","data_aquisicao":"2018-11-07","custo_hora_parada":839.0}
+{"id":66,"nome":"Compressor de Ar","tag":"65 TQ","setor":"Oficina","criticidade":"Alta","data_aquisicao":"2018-11-27","custo_hora_parada":1767.2}
+{"id":67,"nome":"Transformador","tag":"35 dL","setor":"Escritório Central","criticidade":"Média","data_aquisicao":"2018-05-05","custo_hora_parada":3625.78}
+{"id":68,"nome":"Chillers","tag":"61 fy","setor":"Oficina","criticidade":"Média","data_aquisicao":"2018-06-13","custo_hora_parada":281.75}
+{"id":69,"nome":"Elevador de Carga","tag":"95 PL","setor":"Logística","criticidade":"Baixa","data_aquisicao":"2023-04-21","custo_hora_parada":4168.74}
+{"id":70,"nome":"Painel de Controle","tag":"45 rC","setor":"TI","criticidade":"Baixa","data_aquisicao":"2020-08-09","custo_hora_parada":373.04}
+{"id":71,"nome":"Compressor de Ar","tag":"29 MS","setor":"Produção","criticidade":"Crítica","data_aquisicao":"2018-01-21","custo_hora_parada":797.93}
+{"id":72,"nome":"Elevador de Carga","tag":"83 WY","setor":"Produção","criticidade":"Média","data_aquisicao":"2020-04-23","custo_hora_parada":1950.65}
+{"id":73,"nome":"Painel de Controle","tag":"91 sD","setor":"Almoxarifado","criticidade":"Baixa","data_aquisicao":"2018-10-03","custo_hora_parada":3074.34}
+{"id":74,"nome":"Transformador","tag":"05 RB","setor":"Escritório Central","criticidade":"Alta","data_aquisicao":"2018-07-20","custo_hora_parada":2752.91}
+{"id":75,"nome":"Elevador de Carga","tag":"90 RD","setor":"Oficina","criticidade":"Alta","data_aquisicao":"2021-10-25","custo_hora_parada":477.86}
+{"id":76,"nome":"Ar Condicionado Central","tag":"13 Cw","setor":"Produção","criticidade":"Alta","data_aquisicao":"2019-04-18","custo_hora_parada":5000.0}
+{"id":77,"nome":"Ar Condicionado Central","tag":"32 jf","setor":"Oficina","criticidade":"Baixa","data_aquisicao":"2018-08-16","custo_hora_parada":1226.62}
+{"id":78,"nome":"Bomba de Recalque","tag":"85 qb","setor":"Oficina","criticidade":"Baixa","data_aquisicao":"2020-02-17","custo_hora_parada":2953.83}
+{"id":79,"nome":"Bomba de Recalque","tag":"78 nS","setor":"Oficina","criticidade":"Média","data_aquisicao":"2023-04-30","custo_hora_parada":674.96}
+{"id":80,"nome":"Transformador","tag":"27 jj","setor":"TI","criticidade":"Alta","data_aquisicao":"2022-07-13","custo_hora_parada":743.97}
+{"id":81,"nome":"Transformador","tag":"82 kI","setor":"Escritório Central","criticidade":"Alta","data_aquisicao":"2017-06-11","custo_hora_parada":5000.0}
+{"id":82,"nome":"Ar Condicionado Central","tag":"04 Rt","setor":"Escritório Central","criticidade":"Alta","data_aquisicao":"2023-11-30","custo_hora_parada":616.83}
+{"id":83,"nome":"Gerador de Energia","tag":"08 BL","setor":"TI","criticidade":"Baixa","data_aquisicao":"2023-12-29","custo_hora_parada":4895.18}
+{"id":84,"nome":"Transformador","tag":"22 CR","setor":"TI","criticidade":"Baixa","data_aquisicao":"2023-06-01","custo_hora_parada":530.24}
+{"id":85,"nome":"Ar Condicionado Central","tag":"66 Rs","setor":"Oficina","criticidade":"Baixa","data_aquisicao":"2020-04-17","custo_hora_parada":1249.85}
+{"id":86,"nome":"Compressor de Ar","tag":"94 Co","setor":"Produção","criticidade":"Média","data_aquisicao":"2021-12-19","custo_hora_parada":1428.8}
+{"id":87,"nome":"Painel de Controle","tag":"56 cI","setor":"Produção","criticidade":"Alta","data_aquisicao":"2020-09-30","custo_hora_parada":265.82}
+{"id":88,"nome":"Ar Condicionado Central","tag":"53 jr","setor":"TI","criticidade":"Média","data_aquisicao":"2020-03-02","custo_hora_parada":162.58}
+{"id":89,"nome":"Gerador de Energia","tag":"83 oU","setor":"Oficina","criticidade":"Alta","data_aquisicao":"2020-01-03","custo_hora_parada":979.59}
+{"id":90,"nome":"Compressor de Ar","tag":"00 Pz","setor":"Almoxarifado","criticidade":"Alta","data_aquisicao":"2018-12-10","custo_hora_parada":385.81}
+{"id":91,"nome":"Elevador de Carga","tag":"38 AP","setor":"TI","criticidade":"Crítica","data_aquisicao":"2022-08-30","custo_hora_parada":5000.0}
+{"id":92,"nome":"Gerador de Energia","tag":"22 CX","setor":"Oficina","criticidade":"Crítica","data_aquisicao":"2018-03-16","custo_hora_parada":1822.58}
+{"id":93,"nome":"Gerador de Energia","tag":"33 IS","setor":"Logística","criticidade":"Baixa","data_aquisicao":"2019-06-18","custo_hora_parada":800.88}
+{"id":94,"nome":"Painel de Controle","tag":"46 rI","setor":"Almoxarifado","criticidade":"Baixa","data_aquisicao":"2021-01-14","custo_hora_parada":5000.0}
+{"id":95,"nome":"Painel de Controle","tag":"95 kZ","setor":"Almoxarifado","criticidade":"Média","data_aquisicao":"2022-07-24","custo_hora_parada":2337.43}
+{"id":96,"nome":"Gerador de Energia","tag":"49 wh","setor":"TI","criticidade":"Média","data_aquisicao":"2021-10-25","custo_hora_parada":798.51}
+{"id":97,"nome":"Gerador de Energia","tag":"74 dj","setor":"Logística","criticidade":"Alta","data_aquisicao":"2020-06-18","custo_hora_parada":1964.85}
+{"id":98,"nome":"Compressor de Ar","tag":"30 fJ","setor":"Oficina","criticidade":"Alta","data_aquisicao":"2018-07-26","custo_hora_parada":182.13}
+{"id":99,"nome":"Elevador de Carga","tag":"30 dD","setor":"Oficina","criticidade":"Média","data_aquisicao":"2023-05-11","custo_hora_parada":931.72}
+{"id":100,"nome":"Bomba de Recalque","tag":"80 QL","setor":"TI","criticidade":"Crítica","data_aquisicao":"2017-07-31","custo_hora_parada":604.12}
